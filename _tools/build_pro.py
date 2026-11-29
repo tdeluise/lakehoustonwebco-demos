@@ -1039,12 +1039,12 @@ def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
     from restaurant_layout import page_restaurant, sources_restaurant
     for b in load(sys.argv[2:]):
+        if b.get("handbuilt"):
+            print("left handbuilt", b.get("slug", b.get("name", "?")))
+            continue
         b.setdefault("slug", slugify(b["name"] + "-" + b["city"]))
         d = os.path.join(root, b["slug"])
         os.makedirs(d, exist_ok=True)
-        if b.get("handbuilt"):
-            print("left handbuilt", b["slug"])
-            continue
         if b.get("layout") == "restaurant":
             html_page, src = page_restaurant(b), sources_restaurant(b)
         else:
