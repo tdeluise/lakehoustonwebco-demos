@@ -1,29 +1,32 @@
-// Lake Houston Web Co checkout API (Cloudflare Worker).
+// Lake Houston Web Co checkout API (Cloudflare Worker), using Square.
 //
-// The demo's "Make it mine" button is a Stripe Payment Link for $29/month with
-// ?client_reference_id=<slug>. After the owner pays:
+// "Make it mine" on a demo  ──►  GET /buy?slug=<slug>
+//     Creates a Square payment link for the $29/month subscription plan, remembers
+//     order_id -> slug in KV, and redirects the owner to Square's checkout page.
 //
-//   Stripe ──webhook──► POST /stripe-webhook
-//       checkout.session.completed   -> tag the subscription with the slug, set
-//                                       "launched": true in that site's JSON (GitHub commit)
-//       customer.subscription.deleted -> set "launched": false (back to an unlisted demo)
-//   GitHub Action rebuilds the page   -> live in about 1-2 minutes
+// Owner pays  ──►  Square redirects to lakehoustonwebco.com/welcome/?orderId=...
+//     GET /welcome?orderId=...   -> confirms the order is paid with Square, launches the site,
+//                                   remembers subscription -> slug, returns site + editor link
+// Square webhooks  ──►  POST /square-webhook   (signature checked)
+//     payment.updated (COMPLETED)           -> launch (in case the owner closed the tab)
+//     subscription.updated (CANCELED, etc.) -> unlaunch: the page goes back to an unlisted demo
 //
-//   Owner's browser ──► lakehoustonwebco.com/welcome/?session_id=cs_...
-//       GET /welcome?session_id=...   -> checks the payment with Stripe, makes sure the site
-//                                       is launched, and returns a fresh private editor link
+// "Launch" edits the live page on the gh-pages branch (GitHub Pages publishes it in ~1 minute):
+// removes the noindex line and the /keep.js "Make it mine" bar, and swaps the demo credit for
+// "Website by Lake Houston Web Co". If the site also has a JSON spec on main, it sets "launched".
 //
-// Secrets (npx wrangler secret put ...):
-//   STRIPE_KEY             restricted key: Checkout Sessions read, Subscriptions write
-//   STRIPE_WEBHOOK_SECRET  whsec_... from the webhook endpoint
-//   GITHUB_TOKEN           fine-grained, Contents read/write on this repo only
-// Vars (wrangler.toml): GITHUB_REPO, GITHUB_BRANCH, ALLOWED_ORIGINS, SITE_BASE, EDITOR_URL
+// Secrets:  SQUARE_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, GITHUB_TOKEN
+// Vars:     SQUARE_API, SQUARE_LOCATION_ID, SQUARE_PLAN_VARIATION_ID, WEBHOOK_URL, SITE_BASE,
+//           GITHUB_REPO, LIVE_BRANCH (gh-pages), SOURCE_BRANCH (main), EDITOR_URL, ALLOWED_ORIGINS
+// KV:       ORDERS  (order:<id> -> slug, sub:<id> -> slug)
 //
-// Nothing about the customer (email, card, Stripe ids) is written to the public repo:
-// only "launched": true/false on the site, and a SHA-256 of the editor key.
+// Nothing about the customer goes in the public repo: only the page change itself.
 
 const SLUG_RE = /^[a-z0-9][a-z0-9-]{0,99}$/;
-const KEYS_PATH = "_tools/edit_keys.json";
+const SQUARE_VERSION = "2024-10-17";
+const KEEP_TAG_RE = /<script src="\/keep\.js"[^>]*><\/script>\n?/;
+const NOINDEX_RE = /<meta name="robots" content="noindex[^"]*">\n?/;
+const LIVE_MARK = "<!-- lhwc:launched -->";
 
 export default {
   async fetch(request, env) {
@@ -40,139 +43,223 @@ export default {
 
 async function route(request, env) {
   const url = new URL(request.url);
-  const store = env.__store || githubStore(env);
-  const stripe = env.__stripe || stripeApi(env);
+  const gh = env.__gh || githubApi(env);
+  const sq = env.__square || squareApi(env);
+  const kv = env.ORDERS;
 
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
 
-  if (url.pathname === "/stripe-webhook" && request.method === "POST") {
-    const raw = await request.text();
-    await verifyStripeSignature(raw, request.headers.get("stripe-signature") || "", env.STRIPE_WEBHOOK_SECRET);
-    const event = JSON.parse(raw);
-    const obj = event.data && event.data.object || {};
-
-    if (event.type === "checkout.session.completed") {
-      const slug = obj.client_reference_id;
-      if (!slug || !SLUG_RE.test(slug)) return json({ ignored: "no slug" });
-      if (obj.payment_status !== "paid" && obj.payment_status !== "no_payment_required") return json({ ignored: "not paid" });
-      if (obj.subscription) await stripe.post(`subscriptions/${obj.subscription}`, { "metadata[slug]": slug });
-      const r = await setLaunched(store, slug, true);
-      return json({ ok: true, slug, ...r });
-    }
-    if (event.type === "customer.subscription.deleted") {
-      const slug = obj.metadata && obj.metadata.slug;
-      if (!slug || !SLUG_RE.test(slug)) return json({ ignored: "no slug" });
-      const r = await setLaunched(store, slug, false);
-      return json({ ok: true, slug, ...r });
-    }
-    return json({ ignored: event.type });
+  // 1. Owner taps "Make it mine".
+  if (url.pathname === "/buy" && request.method === "GET") {
+    const slug = (url.searchParams.get("slug") || "").toLowerCase();
+    if (!SLUG_RE.test(slug)) throw httpError(400, "Unknown website.");
+    const page = await gh.get(`${slug}/index.html`, liveBranch(env));
+    if (!page) throw httpError(404, "Unknown website.");
+    if (page.text.includes(LIVE_MARK)) return Response.redirect(`${siteBase(env)}${slug}/`, 302);
+    const name = businessName(page.text) || slug;
+    // Our own reference in the return link, in case Square doesn't append orderId.
+    const ref = randomKey().slice(0, 16);
+    const r = await sq.post("online-checkout/payment-links", {
+      idempotency_key: crypto.randomUUID(),
+      description: `Website for ${name}`.slice(0, 255),
+      payment_note: `lhwc:${slug}`,
+      quick_pay: {
+        name: `Website: ${name}`.slice(0, 255),
+        price_money: { amount: 2900, currency: "USD" },
+        location_id: env.SQUARE_LOCATION_ID,
+      },
+      checkout_options: {
+        subscription_plan_id: env.SQUARE_PLAN_VARIATION_ID,
+        redirect_url: `${siteBase(env)}welcome/?ref=${ref}`,
+        ask_for_shipping_address: false,
+      },
+    });
+    const link = r.payment_link;
+    await kv.put(`order:${link.order_id}`, slug);
+    await kv.put(`ref:${ref}`, link.order_id, { expirationTtl: 60 * 60 * 24 * 30 });
+    return Response.redirect(link.url, 302);
   }
 
+  // 2. Owner lands on the welcome page after paying.
   if (url.pathname === "/welcome" && request.method === "GET") {
-    const sid = url.searchParams.get("session_id") || "";
-    if (!/^cs_[A-Za-z0-9_]{10,200}$/.test(sid)) throw httpError(400, "Missing or bad session_id.");
-    const s = await stripe.get(`checkout/sessions/${sid}`);
-    const slug = s.client_reference_id;
-    if (!slug || !SLUG_RE.test(slug)) throw httpError(404, "This payment isn't linked to a website. Text Todd at (979) 355-0557.");
-    if (s.payment_status !== "paid" && s.payment_status !== "no_payment_required") throw httpError(402, "Payment isn't finished yet.");
-    const site = await setLaunched(store, slug, true); // in case the webhook hasn't arrived yet
-    let editor = null;
-    if (site.kind === "sites") editor = await newEditLink(store, slug, `stripe ${sid.slice(-10)}`, env);
-    const base = env.SITE_BASE || "https://lakehoustonwebco.com/";
-    return json({ name: site.name, slug, url: `${base}${slug}/`, editor }, 200, corsHeaders(request, env));
+    const ref = url.searchParams.get("ref") || "";
+    const orderId = url.searchParams.get("orderId") || (/^[A-Za-z0-9_-]{8,40}$/.test(ref) ? (await kv.get(`ref:${ref}`)) || "" : "");
+    if (!/^[A-Za-z0-9_-]{8,100}$/.test(orderId)) throw httpError(400, "Missing order.");
+    const slug = await kv.get(`order:${orderId}`);
+    if (!slug) throw httpError(404, "This payment isn't linked to a website. Text Todd at (979) 355-0557.");
+    const { order } = await sq.get(`orders/${orderId}`);
+    if (!isPaid(order)) throw httpError(402, "Payment isn't finished yet. Refresh in a minute.");
+    const site = await launch(gh, env, slug);
+    await rememberSubscription(sq, kv, order, slug);
+    const editor = site.hasSpec ? await newEditLink(gh, env, slug, `square ${orderId.slice(-10)}`) : null;
+    return json({ name: site.name, slug, url: `${siteBase(env)}${slug}/`, editor }, 200, corsHeaders(request, env));
+  }
+
+  // 3. Square webhooks.
+  if (url.pathname === "/square-webhook" && request.method === "POST") {
+    const raw = await request.text();
+    await verifySquareSignature(raw, request.headers.get("x-square-hmacsha256-signature") || "",
+      env.SQUARE_WEBHOOK_SIGNATURE_KEY, env.WEBHOOK_URL || url.href);
+    const ev = JSON.parse(raw);
+    const obj = (ev.data && ev.data.object) || {};
+    if (ev.type === "payment.updated" || ev.type === "payment.created") {
+      const p = obj.payment || {};
+      if (p.status !== "COMPLETED" || !p.order_id) return json({ ignored: "not completed" });
+      const slug = await kv.get(`order:${p.order_id}`);
+      if (!slug) return json({ ignored: "not a website order" });
+      const r = await launch(gh, env, slug);
+      try { await rememberSubscription(sq, kv, (await sq.get(`orders/${p.order_id}`)).order, slug); } catch (e) { console.error(e); }
+      return json({ ok: true, slug, changed: r.changed });
+    }
+    if (ev.type === "subscription.updated" || ev.type === "subscription.created") {
+      const s = obj.subscription || {};
+      let slug = await kv.get(`sub:${s.id}`);
+      if (!slug && s.customer_id) slug = await kv.get(`cust:${s.customer_id}`);
+      if (!slug) return json({ ignored: "unknown subscription" });
+      await kv.put(`sub:${s.id}`, slug);
+      if (["CANCELED", "DEACTIVATED"].includes(s.status)) {
+        const r = await unlaunch(gh, env, slug);
+        return json({ ok: true, slug, unlaunched: r.changed });
+      }
+      return json({ ok: true, slug, status: s.status });
+    }
+    return json({ ignored: ev.type });
   }
 
   return json({ error: "Not found" }, 404);
 }
 
-// Flip "launched" on whichever spec holds this slug. Returns {kind, name, changed}.
-export async function setLaunched(store, slug, on) {
-  for (const kind of ["sites", "pro"]) {
-    const path = `_tools/${kind}/${slug}.json`;
-    const f = await store.get(path);
-    if (!f) continue;
-    const d = JSON.parse(f.text);
-    if (Boolean(d.launched) === on) return { kind, name: d.name, changed: false };
-    if (on) d.launched = true; else delete d.launched;
-    const indent = /^\{\r?\n {2}"/.test(f.text) ? 2 : 1; // keep each file's own style
-    const tail = f.text.endsWith("\n") ? "\n" : "";
-    await store.put(path, utf8ToBase64(JSON.stringify(d, null, indent) + tail), f.sha,
-      `${on ? "Launch" : "Unlaunch"} ${slug} (${on ? "subscription started" : "subscription ended"})`);
-    return { kind, name: d.name, changed: true };
-  }
-  throw httpError(404, `No site called ${slug}.`);
+export function isPaid(order) {
+  if (!order) return false;
+  if (order.state === "COMPLETED") return true;
+  const due = order.net_amount_due_money && order.net_amount_due_money.amount;
+  return Array.isArray(order.tenders) && order.tenders.length > 0 && due === 0;
 }
 
-// Same format as _tools/new_edit_link.py: only the key's SHA-256 is stored. Any earlier
-// link made by this checkout for the same session is replaced, so only the newest works.
-export async function newEditLink(store, slug, label, env) {
+async function rememberSubscription(sq, kv, order, slug) {
+  const cust = order && order.customer_id;
+  if (!cust) return;
+  await kv.put(`cust:${cust}`, slug);
+  const r = await sq.post("subscriptions/search", { query: { filter: { customer_ids: [cust] } } });
+  for (const s of r.subscriptions || []) await kv.put(`sub:${s.id}`, slug);
+}
+
+// ---------- launching (edits the live page on gh-pages) ----------
+
+export function launchedHtml(h) {
+  if (h.includes(LIVE_MARK)) return h;
+  let out = h.replace(NOINDEX_RE, "").replace(KEEP_TAG_RE, "");
+  out = out.replace(/Demo site prepared by Lake Houston Web Co\.?( Not an official site\.)?/g,
+    'Website by <a href="https://lakehoustonwebco.com/" style="color:inherit">Lake Houston Web Co</a>.');
+  out = out.replace(/<div class="demo">[^<]*<\/div>\n?/, "");
+  out = out.replace(/<small>\(Demo form: nothing was sent\.\)<\/small>/, "");
+  return out.replace("</head>", `${LIVE_MARK}\n</head>`);
+}
+
+export function demoHtml(h, name) {
+  if (!h.includes(LIVE_MARK)) return h;
+  let out = h.replace(`${LIVE_MARK}\n`, "").replace(LIVE_MARK, "");
+  if (!NOINDEX_RE.test(out)) out = out.replace(/(<meta charset="[^"]*">\n?)/i, `$1<meta name="robots" content="noindex, nofollow">\n`);
+  out = out.replace(/Website by <a href="https:\/\/lakehoustonwebco\.com\/" style="color:inherit">Lake Houston Web Co<\/a>\./g,
+    "Demo site prepared by Lake Houston Web Co.");
+  if (!KEEP_TAG_RE.test(out)) {
+    const i = out.lastIndexOf("</body>");
+    out = out.slice(0, i) + `<script src="/keep.js" defer data-name="${escAttr(name)}"></script>\n` + out.slice(i);
+  }
+  return out;
+}
+
+export async function launch(gh, env, slug) { return flip(gh, env, slug, true); }
+export async function unlaunch(gh, env, slug) { return flip(gh, env, slug, false); }
+
+async function flip(gh, env, slug, on) {
+  const path = `${slug}/index.html`;
+  let changed = false, name = slug, hasSpec = false;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const f = await gh.get(path, liveBranch(env));
+    if (!f) throw httpError(404, `No website called ${slug}.`);
+    name = businessName(f.text) || slug;
+    const next = on ? launchedHtml(f.text) : demoHtml(f.text, name);
+    if (next === f.text) break;
+    try {
+      await gh.put(path, utf8ToBase64(next), f.sha, `${on ? "Launch" : "Unlaunch"} ${slug} (${on ? "subscription started" : "subscription ended"})`, liveBranch(env));
+      changed = true;
+      break;
+    } catch (err) { if (err.status !== 409) throw err; }
+  }
+  // Keep the generator's data file in step, if this site has one.
+  for (const kind of ["sites", "pro"]) {
+    const sp = `_tools/${kind}/${slug}.json`;
+    const f = await gh.get(sp, sourceBranch(env));
+    if (!f) continue;
+    hasSpec = kind === "sites"; // the phone editor only edits _tools/sites/ files
+    const d = JSON.parse(f.text);
+    if (Boolean(d.launched) !== on) {
+      if (on) d.launched = true; else delete d.launched;
+      const indent = /^\{\r?\n {2}"/.test(f.text) ? 2 : 1;
+      await gh.put(sp, utf8ToBase64(JSON.stringify(d, null, indent) + (f.text.endsWith("\n") ? "\n" : "")), f.sha,
+        `${on ? "Launch" : "Unlaunch"} ${slug}`, sourceBranch(env));
+    }
+    break;
+  }
+  return { name, changed, hasSpec };
+}
+
+export function businessName(h) {
+  const m = /<script src="\/keep\.js"[^>]*data-name="([^"]*)"/.exec(h) || /<title>([^<]*)<\/title>/.exec(h);
+  return m ? unescapeHtml(m[1]).split(/ [—|] /)[0].trim() : "";
+}
+
+// Same format as _tools/new_edit_link.py: only the key's SHA-256 is stored.
+export async function newEditLink(gh, env, slug, label) {
   const key = randomKey();
   const hash = await sha256Hex(key);
   for (let attempt = 0; attempt < 3; attempt++) {
-    const f = await store.get(KEYS_PATH);
+    const f = await gh.get("_tools/edit_keys.json", sourceBranch(env));
     const keys = f ? JSON.parse(f.text) : {};
     for (const [h, v] of Object.entries(keys)) if (v.slug === slug && v.label === label) delete keys[h];
     keys[hash] = { slug, label, created: new Date().toISOString().slice(0, 10) };
     const sorted = Object.fromEntries(Object.entries(keys).sort(([a], [b]) => (a < b ? -1 : 1)));
     try {
-      await store.put(KEYS_PATH, utf8ToBase64(JSON.stringify(sorted, null, 2) + "\n"), f && f.sha, `Edit link for ${slug} (checkout)`);
+      await gh.put("_tools/edit_keys.json", utf8ToBase64(JSON.stringify(sorted, null, 2) + "\n"), f && f.sha,
+        `Edit link for ${slug} (checkout)`, sourceBranch(env));
       return `${env.EDITOR_URL || "https://lakehoustonwebco.com/editor/"}#k=${key}`;
-    } catch (err) {
-      if (err.status !== 409) throw err; // someone else wrote the file; read again and retry
-    }
+    } catch (err) { if (err.status !== 409) throw err; }
   }
   throw httpError(503, "Busy, try again in a minute.");
 }
 
-// ---------- Stripe ----------
+// ---------- Square ----------
 
-export async function verifyStripeSignature(payload, header, secret, toleranceSec = 300, now = Date.now()) {
-  if (!secret) throw httpError(500, "STRIPE_WEBHOOK_SECRET is not set");
-  const parts = Object.fromEntries(header.split(",").map((p) => p.split("=")).filter((p) => p.length === 2 && p[0] === "t"));
-  const sigs = header.split(",").filter((p) => p.startsWith("v1=")).map((p) => p.slice(3));
-  const t = Number(parts.t);
-  if (!t || !sigs.length) throw httpError(400, "Bad signature header");
-  if (Math.abs(now / 1000 - t) > toleranceSec) throw httpError(400, "Signature too old");
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${t}.${payload}`)));
-  const expected = [...mac].map((b) => b.toString(16).padStart(2, "0")).join("");
-  if (!sigs.some((s) => timingSafeEqual(s, expected))) throw httpError(400, "Bad signature");
+// Square signs HMAC-SHA256(signature key, notification URL + raw body), base64.
+export async function verifySquareSignature(body, header, key, notificationUrl) {
+  if (!key) throw httpError(500, "SQUARE_WEBHOOK_SIGNATURE_KEY is not set");
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(key), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(notificationUrl + body)));
+  const expected = btoa(String.fromCharCode(...mac));
+  if (!header || !timingSafeEqual(header, expected)) throw httpError(401, "Bad signature");
 }
 
-function timingSafeEqual(a, b) {
-  if (a.length !== b.length) return false;
-  let r = 0;
-  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return r === 0;
-}
-
-function stripeApi(env) {
+function squareApi(env) {
+  const base = (env.SQUARE_API || "https://connect.squareup.com") + "/v2/";
   const headers = () => {
-    if (!env.STRIPE_KEY) throw new Error("STRIPE_KEY is not set");
-    return { authorization: `Bearer ${env.STRIPE_KEY}` };
+    if (!env.SQUARE_TOKEN) throw new Error("SQUARE_TOKEN is not set");
+    return { authorization: `Bearer ${env.SQUARE_TOKEN}`, "square-version": SQUARE_VERSION, "content-type": "application/json" };
   };
-  return {
-    async get(path) {
-      const r = await fetch(`https://api.stripe.com/v1/${path}`, { headers: headers() });
-      if (r.status === 404) throw httpError(404, "Payment not found.");
-      if (!r.ok) throw new Error(`Stripe GET ${path}: ${r.status} ${await r.text()}`);
-      return r.json();
-    },
-    async post(path, form) {
-      const r = await fetch(`https://api.stripe.com/v1/${path}`, {
-        method: "POST", headers: { ...headers(), "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(form),
-      });
-      if (!r.ok) throw new Error(`Stripe POST ${path}: ${r.status} ${await r.text()}`);
-      return r.json();
-    },
+  const call = async (method, path, body) => {
+    const r = await fetch(base + path, { method, headers: headers(), body: body ? JSON.stringify(body) : undefined });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 404) throw httpError(404, "Order not found.");
+    if (!r.ok) throw new Error(`Square ${method} ${path}: ${r.status} ${JSON.stringify(j.errors || j)}`);
+    return j;
   };
+  return { get: (p) => call("GET", p), post: (p, b) => call("POST", p, b) };
 }
 
 // ---------- GitHub ----------
 
-function githubStore(env) {
+function githubApi(env) {
   const repo = env.GITHUB_REPO;
-  const branch = env.GITHUB_BRANCH || "main";
   const api = (path) => `https://api.github.com/repos/${repo}/contents/${path.split("/").map(encodeURIComponent).join("/")}`;
   const headers = () => {
     if (!env.GITHUB_TOKEN || !repo) throw new Error("GITHUB_TOKEN and GITHUB_REPO must be set");
@@ -180,14 +267,14 @@ function githubStore(env) {
       "user-agent": "lhwc-checkout-worker", "x-github-api-version": "2022-11-28" };
   };
   return {
-    async get(path) {
+    async get(path, branch) {
       const r = await fetch(`${api(path)}?ref=${encodeURIComponent(branch)}`, { headers: headers() });
       if (r.status === 404) return null;
       if (!r.ok) throw new Error(`GitHub GET ${path}: ${r.status} ${await r.text()}`);
       const j = await r.json();
       return { text: base64ToUtf8(j.content), sha: j.sha };
     },
-    async put(path, contentBase64, sha, message) {
+    async put(path, contentBase64, sha, message, branch) {
       const body = { message, content: contentBase64, branch };
       if (sha) body.sha = sha;
       const r = await fetch(api(path), { method: "PUT", headers: { ...headers(), "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -200,23 +287,33 @@ function githubStore(env) {
 
 // ---------- helpers ----------
 
+const liveBranch = (env) => env.LIVE_BRANCH || "gh-pages";
+const sourceBranch = (env) => env.SOURCE_BRANCH || "main";
+const siteBase = (env) => env.SITE_BASE || "https://lakehoustonwebco.com/";
+
 function corsHeaders(request, env) {
   const origin = request.headers.get("origin") || "";
   const allowed = String(env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean);
-  return allowed.includes(origin)
-    ? { "access-control-allow-origin": origin, "access-control-allow-methods": "GET, OPTIONS", vary: "origin" }
-    : {};
+  return allowed.includes(origin) ? { "access-control-allow-origin": origin, "access-control-allow-methods": "GET, OPTIONS", vary: "origin" } : {};
 }
 
 function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json", ...extra } });
 }
 
-function httpError(status, message) {
-  const err = new Error(message);
-  err.status = status;
-  return err;
+function httpError(status, message) { const e = new Error(message); e.status = status; return e; }
+
+function timingSafeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let r = 0;
+  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return r === 0;
 }
+
+function unescapeHtml(s) {
+  return s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+}
+function escAttr(s) { return String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;"); }
 
 async function sha256Hex(s) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));

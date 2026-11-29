@@ -1,90 +1,124 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import worker, { verifyStripeSignature } from "./worker.js";
+import worker, { launchedHtml, demoHtml, businessName, verifySquareSignature, isPaid } from "./worker.js";
 
-const SECRET = "whsec_test";
-function fakeStore(files) {
+const SIG_KEY = "sigkey", HOOK_URL = "https://checkout.example/square-webhook";
+const DEMO = `<!doctype html><html><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Tacos Bryan — Bryan, TX</title>
+</head><body><div class="demo">Website concept preview, prepared for Tacos Bryan</div>
+<p>Demo site prepared by Lake Houston Web Co. Not an official site.</p>
+<script src="/keep.js" defer data-name="Tacos Bryan"></script>
+</body></html>`;
+
+function fakeGh(files) {
   const writes = [];
-  return {
-    files, writes,
-    async get(p) { return p in files ? { text: files[p], sha: "sha-" + p } : null; },
-    async put(p, b64, sha, msg) { files[p] = Buffer.from(b64, "base64").toString("utf8"); writes.push({ p, msg }); return "new"; },
-  };
+  return { files, writes,
+    async get(p, br) { const k = br + ":" + p; return k in files ? { text: files[k], sha: "s" } : null; },
+    async put(p, b64, sha, msg, br) { files[br + ":" + p] = Buffer.from(b64, "base64").toString("utf8"); writes.push({ p, br, msg }); } };
 }
-function fakeStripe(sessions = {}) {
+function fakeKv() { const m = new Map(); return { m, async get(k) { return m.has(k) ? m.get(k) : null; }, async put(k, v) { m.set(k, v); } }; }
+function fakeSquare({ orders = {}, subs = [] } = {}) {
   const posts = [];
-  return { posts, async get(p) { const id = p.split("/").pop(); if (!sessions[id]) { const e = new Error("nf"); e.status = 404; throw e; } return sessions[id]; },
-    async post(p, f) { posts.push({ p, f }); return {}; } };
+  return { posts,
+    async get(p) { const id = p.split("/").pop(); if (!orders[id]) { const e = new Error("nf"); e.status = 404; throw e; } return { order: orders[id] }; },
+    async post(p, b) { posts.push({ p, b }); if (p === "online-checkout/payment-links") return { payment_link: { url: "https://square.link/u/abc", order_id: "ORDER123456" } };
+      if (p === "subscriptions/search") return { subscriptions: subs }; return {}; } };
 }
-async function signed(body, secret = SECRET, t = Math.floor(Date.now() / 1000)) {
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = Buffer.from(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${t}.${body}`))).toString("hex");
-  return `t=${t},v1=${mac}`;
+const env = (gh, kv, sq) => ({ __gh: gh, __square: sq, ORDERS: kv, SQUARE_WEBHOOK_SIGNATURE_KEY: SIG_KEY, WEBHOOK_URL: HOOK_URL,
+  SQUARE_LOCATION_ID: "LOC", SQUARE_PLAN_VARIATION_ID: "PLANVAR", ALLOWED_ORIGINS: "https://lakehoustonwebco.com" });
+async function sign(body) {
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(SIG_KEY), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return Buffer.from(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(HOOK_URL + body))).toString("base64");
 }
-const env = (store, stripe) => ({ STRIPE_WEBHOOK_SECRET: SECRET, __store: store, __stripe: stripe, SITE_BASE: "https://lakehoustonwebco.com/",
-  ALLOWED_ORIGINS: "https://lakehoustonwebco.com" });
 const hook = async (e, ev, sig) => { const body = JSON.stringify(ev);
-  return worker.fetch(new Request("https://x/stripe-webhook", { method: "POST", body, headers: { "stripe-signature": sig ?? await signed(body) } }), e); };
+  return worker.fetch(new Request(HOOK_URL, { method: "POST", body, headers: { "x-square-hmacsha256-signature": sig ?? await sign(body) } }), e); };
 
-test("payment launches a pro site and tags the subscription", async () => {
-  const store = fakeStore({ "_tools/pro/tacos-bryan.json": '{\n "slug": "tacos-bryan",\n "name": "Tacos"\n}' });
-  const stripe = fakeStripe();
-  const r = await hook(env(store, stripe), { type: "checkout.session.completed",
-    data: { object: { client_reference_id: "tacos-bryan", payment_status: "paid", subscription: "sub_1" } } });
-  assert.equal(r.status, 200);
-  assert.equal(JSON.parse(store.files["_tools/pro/tacos-bryan.json"]).launched, true);
-  assert.ok(store.files["_tools/pro/tacos-bryan.json"].startsWith('{\n "slug"'), "keeps 1-space indent");
-  assert.deepEqual(stripe.posts[0], { p: "subscriptions/sub_1", f: { "metadata[slug]": "tacos-bryan" } });
+test("launch and unlaunch HTML round-trip", () => {
+  const live = launchedHtml(DEMO);
+  assert.ok(!live.includes("noindex") && !live.includes("keep.js") && !live.includes('class="demo"'));
+  assert.ok(live.includes("Website by <a"));
+  assert.equal(launchedHtml(live), live, "idempotent");
+  const back = demoHtml(live, "Tacos Bryan");
+  assert.ok(back.includes("noindex") && back.includes('/keep.js" defer data-name="Tacos Bryan"') && back.includes("Demo site prepared"));
+  assert.equal(businessName(DEMO), "Tacos Bryan");
 });
 
-test("cancel unlaunches", async () => {
-  const store = fakeStore({ "_tools/sites/cuts.json": '{\n  "slug": "cuts",\n  "name": "Cuts",\n  "launched": true\n}\n' });
-  await hook(env(store, fakeStripe()), { type: "customer.subscription.deleted", data: { object: { metadata: { slug: "cuts" } } } });
-  assert.equal(JSON.parse(store.files["_tools/sites/cuts.json"]).launched, undefined);
+test("/buy creates a $29 subscription link and remembers the order", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO }), kv = fakeKv(), sq = fakeSquare();
+  const r = await worker.fetch(new Request("https://x/buy?slug=tacos-bryan"), env(gh, kv, sq));
+  assert.equal(r.status, 302);
+  assert.equal(r.headers.get("location"), "https://square.link/u/abc");
+  const body = sq.posts[0].b;
+  assert.equal(body.checkout_options.subscription_plan_id, "PLANVAR");
+  assert.equal(body.quick_pay.price_money.amount, 2900);
+  const ref = new URL(body.checkout_options.redirect_url).searchParams.get("ref");
+  assert.ok(body.checkout_options.redirect_url.startsWith("https://lakehoustonwebco.com/welcome/?ref="));
+  assert.equal(kv.m.get("order:ORDER123456"), "tacos-bryan");
+  assert.equal(kv.m.get("ref:" + ref), "ORDER123456");
 });
 
-test("bad signature is rejected and nothing is written", async () => {
-  const store = fakeStore({ "_tools/pro/a.json": '{"slug":"a","name":"A"}' });
-  const r = await hook(env(store, fakeStripe()), { type: "checkout.session.completed",
-    data: { object: { client_reference_id: "a", payment_status: "paid" } } }, "t=1,v1=00");
-  assert.equal(r.status, 400);
-  assert.equal(store.writes.length, 0);
+test("/buy rejects unknown sites", async () => {
+  const r = await worker.fetch(new Request("https://x/buy?slug=nope"), env(fakeGh({}), fakeKv(), fakeSquare()));
+  assert.equal(r.status, 404);
+  const r2 = await worker.fetch(new Request("https://x/buy?slug=../etc"), env(fakeGh({}), fakeKv(), fakeSquare()));
+  assert.equal(r2.status, 400);
 });
 
-test("unpaid session and junk slugs are ignored", async () => {
-  const store = fakeStore({});
-  for (const o of [{ client_reference_id: "a", payment_status: "unpaid" }, { client_reference_id: "../x", payment_status: "paid" }]) {
-    const r = await hook(env(store, fakeStripe()), { type: "checkout.session.completed", data: { object: o } });
-    assert.equal(r.status, 200);
-  }
-  assert.equal(store.writes.length, 0);
-});
-
-test("welcome page returns site and a working editor link for data-file sites", async () => {
-  const store = fakeStore({ "_tools/sites/cuts.json": '{\n  "slug": "cuts",\n  "name": "Cuts"\n}\n' });
-  const sid = "cs_test_abcdefghijkl";
-  const stripe = fakeStripe({ [sid]: { client_reference_id: "cuts", payment_status: "paid" } });
-  const r = await worker.fetch(new Request(`https://x/welcome?session_id=${sid}`, { headers: { origin: "https://lakehoustonwebco.com" } }), env(store, stripe));
+test("welcome: paid order launches the site, links the subscription, returns editor link", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO, "main:_tools/sites/tacos-bryan.json": '{\n  "slug": "tacos-bryan"\n}\n' });
+  const kv = fakeKv(); kv.m.set("order:ORDER123456", "tacos-bryan");
+  const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED", customer_id: "CUST1" } }, subs: [{ id: "SUB1" }] });
+  const r = await worker.fetch(new Request("https://x/welcome?orderId=ORDER123456", { headers: { origin: "https://lakehoustonwebco.com" } }), env(gh, kv, sq));
   const j = await r.json();
-  assert.equal(r.status, 200);
-  assert.equal(j.url, "https://lakehoustonwebco.com/cuts/");
-  assert.match(j.editor, /editor\/#k=/);
-  const keys = JSON.parse(store.files["_tools/edit_keys.json"]);
-  assert.equal(Object.values(keys)[0].slug, "cuts");
-  assert.equal(r.headers.get("access-control-allow-origin"), "https://lakehoustonwebco.com");
-  // A second visit replaces the link instead of piling up keys.
-  await worker.fetch(new Request(`https://x/welcome?session_id=${sid}`), env(store, stripe));
-  assert.equal(Object.keys(JSON.parse(store.files["_tools/edit_keys.json"])).length, 1);
+  assert.equal(r.status, 200, JSON.stringify(j));
+  assert.equal(j.name, "Tacos Bryan");
+  assert.match(j.editor, /#k=/);
+  assert.ok(!gh.files["gh-pages:tacos-bryan/index.html"].includes("noindex"));
+  assert.equal(JSON.parse(gh.files["main:_tools/sites/tacos-bryan.json"]).launched, true);
+  assert.equal(kv.m.get("sub:SUB1"), "tacos-bryan");
 });
 
-test("welcome refuses unpaid sessions", async () => {
-  const sid = "cs_test_unpaid12345";
-  const r = await worker.fetch(new Request(`https://x/welcome?session_id=${sid}`),
-    env(fakeStore({}), fakeStripe({ [sid]: { client_reference_id: "cuts", payment_status: "unpaid" } })));
+test("welcome refuses unpaid orders and unknown orders", async () => {
+  const kv = fakeKv(); kv.m.set("order:ORDER999999", "tacos-bryan");
+  const sq = fakeSquare({ orders: { ORDER999999: { state: "OPEN", tenders: [] } } });
+  const r = await worker.fetch(new Request("https://x/welcome?orderId=ORDER999999"), env(fakeGh({}), kv, sq));
   assert.equal(r.status, 402);
+  const r2 = await worker.fetch(new Request("https://x/welcome?orderId=UNKNOWN0001"), env(fakeGh({}), fakeKv(), sq));
+  assert.equal(r2.status, 404);
 });
 
-test("old signatures are rejected", async () => {
-  const body = "{}";
-  await assert.rejects(verifyStripeSignature(body, await signed(body, SECRET, 1000), SECRET), /too old/);
+test("webhook: completed payment launches; canceled subscription unlaunches", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const kv = fakeKv(); kv.m.set("order:ORDER123456", "tacos-bryan");
+  const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED", customer_id: "CUST1" } }, subs: [{ id: "SUB1" }] });
+  let r = await hook(env(gh, kv, sq), { type: "payment.updated", data: { object: { payment: { status: "COMPLETED", order_id: "ORDER123456" } } } });
+  assert.equal(r.status, 200);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("lhwc:launched"));
+  r = await hook(env(gh, kv, sq), { type: "subscription.updated", data: { object: { subscription: { id: "SUB1", status: "CANCELED" } } } });
+  assert.equal((await r.json()).unlaunched, true);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("noindex"));
+});
+
+test("webhook with a bad signature changes nothing", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const kv = fakeKv(); kv.m.set("order:ORDER123456", "tacos-bryan");
+  const r = await hook(env(gh, kv, fakeSquare()), { type: "payment.updated", data: { object: { payment: { status: "COMPLETED", order_id: "ORDER123456" } } } }, "bogus");
+  assert.equal(r.status, 401);
+  assert.equal(gh.writes.length, 0);
+});
+
+test("isPaid", () => {
+  assert.equal(isPaid({ state: "COMPLETED" }), true);
+  assert.equal(isPaid({ state: "OPEN", tenders: [{}], net_amount_due_money: { amount: 0 } }), true);
+  assert.equal(isPaid({ state: "OPEN", tenders: [] }), false);
+});
+
+test("welcome works from our ref when Square doesn't append orderId", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const kv = fakeKv(); kv.m.set("order:ORDER123456", "tacos-bryan"); kv.m.set("ref:abcdefghijkl", "ORDER123456");
+  const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED" } } });
+  const r = await worker.fetch(new Request("https://x/welcome?ref=abcdefghijkl"), env(gh, kv, sq));
+  assert.equal(r.status, 200);
 });

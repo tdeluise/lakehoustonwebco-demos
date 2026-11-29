@@ -45,7 +45,7 @@ ol{padding-left:1.2em;margin:.3em 0}li{margin:.35em 0}
   <div class="card">
     <h2>What happens next</h2>
     <ol>
-      <li>You'll get an email receipt from Stripe. It's $29 a month and you can cancel any time.</li>
+      <li>You'll get an email receipt from Square. It's $29 a month and you can cancel any time.</li>
       <li>I'll connect your website to your Google listing so customers find it.</li>
       <li>Want a change I didn't think of? Text me.</li>
     </ol>
@@ -61,11 +61,11 @@ ol{padding-left:1.2em;margin:.3em 0}li{margin:.35em 0}
 <script src="config.js"></script>
 <script>
 (function () {
-  var sid = new URLSearchParams(location.search).get("session_id");
+  var q = new URLSearchParams(location.search); var sid = q.get("orderId") || q.get("order_id"); var ref = q.get("ref");
   var $ = function (id) { return document.getElementById(id); };
   function fail(msg) { $("status").textContent = "Your payment went through. I'll finish setup and text you."; $("err").style.display = "block"; $("errMsg").textContent = msg; }
-  if (!sid) return fail("This page is missing its payment link.");
-  fetch(window.CHECKOUT_API + "/welcome?session_id=" + encodeURIComponent(sid))
+  if (!sid && !ref) return fail("This page is missing its payment link.");
+  fetch(window.CHECKOUT_API + "/welcome?" + (sid ? "orderId=" + encodeURIComponent(sid) + "&" : "") + (ref ? "ref=" + encodeURIComponent(ref) : ""))
     .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || "Error " + r.status); return j; }); })
     .then(function (j) {
       $("title").textContent = "Thank you! " + j.name + " is going live.";

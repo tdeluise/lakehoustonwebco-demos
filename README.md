@@ -34,15 +34,15 @@ said, with the date. Keep `jobs.json` out of the repo.
 ## The offer: "Make it mine", $29/month (since Nov 29, 2026)
 
 The demo is the product. Every demo shows a bar: "This website was made for X. Keep it for
-$29/month, cancel anytime. [Make it mine]". The button is a Stripe Payment Link carrying
-`?client_reference_id=<slug>`; until that link exists it opens a text to Todd.
+$29/month, cancel anytime. [Make it mine]". The button opens the checkout API's `/buy?slug=<slug>`, which
+sends the owner to a Square $29/month subscription checkout; until that's deployed it opens a text to Todd.
 
 - **Live site (`gh-pages` branch):** all demos load `/keep.js`, which draws the bar. Change the
   price, wording or `CHECKOUT_URL` there once.
 - **Generators (this branch):** `_tools/offer.py` holds the same settings and both builders add the
   bar to demos. Set `"launched": true` in a site's JSON to make it a real site (no bar, no
   noindex, no demo labels; pro sites' request form texts the owner).
-- **`checkout-api/`:** Cloudflare Worker. Stripe webhook launches the site after payment and
-  unlaunches it on cancellation; `/welcome` (used by `welcome/index.html`) checks the payment and
-  hands the owner a private editor link. `npm test` in that folder. Setup steps: `checkout-api/README.md`.
+- **`checkout-api/`:** Cloudflare Worker. Square checkout. Launches the site on the live
+  gh-pages branch after payment and unlaunches it on cancellation; `/welcome` (used by
+  `welcome/index.html`) checks the payment and hands the owner a private editor link. `npm test` in that folder. Setup steps: `checkout-api/README.md`.
 - The Action now also rebuilds a pro page when its own JSON changes (never all pro pages at once).

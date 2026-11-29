@@ -1,11 +1,11 @@
 """The offer, in one place: every demo's "Make it mine" bar reads from here.
 
 Business model (Dec 2026): the demo IS the product. The owner taps "Make it mine",
-pays $29/month by card or Apple Pay (cancel anytime), and the site goes live.
+pays $29/month through Square (card, Apple Pay, Google Pay) (cancel anytime), and the site goes live.
 
-CHECKOUT_URL is a Stripe Payment Link for the $29/month price. Stripe passes
-?client_reference_id=<slug> through to the checkout session, and the checkout API
-(checkout-api/worker.js) uses it to launch the right site after payment.
+CHECKOUT_URL is the checkout API's /buy address (checkout-api/worker.js). It makes a
+Square payment link for the $29/month plan for this site (?slug=<slug>) and sends the
+owner to Square; after payment the API launches the right site.
 Until CHECKOUT_URL is set, the button opens a text message to Todd instead.
 """
 import html
@@ -13,7 +13,7 @@ from urllib.parse import quote
 
 PRICE = "$29/month"
 PRICE_ES = "$29 al mes"
-CHECKOUT_URL = ""  # e.g. "https://buy.stripe.com/xxxxxxxx"; set once the Stripe Payment Link exists
+CHECKOUT_URL = ""  # e.g. "https://lhwc-checkout.<subdomain>.workers.dev/buy"; set once deployed
 TODD_SMS = "+19793550557"
 
 # Themes / industries whose owners and customers are often Spanish-speaking: show both languages.
@@ -31,7 +31,7 @@ def bilingual(b):
 def keep_url(b):
     slug = b["slug"]
     if CHECKOUT_URL:
-        return f"{CHECKOUT_URL}?client_reference_id={quote(slug)}"
+        return f"{CHECKOUT_URL}?slug={quote(slug)}"
     body = f"Hi Todd, I want to keep my website: {b['name']} (lakehoustonwebco.com/{slug}/)"
     return f"sms:{TODD_SMS}?&body={quote(body)}"
 
