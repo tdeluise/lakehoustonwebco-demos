@@ -1,0 +1,232 @@
+{
+  "slug": "la-jefa-taqueria",
+  "name": "La Jefa Taqueria",
+  "short": "La Jefa",
+  "ind": "taco",
+  "city": "Wellborn",
+  "font": "yeseva",
+  "scene": "morning",
+  "gallery": "morning",
+  "module": "menu",
+  "logo": [
+    "LA JEFA",
+    "Taqueria"
+  ],
+  "brand": {
+    "a1": "#d3542c",
+    "a2": "#e2b03a",
+    "mode": "light",
+    "bg": "#fff6ea"
+  },
+  "phone": "(979) 739-1047",
+  "fb": "https://facebook.com/109994058442933",
+  "eyebrow": "Wellborn Road · Morning taqueria",
+  "h1": "Breakfast tacos on *Wellborn Road.*",
+  "lead": "La Jefa Taqueria is at 14889 Wellborn Rd, on the Wellborn / College Station line. Google hours run from 6:30 AM. The public listing mentions handmade tortillas, gorditas, and a breakfast plate. 4.7 stars from 24 Google reviews.",
+  "meta": "Morning taqueria at 14889 Wellborn Rd, Wellborn. Breakfast tacos, gorditas, tortillas.",
+  "badges": [
+    "Wellborn Rd",
+    "4.7★ · 24 reviews",
+    "From 6:30 AM"
+  ],
+  "where": "14889 Wellborn Rd",
+  "area": "Wellborn / south College Station",
+  "hours": "Mon–Fri 6:30–2 · Sat 6:30–1:30",
+  "svc_eyebrow": "Morning",
+  "svc_title": "What the listing describes.",
+  "svc_text": "From the public Google listing in the verified fact sheet. No prices.",
+  "services": [
+    [
+      "Breakfast and tacos",
+      "Morning service. Hours start at 6:30 AM.",
+      "food"
+    ],
+    [
+      "Handmade tortillas",
+      "Mentioned on the public Google listing.",
+      "food"
+    ],
+    [
+      "Gorditas",
+      "Mentioned on that same listing.",
+      "food"
+    ],
+    [
+      "Breakfast plate",
+      "Described there as eggs, bacon, beans, and potatoes.",
+      "food"
+    ]
+  ],
+  "menu_title": "Named on the listing",
+  "menu_text": "A fuller board was not published on the pages checked. A public note says breakfast service wraps up before 9:30 AM even though the posted hours run later.",
+  "menu": [
+    [
+      "Breakfast tacos",
+      "Morning service. Call if you need breakfast after mid-morning."
+    ],
+    [
+      "Handmade tortillas",
+      "Named on the Google listing."
+    ],
+    [
+      "Gorditas",
+      "Named on the Google listing."
+    ],
+    [
+      "Breakfast plate",
+      "Eggs, bacon, beans, and potatoes, as that listing describes it."
+    ]
+  ],
+  "about_title": "South side of town, early",
+  "about": [
+    "The address is 14889 Wellborn Rd, Wellborn, TX 77845, at the south edge of College Station. Monday–Friday 6:30 AM–2:00 PM, Saturday 6:30 AM–1:30 PM, Sunday closed.",
+    "The public Google listing mentions handmade tortillas and gorditas, and describes a breakfast plate as eggs, bacon, beans, and potatoes. A separate public note says breakfast service wraps up before 9:30 AM.",
+    "Google's website field is only a g.page short link, which is a Google Business link, plus Facebook. That is not a website."
+  ],
+  "facts": [
+    [
+      "clock",
+      "Opens 6:30 AM",
+      "Sunday closed"
+    ],
+    [
+      "star",
+      "4.7 on Google",
+      "24 reviews"
+    ]
+  ],
+  "why_title": "Why the early stop",
+  "why": [
+    [
+      "Open at 6:30",
+      "Weekday and Saturday hours both start then."
+    ],
+    [
+      "Tortillas and gorditas",
+      "Both are named on the public listing, not added here."
+    ],
+    [
+      "A described plate",
+      "Eggs, bacon, beans, and potatoes."
+    ],
+    [
+      "24 Google reviews",
+      "4.7 stars. A modest count. No quotes invented."
+    ]
+  ],
+  "gallery_title": "A morning truck, drawn.",
+  "gallery_text": "Warm illustrations. Not photos of La Jefa.",
+  "gallery_caps": [
+    "Morning light|Illustration.",
+    "Early hours|They open at 6:30 AM.",
+    "A cup, drawn|Not a menu photo."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "14889 Wellborn Rd, Wellborn, TX 77845",
+    "intro": "A fixed address on Wellborn Road.",
+    "hours": {
+      "Monday": "6:30 AM – 2:00 PM",
+      "Tuesday": "6:30 AM – 2:00 PM",
+      "Wednesday": "6:30 AM – 2:00 PM",
+      "Thursday": "6:30 AM – 2:00 PM",
+      "Friday": "6:30 AM – 2:00 PM",
+      "Saturday": "6:30 AM – 1:30 PM",
+      "Sunday": "Closed"
+    },
+    "hours_note": "Hours from the Google listing. A public listing notes that breakfast service wraps up before 9:30 AM. The door may still be open for the rest of the posted day. Call (979) 739-1047 if you are coming for breakfast late.",
+    "lat": 30.535306,
+    "lon": -96.301688,
+    "map_title": "Map of La Jefa Taqueria at 14889 Wellborn Rd, Wellborn",
+    "map_note": "Pin for 14889 Wellborn Rd. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "The morning",
+  "chips_h2": "Wellborn Road, from 6:30.",
+  "chips": [
+    "Breakfast tacos",
+    "Handmade tortillas",
+    "Gorditas",
+    "Saturday until 1:30",
+    "Sunday closed"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Come early if you want breakfast.",
+  "steps": [
+    [
+      "Go early for breakfast",
+      "A public note says breakfast service wraps up before 9:30 AM."
+    ],
+    [
+      "Find Wellborn Rd",
+      "14889 Wellborn Rd, Wellborn."
+    ],
+    [
+      "Order at the window",
+      "Tacos, gorditas, tortillas, or the breakfast plate described on the listing."
+    ],
+    [
+      "Call if you are unsure",
+      "(979) 739-1047. No public email was in the source file."
+    ]
+  ],
+  "cta": "Call La Jefa",
+  "cta2": "See the listing",
+  "contact_title": "Call the taqueria.",
+  "contact_text": "Call (979) 739-1047. The form on this demo is not delivered.",
+  "form_hint": "About how many people, and whether you need breakfast",
+  "today_title": "Facebook and a Google short link",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "A Facebook page is listed."
+    ],
+    [
+      false,
+      "No website of its own",
+      "The g.page link is a Google Business link, not a site."
+    ],
+    [
+      true,
+      "A street address",
+      "14889 Wellborn Rd."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Breakfast notes in one place",
+      "Including the 9:30 AM caveat."
+    ],
+    [
+      true,
+      "A Wellborn Road map",
+      "The listed pin."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 739-1047."
+    ],
+    [
+      true,
+      "Only published dishes",
+      "Tortillas, gorditas, and the described plate."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. No owned domain. The Google link is g.page, not a website.",
+  "domain_example": "lajefataqueria.com",
+  "src_short": "the public Google listing and Facebook",
+  "sources": [
+    "Address, phone, hours, 4.7 from 24 reviews, handmade tortillas, gorditas, breakfast plate (eggs, bacon, beans, potatoes), breakfast note before 9:30 AM, Facebook, g.page link that is not a website: verified fact sheet (Google / Exa place p58fmkycykz).",
+    "Facebook: https://facebook.com/109994058442933",
+    "The March 11, 2026 Around BCS food-truck guide (https://around-bcs.com/best-food-trucks-bryan-college-station/) did not name La Jefa when this page was written, so this demo does not claim a current feature there.",
+    "Map pin: Nominatim for 14889 Wellborn Rd, Wellborn, TX 77845 (30.5353060, -96.3016880)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}
