@@ -1,0 +1,14 @@
+Chef Nene — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, African and seafood categories, hours 11 a.m.–9 p.m. Mon–Sat, closed Sunday, Clover menu URL: place listing summarized at https://www.africanmeza.com/restaurant/chef-nene-houston
+- Dine-in, takeout, delivery, Black-owned attribute, conflicting Tuesday hours: https://dinepages.us/restaurants/texas/houston/chef-nene-houston
+- Delivery hours 11 a.m.–7 p.m.: https://postmates.com/store/chef-nene/HelUzdOhSmCFfAwrlJ-yjw
+
+Conflicts / left off the page:
+- Hours disagree (11–9 closed Sunday vs 11–7 daily). Grid omitted.
+- Clover menu https://chef-nene-houston.cloveronline.com/menu/all returned an error. Dishes named only inside a review were not copied onto the page.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

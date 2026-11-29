@@ -1,0 +1,181 @@
+{
+  "slug": "padres-cocina",
+  "layout": "restaurant",
+  "name": "Padre's Cocina",
+  "logo": "Padre's",
+  "city": "Dallas",
+  "st": "TX",
+  "phone": "(972) 803-5626",
+  "address": "4001 W Wheatland Rd, Dallas, TX 75237",
+  "lat": 32.6479935,
+  "lon": -96.8856568,
+  "font": "figtree",
+  "visual": "skillet",
+  "brand": {
+    "mode": "light",
+    "bg": "#f7f3ea",
+    "a1": "#14532d",
+    "a2": "#c2410c"
+  },
+  "cuisine": "Tex-Mex & American",
+  "eyebrow": "Tex-Mex · Wheatland · Dallas",
+  "h1": "Breakfast through dinner on *Wheatland.*",
+  "lead": "Padre's Cocina is a Tex-Mex restaurant at 4001 W Wheatland Rd in Dallas. Delivery menus run from eggs and hot cakes to fajitas, enchiladas and seafood dinners. The phone is (972) 803-5626.",
+  "badges": [
+    "4001 W Wheatland Rd",
+    "Breakfast and dinner",
+    "(972) 803-5626"
+  ],
+  "menu_title": "Sections on the delivery menu.",
+  "menu_intro": "These are section names and a few plates from DoorDash and Uber Eats. Prices on those apps are not copied.",
+  "menu": [
+    {
+      "title": "Eggs, meat and eggs, steak and eggs",
+      "text": "Breakfast sections. Sides named include hash browns, grits or home fries, and toast or biscuits."
+    },
+    {
+      "title": "Omelets",
+      "text": "Cheddar or Monterey Jack, on the menu notes."
+    },
+    {
+      "title": "Hot cakes, French toast and waffles",
+      "text": "Its own section. Pecans are listed as an add-on in the menu note."
+    },
+    {
+      "title": "Fajitas",
+      "text": "Served with guacamole, rice, beans, sour cream and tortillas, per the menu note."
+    },
+    {
+      "title": "Tacos and enchiladas",
+      "text": "A section of their own, with a señorita specials section beside them."
+    },
+    {
+      "title": "Nachos",
+      "text": "On the Tex-Mex side of the menu."
+    },
+    {
+      "title": "Seafood dinners",
+      "text": "The note says fries or a baked potato, salad or coleslaw, hushpuppies and onion rings."
+    },
+    {
+      "title": "Burgers and sandwiches",
+      "text": "Burgers, clubs, croissants and sandwiches are separate sections."
+    },
+    {
+      "title": "Kids' menus",
+      "text": "Separate breakfast and lunch kids' menus, American and Mexican."
+    }
+  ],
+  "menu_note": "Ask about today's specials. Chips and hot sauce are noted as complimentary for in-house dining on the delivery menu's own note.",
+  "drinks_title": "Aguas frescas are on the menu.",
+  "drinks_intro": "Uber Eats lists an aguas frescas section and a beverages section. Flavors were not in the text we read.",
+  "drinks": [
+    {
+      "title": "Aguas frescas",
+      "text": "A section on the delivery menu. Ask which flavors are blended."
+    },
+    {
+      "title": "Beverages",
+      "text": "A separate section. Names were not copied."
+    },
+    {
+      "title": "Call the cocina",
+      "text": "(972) 803-5626."
+    }
+  ],
+  "about": [
+    "Padre's Cocina sits on West Wheatland Road in Dallas, listed as Tex-Mex and also carrying American breakfast and dinner sections. The public spelling on Apple Maps is Padre's Cocina.",
+    "The skillet on this page is an illustration."
+  ],
+  "atmosphere_title": "Wheatland Road.",
+  "gallery": [
+    {
+      "title": "4001 W Wheatland",
+      "text": "Dallas, TX 75237."
+    },
+    {
+      "title": "Morning and night",
+      "text": "Eggs at open, fajitas and seafood dinners later."
+    },
+    {
+      "title": "In-house chips",
+      "text": "The menu note says chips and hot sauce are complimentary when you eat in."
+    }
+  ],
+  "why": [
+    {
+      "title": "A wide published menu",
+      "text": "Breakfast, Tex-Mex, burgers and seafood are all sections, not guesses."
+    },
+    {
+      "title": "Hours that mostly agree",
+      "text": "Zmenu and a delivery listing share the same day split."
+    },
+    {
+      "title": "One phone",
+      "text": "(972) 803-5626."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (972) 803-5626 to order or ask about a table."
+    },
+    {
+      "title": "Come by",
+      "text": "4001 W Wheatland Rd, Dallas."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "6 AM – 9 PM"
+    ],
+    [
+      "Tuesday",
+      "6 AM – 9 PM"
+    ],
+    [
+      "Wednesday",
+      "6 AM – 9 PM"
+    ],
+    [
+      "Thursday",
+      "6 AM – 9 PM"
+    ],
+    [
+      "Friday",
+      "6 AM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "6 AM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "6 AM – 8 PM"
+    ]
+  ],
+  "hours_note": "Zmenu (updated October 8, 2026) matches the day split on Postmates. Apple Maps shows a single 6 a.m.–9 p.m. line. Friday and Saturday until 10 are from Zmenu.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, hours: https://www.zmenu.com/padres-cocina-restaurant-dallas-75237-online-menu/",
+    "Menu sections and plate notes: https://www.doordash.com/store/padres-cocina-restaurant-dallas-51814737/",
+    "Aguas frescas and beverages sections, address: https://www.ubereats.com/store/padres-cocina-restaurant/MZqT0ZpQRAiCaXu3NGyyZQ",
+    "Tex-Mex category and address: https://maps.apple.com/place?place-id=ICF4E3EA96ED0974A"
+  ],
+  "conflicts": [
+    "Apple Maps does not show the later Friday and Saturday close. Noted under the table.",
+    "Delivery prices (including a seafood combo and a sirloin) were not printed."
+  ]
+}

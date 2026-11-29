@@ -1,0 +1,125 @@
+{
+  "slug": "tripps-tavern",
+  "layout": "restaurant",
+  "name": "Tripp's Tavern",
+  "logo": "Tripp's",
+  "city": "Rockdale",
+  "st": "TX",
+  "phone": "(512) 760-5495",
+  "address": "220 S Wilcox St, Rockdale, TX 76567",
+  "lat": 30.6508951,
+  "lon": -97.0044419,
+  "fb": "https://www.facebook.com/110317177081613",
+  "font": "bricolage",
+  "visual": "mug",
+  "brand": {
+    "mode": "dark",
+    "bg": "#10160f",
+    "a1": "#f59e0b",
+    "a2": "#84cc16"
+  },
+  "cuisine": "Sports bar",
+  "eyebrow": "Sports bar · Rockdale",
+  "h1": "A small-town bar on *Wilcox.*",
+  "lead": "Tripp's Tavern is at 220 S Wilcox St in Rockdale. The page calls it a small-town bar, cash only, with an ATM. In August and September 2026 the same page said they were waiting on a TABC license to reopen. Call before you go.",
+  "badges": [
+    "220 S Wilcox St",
+    "Cash only, per their page",
+    "(512) 760-5495"
+  ],
+  "menu_title": "No menu posted.",
+  "menu_intro": "The public posts we used are about reopening, not about food.",
+  "menu": [
+    {
+      "title": "Ask about today's specials",
+      "text": "No plate list was on the posts we read."
+    },
+    {
+      "title": "Sports bar",
+      "text": "That is the category on listings."
+    },
+    {
+      "title": "Cash only",
+      "text": "Their page says cash only, and that an ATM is available."
+    }
+  ],
+  "drinks_title": "When the license is in hand.",
+  "drinks_intro": "Their September 5, 2026 post said they were waiting on TABC licenses and could not wait to reopen. This page does not claim the bar is pouring.",
+  "drinks": [
+    {
+      "title": "Waiting, in their words",
+      "text": "August 10 and September 5, 2026 posts say they were dealing with licensing."
+    },
+    {
+      "title": "Ask before you drive",
+      "text": "A license date is not an opening night."
+    },
+    {
+      "title": "Call",
+      "text": "(512) 760-5495."
+    }
+  ],
+  "about": [
+    "Tripp's Tavern's own lines: a small-town bar, cash only, ATM on site. The August and September 2026 posts say the people running it were getting the place back open and waiting on the license.",
+    "A weekly hours grid is on some directories. The same Facebook page said they were not open yet, and another listing marks the location closed. Hours are not printed."
+  ],
+  "atmosphere_title": "Wilcox Street, Rockdale.",
+  "gallery": [
+    {
+      "title": "220 S Wilcox",
+      "text": "Rockdale, TX 76567."
+    },
+    {
+      "title": "Cash only",
+      "text": "Their page says so, and mentions an ATM."
+    },
+    {
+      "title": "Call first",
+      "text": "Reopening was the news, not a confirmed open sign."
+    }
+  ],
+  "why": [
+    {
+      "title": "Their own words",
+      "text": "Small-town bar, cash only, ATM, waiting on the license."
+    },
+    {
+      "title": "The address is stable",
+      "text": "220 S Wilcox St shows up with this phone."
+    },
+    {
+      "title": "Hours left off",
+      "text": "Printing old hours would ignore the reopen posts."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (512) 760-5495 and ask if the doors are open."
+    },
+    {
+      "title": "Come by",
+      "text": "220 S Wilcox St, Rockdale. Bring cash if they are."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "Hours are not printed. A Facebook-sourced grid shows Monday–Friday 3 p.m.–midnight, Saturday noon–1 a.m., Sunday noon–midnight. Their 2026 posts said they were not open yet, and one listing reports the location closed.",
+  "contact_text": "Call the tavern. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, cash only, ATM, reopen posts of Aug 10 and Sept 5, 2026, and a hours grid: https://www.bars10.com/US/Rockdale/110317177081613/Tripp%27s-Tavern",
+    "Sports bar category and a closed flag: https://www.checkle.com/biz/tripps-tavern-rockdale",
+    "Address and phone: https://www.waze.com/live-map/directions/us/tx/rockdale/tripps-tavern?to=place.ChIJ7c52UxNTRIYRFoSIbqncXvc"
+  ],
+  "conflicts": [
+    "Saturday close is midnight on one directory and 1 a.m. on the Facebook grid. Neither is printed, because open status was not confirmed.",
+    "A license tracker that placed the bar on a different street was not used."
+  ]
+}

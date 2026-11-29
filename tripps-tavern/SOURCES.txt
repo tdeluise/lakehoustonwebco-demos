@@ -1,0 +1,14 @@
+Tripp's Tavern — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, cash only, ATM, reopen posts of Aug 10 and Sept 5, 2026, and a hours grid: https://www.bars10.com/US/Rockdale/110317177081613/Tripp%27s-Tavern
+- Sports bar category and a closed flag: https://www.checkle.com/biz/tripps-tavern-rockdale
+- Address and phone: https://www.waze.com/live-map/directions/us/tx/rockdale/tripps-tavern?to=place.ChIJ7c52UxNTRIYRFoSIbqncXvc
+
+Conflicts / left off the page:
+- Saturday close is midnight on one directory and 1 a.m. on the Facebook grid. Neither is printed, because open status was not confirmed.
+- A license tracker that placed the bar on a different street was not used.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

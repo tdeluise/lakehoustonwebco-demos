@@ -1,0 +1,185 @@
+{
+  "slug": "szechuan-bistro",
+  "layout": "restaurant",
+  "name": "Szechuan Bistro",
+  "logo": "Szechuan",
+  "city": "Sugar Land",
+  "st": "TX",
+  "phone": "(346) 398-9999",
+  "address": "19828 Southwest Fwy, Sugar Land, TX 77479",
+  "lat": 29.593301,
+  "lon": -95.6287158,
+  "map_note": "The pin is the Southwest Freeway frontage in the 77479 ZIP. The street number did not match a rooftop geocode. Use the address when you navigate.",
+  "font": "unbounded",
+  "visual": "chili",
+  "brand": {
+    "mode": "dark",
+    "bg": "#14080a",
+    "a1": "#e11d2e",
+    "a2": "#f5d061"
+  },
+  "cuisine": "Szechuan",
+  "eyebrow": "Szechuan · Sugar Land",
+  "h1": "Chili oil and *cold appetizers.*",
+  "lead": "Szechuan Bistro is a Chinese restaurant at 19828 Southwest Fwy in Sugar Land. The ordering menu names Sichuan cold plates, and the phone on the listings is (346) 398-9999.",
+  "badges": [
+    "19828 Southwest Fwy",
+    "Ordering menu online",
+    "(346) 398-9999"
+  ],
+  "menu_title": "From the ordering menu.",
+  "menu_intro": "Prices below are from the restaurant's own online ordering page, checked November 29, 2026. Confirm before you order.",
+  "menu": [
+    {
+      "title": "Cucumber salad",
+      "text": "Smashed cucumber with garlic and sesame oil.",
+      "price": "$8"
+    },
+    {
+      "title": "Spicy lotus root cubes",
+      "text": "Lotus root with dried chili and Sichuan pepper.",
+      "price": "$5"
+    },
+    {
+      "title": "Sichuan cold jelly noodles",
+      "text": "Cold noodles in chili oil, soy, vinegar and Sichuan pepper.",
+      "price": "$6"
+    },
+    {
+      "title": "Mouthwatering chicken",
+      "text": "Bone-in chicken in a spicy tangy sauce, with sesame and peanuts.",
+      "price": "$10"
+    },
+    {
+      "title": "Sliced beef and tendon in chili sauce",
+      "text": "Beef and tripe in chili oil, with peanuts and cilantro.",
+      "price": "$12"
+    },
+    {
+      "title": "Edamame, steamed",
+      "text": "Boiled in salted water. A spicy edamame is also listed.",
+      "price": "$6"
+    },
+    {
+      "title": "Garlic pork belly slices",
+      "text": "Thin pork belly with garlic, soy and chili oil.",
+      "price": "$10"
+    },
+    {
+      "title": "Pork ears in chili oil",
+      "text": "On the cold appetizer list.",
+      "price": "$8"
+    }
+  ],
+  "menu_note": "The ordering menu continues into pork, beef and other plates, including three-pepper dishes and boiled beef. Ask about today's specials.",
+  "drinks_title": "Tea and the rest of the list.",
+  "drinks_intro": "A full bar list was not on the cold-appetizer page we read. A restaurant listing mentions jasmine tea among meals people order.",
+  "drinks": [
+    {
+      "title": "Ask about tea",
+      "text": "Jasmine tea is mentioned in a listing write-up of meals. It is not priced here."
+    },
+    {
+      "title": "The rest of the menu",
+      "text": "Hot plates are on the same ordering site. This preview shows the cold appetizers we read in full."
+    },
+    {
+      "title": "Call the bistro",
+      "text": "(346) 398-9999. The ordering page itself left the phone field blank."
+    }
+  ],
+  "about": [
+    "Szechuan Bistro sits on Southwest Freeway in Sugar Land. Listings describe Sichuan cooking alongside familiar Chinese-American plates, in a dine-in room with takeout.",
+    "The pepper on this page is an illustration."
+  ],
+  "atmosphere_title": "A bistro on the freeway frontage.",
+  "gallery": [
+    {
+      "title": "Southwest Freeway",
+      "text": "19828 Southwest Fwy, Sugar Land, TX 77479."
+    },
+    {
+      "title": "Cold plates first",
+      "text": "Cucumber, lotus root, jelly noodles and mouthwatering chicken are on the ordering menu."
+    },
+    {
+      "title": "Later on Friday",
+      "text": "The ordering page closes Friday at 10 p.m. and opens Saturday and Sunday at noon."
+    }
+  ],
+  "why": [
+    {
+      "title": "A menu with prices",
+      "text": "Cold appetizers are priced on the restaurant's ordering page."
+    },
+    {
+      "title": "Sichuan heat, labeled",
+      "text": "Several cold plates are marked spicy on that menu."
+    },
+    {
+      "title": "Hours from the same page",
+      "text": "The weekly grid matches the ordering site, not a third-party guess."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (346) 398-9999 or use the restaurant's ordering page."
+    },
+    {
+      "title": "Come by",
+      "text": "19828 Southwest Fwy, Sugar Land. The map pin is approximate."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "11 AM – 9:30 PM"
+    ],
+    [
+      "Tuesday",
+      "11 AM – 9:30 PM"
+    ],
+    [
+      "Wednesday",
+      "11 AM – 9:30 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM – 9:30 PM"
+    ],
+    [
+      "Friday",
+      "11 AM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "12 PM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "12 PM – 9:30 PM"
+    ]
+  ],
+  "hours_note": "Hours are the online business hours on szechuanbistro.kwickmenu.com. Restaurantji shows Saturday open at 11 a.m. and Friday closing at 9:30 p.m. The table follows the ordering page.",
+  "contact_text": "Reserve or order by phone. This form does not send a request. The ordering page has its own reservation link; this preview does not use it.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, hours, cold-appetizer names and prices: https://szechuanbistro.kwickmenu.com/",
+    "Phone, address, Chinese / Szechuan category: https://www.restaurantji.com/tx/sugar-land/szechuan-bistro-/",
+    "More hot plates (pork and beef) on a delivery menu: https://www.ubereats.com/store/szechuan-bistro-19828-southwest-fwy/KQc8Y2yLU8qe3Yi2P0YWYA"
+  ],
+  "conflicts": [
+    "Saturday open and Friday close differ between the ordering page and Restaurantji. Ordering page used.",
+    "Map pin is approximate; rooftop geocode missed the street number.",
+    "The ordering site shows a logo image. It is not used on this page."
+  ]
+}

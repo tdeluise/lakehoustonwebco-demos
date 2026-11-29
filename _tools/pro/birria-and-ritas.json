@@ -1,0 +1,175 @@
+{
+  "slug": "birria-and-ritas",
+  "layout": "restaurant",
+  "name": "Birria & Ritas Bar & Grill",
+  "logo": "Birria & Ritas",
+  "city": "Pinehurst",
+  "st": "TX",
+  "phone": "(936) 548-6560",
+  "address": "32360 TX-249, Suite 140, Pinehurst, TX 77362",
+  "lat": 30.1355853,
+  "lon": -95.6545753,
+  "font": "abril",
+  "visual": "birria",
+  "brand": {
+    "mode": "dark",
+    "bg": "#1a0a0a",
+    "a1": "#ff4d3a",
+    "a2": "#84cc16"
+  },
+  "cuisine": "Birria & Latin grill",
+  "eyebrow": "Birria · Hwy 249 · Pinehurst",
+  "h1": "Birria, ritas, and the *249* corridor.",
+  "lead": "Birria & Ritas Bar & Grill opened June 6, 2026, at 32360 Hwy 249, Suite 140, in Pinehurst. A Community Impact story, from a representative, lists birria plates plus a wider Latin menu.",
+  "badges": [
+    "Suite 140, Hwy 249",
+    "Opened June 6, 2026",
+    "(936) 548-6560"
+  ],
+  "menu_title": "What the opening story lists.",
+  "menu_intro": "The June 2026 story is the source for these names. Prices are not on that story, so none are shown.",
+  "menu": [
+    {
+      "title": "Birria tacos",
+      "text": "Named with the other birria plates."
+    },
+    {
+      "title": "Quesabirria",
+      "text": "On the birria list in the opening story."
+    },
+    {
+      "title": "Birria enchiladas, flautas, fries and nachos",
+      "text": "All named as birria options."
+    },
+    {
+      "title": "Birria burritos and birria pizza",
+      "text": "Both are in the same sentence of the story."
+    },
+    {
+      "title": "Carne asada and carnitas",
+      "text": "Named beyond the birria list, with burgers and seafood."
+    },
+    {
+      "title": "Bowls",
+      "text": "On the wider menu the representative described."
+    },
+    {
+      "title": "Arepas and patacones",
+      "text": "Described as Latin fusion dishes."
+    },
+    {
+      "title": "Aguas frescas and dessert",
+      "text": "Plus a children's menu, in the same story."
+    }
+  ],
+  "menu_note": "The restaurant's site is www.birriaandritasbargrill.com. Ask about today's specials.",
+  "drinks_title": "Ritas, by the name.",
+  "drinks_intro": "The name says ritas. A margarita list with prices was not in the story.",
+  "drinks": [
+    {
+      "title": "Ritas",
+      "text": "In the name. Flavors were not itemized in the sources used here."
+    },
+    {
+      "title": "Aguas frescas",
+      "text": "Named in the opening story, with dessert."
+    },
+    {
+      "title": "A bar and grill",
+      "text": "That is the published category, with a reservation link on the place listing."
+    }
+  ],
+  "about": [
+    "The restaurant opened on Highway 249 in Pinehurst with a menu centered on birria and other Latin plates. The story credits a representative of the restaurant for the dish list.",
+    "Hours on two listings match: 11 a.m. to 9 p.m. most days, and to 10 p.m. Friday and Saturday."
+  ],
+  "atmosphere_title": "A grill on Highway 249.",
+  "gallery": [
+    {
+      "title": "Suite 140",
+      "text": "32360 Hwy 249, Pinehurst, TX 77362."
+    },
+    {
+      "title": "Opened June 6, 2026",
+      "text": "Reported by Community Impact."
+    },
+    {
+      "title": "Birria, several ways",
+      "text": "Tacos, quesabirria, enchiladas, fries, nachos, burritos and pizza."
+    }
+  ],
+  "why": [
+    {
+      "title": "A sourced menu",
+      "text": "Dish names come from a news story, not a guess."
+    },
+    {
+      "title": "More than birria",
+      "text": "Carne asada, carnitas, burgers, seafood, arepas and patacones are in that story."
+    },
+    {
+      "title": "A public site",
+      "text": "birriaandritasbargrill.com is the website on the place listing."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (936) 548-6560 to reserve or order."
+    },
+    {
+      "title": "Come by",
+      "text": "32360 TX-249, Suite 140, Pinehurst."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Tuesday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Wednesday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Friday",
+      "11 AM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "11 AM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "11 AM – 9 PM"
+    ]
+  ],
+  "hours_note": "Hours match a place listing and Zmenu (updated August 27, 2026).",
+  "contact_text": "Reserve or order by phone. This form does not send a request. A third-party reservation link exists; this preview dials the phone instead.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Opening date, address, dish list, aguas frescas, desserts, children's menu, website: https://communityimpact.com/tomball-magnolia/dining/birria-ritas-bar-grill-now-open-in-pinehurst/",
+    "Phone, hours, email not used, reservation link not used: place listing for Birria & ritas bar & grill, 32360 TX-249 Ste 140.",
+    "Hours cross-check: https://www.zmenu.com/birria-and-ritas-bar-and-grill-pinehurst-77362-online-menu/"
+  ],
+  "conflicts": [
+    "A DoorDash price for three birria tacos was not printed.",
+    "A public email on the place listing is not shown on this page."
+  ]
+}

@@ -1,0 +1,15 @@
+Section 3301 Bar & Eats — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, Facebook, bar: place listing for Section 3301 - Bar & Eats, 3301 Louetta Rd, Spring (phone +1 346-443-4333).
+- Own posts (opening Nov 2–3 2026, grand opening Nov 21–22, Sugarlands Shine on the cocktail menu, neighborhood sports bar): https://www.foodyas.com/US/Spring/109093064943847/Section-3301---Bar-%26-Eats
+- Gluten-free on request and the line about cold beer, eats and games: same Facebook-sourced listing.
+- Suite 204: https://www.bars10.com/US/Spring/109093064943847/Section-3301---Bar-%26-Eats
+
+Conflicts / left off the page:
+- Hours conflict between a daily 11 a.m.–midnight listing (https://comingsoonproject.com/project/section-3301-bar-eats-spring-78f86a/) and the bars10 weekly grid. Hours omitted.
+- Opening-day $3 drink prices were a dated special and are not shown as the regular menu.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.
