@@ -3,10 +3,17 @@
 One folder per business: `/<slug>/index.html`. Served by GitHub Pages at
 `https://lakehoustonwebco.com/<slug>/` (custom domain via `CNAME`; old github.io links redirect).
 
-Every demo keeps `<meta name="robots" content="noindex">` and the footer
-"Demo site prepared by Lake Houston Web Co". Remove both only when a client
-pays and the site moves to their own domain. Photo credits and fact notes live
-in each folder's `SOURCES.txt`.
+Every unlaunched demo keeps `<meta name="robots" content="noindex">`, the footer
+"Demo site prepared by Lake Houston Web Co", and a bar at the top: keep the
+site for $29/month, cancel anytime. `"launched": true` in the business JSON
+removes all three. The Square checkout Worker sets that field when a
+subscription starts, and sets it back to false if the subscription is canceled
+or deactivated. Photo credits and fact notes live in each folder's `SOURCES.txt`.
+
+The offer itself (price, button labels, Square link, Spanish line) lives in
+`_tools/offer.py`. Until `SQUARE_CHECKOUT_URL` is set in `config/square.json`
+or the environment, the button is a text to (979) 355-0557. Setup for taking
+payment: `checkout-api/README.md`. Owners land on `/welcome/` after they pay.
 
 ## Data-driven sites and the owner editor
 
@@ -15,6 +22,17 @@ Rebuild with `python3 _tools/build_demos.py . [slug ...]` (a GitHub Action also 
 
 Paying customers can edit their own site from their phone (hours, announcements, specials, menu,
 photos, phone, tagline, About) at `/editor/`. Setup and per-customer steps: `editor-api/README.md`.
+
+## $29/month bar
+
+Both generators print the bar, so a new demo gets it without a separate edit.
+Hand-edited pro pages are not rebuilt from JSON. `_tools/insert_offer.py` only
+inserts the marked bar blocks; run it again after the Square URL is set and it
+refreshes those blocks and nothing else.
+
+Restaurants, taquerias, panaderias, and similar businesses (decided from the
+name and category already in the JSON, not from the city) also get
+"Quédesela por $29 al mes".
 
 ## Search and AI data (schema.org)
 

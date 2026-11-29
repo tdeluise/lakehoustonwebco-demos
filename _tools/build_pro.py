@@ -7,6 +7,10 @@ pages; generic copy describes the trade, never invents reviews, prices or awards
 
 Usage: python3 _tools/build_pro.py <output_root> [slug ...]   (no slugs = build all)
 Data:  _tools/pro/<slug>.json, one business per file.
+
+"launched": true in the JSON is the live site: no demo banner, no demo footer,
+no noindex, no offer bar, and the contact form opens the owner's own phone or
+email (only if that phone or email is already in the JSON).
 """
 import glob
 import hashlib
@@ -19,8 +23,8 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+from offer import SUBMIT_QUOTE_JS, bar_block, head_block, owner_destination, spanish_eligible  # noqa: E402
 from schema import local_business, script_tag  # noqa: E402
-import offer  # noqa: E402
 DATA = os.path.join(HERE, "pro")
 
 
@@ -828,15 +832,11 @@ function bkUpd(){const p=[];if(bk.s.length)p.push(bk.s.join(' + '));if(bk.d)p.pu
   const el=$('#bkSum');if(el)el.textContent=p.length?p.join(' · '):'Nothing picked yet.';note(p.length?'Booking request: '+p.join(', ')+'. ':'')}
 $$('.bk-s').forEach(b=>b.onclick=()=>{b.classList.toggle('on');bk.s=[...$$('.bk-s.on')].map(x=>x.textContent);bkUpd()});
 ['d','t'].forEach(k=>$$('.bk-'+k).forEach(b=>b.onclick=()=>{$$('.bk-'+k).forEach(x=>x.classList.remove('on'));b.classList.add('on');bk[k]=b.textContent;bkUpd()}));
-function submitQuote(e){e.preventDefault();const f=$('#quote');
- if(f.dataset.live){const v=[...f.querySelectorAll('input,select,textarea')].map(x=>x.value.trim());
-  const msg='Website request for '+f.dataset.biz+'\\nName: '+v[0]+'\\nPhone: '+v[1]+'\\nEmail: '+v[2]+'\\nService: '+v[3]+'\\n'+v[4];
-  if(f.dataset.sms){location.href='sms:'+f.dataset.sms+'?&body='+encodeURIComponent(msg)}
-  else if(f.dataset.email){location.href='mailto:'+f.dataset.email+'?subject='+encodeURIComponent('Website request')+'&body='+encodeURIComponent(msg)}}
- $('#formFields').style.display='none';$('#thanks').style.display='block';return false}
+%%SUBMIT%%
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 $$('.reveal').forEach(el=>io.observe(el));
 """
+JS = JS.replace("%%SUBMIT%%", SUBMIT_QUOTE_JS)
 
 
 def lum(hexc):
@@ -921,33 +921,41 @@ def page(b):
     opts = "".join(f"<option>{e(s[0])}</option>" for s in b["services"]) + "<option>Something else</option>"
     src_name = b.get("src_short", "the business's public Facebook page")
     social = b.get("fb") or (f'https://www.instagram.com/{b["ig"]}/' if b.get("ig") else "")
-    live = bool(b.get("launched"))
-    if live:
-        presence_html = ""
-    nav_links = ([] if live else [("online", "Online Today")]) + [("services", "Services"), (mod_id, mod_label), ("about", "About"), ("process", "How It Works"), ("contact", "Contact")]
+    nav_links = [("online", "Online Today"), ("services", "Services"), (mod_id, mod_label), ("about", "About"), ("process", "How It Works"), ("contact", "Contact")]
     nav = "".join(f'<a href="#{i}">{t}</a>' for i, t in nav_links)
     desc = b.get("meta", b["lead"])[:155]
     callbar = f'<a class="callbar" href="tel:{tel(phone)}">Call {e(phone)}</a>' if phone else f'<a class="callbar" href="#contact">{e(cta)}</a>'
     ph_placeholder = phone or "(555) 555-0100"
 
-    keepbar = offer.bar_html(b)
-    keep_css = offer.CSS if keepbar else ""
-    if live:
-        footer_note = "" if b.get("credit") is False else 'Website by <a href="https://lakehoustonwebco.com/" style="color:inherit">Lake Houston Web Co</a>'
-    else:
-        footer_note = f'Demo site prepared by Lake Houston Web Co. Not an official site. Facts from {e(src_name)} as of {e(b.get("viewed", "Nov 2026"))}.'
-    # Live sites: the request form opens a text (or email) to the business, filled in. No server needed.
-    contact = tel(phone) if phone else ""
-    form_attrs = (f' data-live="1" data-sms="{e(contact)}" data-email="{e(b.get("email", ""))}" data-biz="{e(name)}"' if live else "")
     ld = script_tag(local_business(b, kind=b.get("ind"), phone=phone, same_as=[social], description=desc))
+    launched = bool(b.get("launched"))
+    if launched:
+        # The "online today" comparison is a demo pitch. A live site doesn't show it.
+        presence_html = ""
+        nav_links = [item for item in nav_links if item[0] != "online"]
+        nav = "".join(f'<a href="#{i}">{t}</a>' for i, t in nav_links)
+    offer_head = "" if launched else head_block()
+    offer_bar = "" if launched else bar_block(name, b.get("slug") or key, spanish_eligible(b))
+    robots = "" if launched else '<meta name="robots" content="noindex, nofollow">\n'
+    demo_banner = "" if launched else f'<div class="demo">Website concept preview, prepared for {e(name)}</div>\n'
+    send = owner_destination(b) if launched else ""
+    send_attr = f' data-send="{e(send)}"' if send else ""
+    if launched and send:
+        thanks_html = f"{e(name)} will get back to you soon."
+    elif launched:
+        thanks_html = "Please call the phone number on this page."
+    else:
+        thanks_html = f'{e(name)} will get back to you soon.<br><small>(Demo form: nothing was sent.)</small>'
+    footer_note = "" if launched else (
+        f'<span>Demo site prepared by Lake Houston Web Co. Not an official site. Facts from {e(src_name)} as of {e(b.get("viewed", "Nov 2026"))}.</span>'
+    )
 
     return f'''<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{"" if live else '<meta name="robots" content="noindex, nofollow">'}
-<title>{e(name)}</title>
+{robots}<title>{e(name)}</title>
 <meta name="description" content="{e(desc)}">
 {ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -957,12 +965,11 @@ def page(b):
 :root{{--bg:{bg};--bg2:{bg2};--card:{card};--line:{line};--text:{text};--muted:{muted};--a1:{a1};--a2:{a2};--on:{on};
 --navbg:{navbg};--glow1:{glow1};--glow2:{glow2};--tint:{tint};--disp:{font[0]};--dw:{font[2]};color-scheme:{mode}}}
 .ba,.sweep-card{{--before:{tex[0]};--after:{tex[1]}}}
-{CSS}{keep_css}
+{CSS}
 </style>
-</head>
+{offer_head}</head>
 <body>
-{keepbar}
-<nav>
+{offer_bar}{demo_banner}<nav>
   <div class="wrap">
     <a href="#top" class="logo" aria-label="{e(name)} home"><span class="logo-mark">{e(logo[0])}</span><span class="logo-sub">{"<br>".join(e(x) for x in logo[1].split("|"))}</span></a>
     <div class="nav-links" id="navLinks">{nav}</div>
@@ -1010,7 +1017,7 @@ def page(b):
       <p>{e(b.get("contact_text", "Call, message or send a request below. Photos help with a faster quote."))}</p>
       {"".join(rows)}
     </div>
-    <form id="quote" class="reveal" onsubmit="return submitQuote(event)"{form_attrs}>
+    <form id="quote"{send_attr} class="reveal" onsubmit="return submitQuote(event)">
       <div id="formFields" style="display:grid;gap:16px">
         <div class="row2"><label class="f">Name<input required placeholder="Your name"></label><label class="f">Phone<input type="tel" placeholder="{e(ph_placeholder)}"></label></div>
         <label class="f">Email<input type="email" placeholder="you@email.com"></label>
@@ -1018,14 +1025,14 @@ def page(b):
         <label class="f">Details<textarea id="details" rows="4" placeholder="{e(b.get("form_hint", "Tell us about the job, the size and your address"))}"></textarea></label>
         <button class="btn btn-primary" type="submit" style="justify-content:center">{e(b.get("submit", "Send My Request"))}</button>
       </div>
-      <div class="thanks" id="thanks"><h3>Thanks!</h3><p style="color:var(--muted)">{e(name)} will get back to you soon.<br>{"" if live else "<small>(Demo form: nothing was sent.)</small>"}</p></div>
+      <div class="thanks" id="thanks"><h3>Thanks!</h3><p style="color:var(--muted)">{thanks_html}</p></div>
     </form>
   </div>
 </section>
 <footer>
   <div class="wrap">
     <a href="#top" class="logo"><span class="logo-mark" style="font-size:1.25rem">{e(logo[0])}</span></a>
-    <span>{footer_note}</span>
+    {footer_note}
     {f'<a href="{e(social)}" target="_blank" rel="noopener">Facebook ↗</a>' if b.get("fb") else (f'<a href="{e(social)}" target="_blank" rel="noopener">Instagram ↗</a>' if social else "")}
   </div>
 </footer>

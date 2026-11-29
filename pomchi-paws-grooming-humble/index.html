@@ -209,8 +209,37 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 </style>
+<!-- lhwc-offer:head -->
+<style id="lhwc-offer-style">
+.lhwc-offer{position:relative;z-index:40;background:#0d2b2f;color:#f4f7f6;font:600 0.98rem/1.45 "Segoe UI",system-ui,sans-serif;padding:12px 52px 12px 16px}
+.lhwc-offer-row{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.lhwc-offer p{margin:0}
+.lhwc-offer-text{flex:1 1 280px;text-wrap:pretty}
+.lhwc-offer strong{font-weight:800}
+.lhwc-offer-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:44px;padding:8px 16px;border-radius:999px;background:#f2b134;color:#0d2b2f !important;text-decoration:none;font-weight:800;line-height:1.15}
+.lhwc-offer-btn-es{font-size:.82rem;font-weight:700}
+.lhwc-offer-es{max-width:1040px;margin:6px auto 0 !important;font-weight:650}
+html.lhwc-offer-off #lhwc-offer{display:none}
+.lhwc-offer-x{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:#f4f7f6;font-size:1.5rem;line-height:1;cursor:pointer}
+.lhwc-offer-btn:focus-visible,.lhwc-offer-x:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:560px){.lhwc-offer{font-size:.92rem;padding-right:50px}}
+@media (forced-colors: active){.lhwc-offer{border:1px solid CanvasText}}
+@media (prefers-reduced-motion: reduce){.lhwc-offer,.lhwc-offer-btn{transition:none}}
+</style>
+<script>try{if(sessionStorage.getItem('lhwc-offer-dismissed')==='1')document.documentElement.classList.add('lhwc-offer-off')}catch(e){}</script>
+<!-- /lhwc-offer:head -->
 </head>
 <body>
+<!-- lhwc-offer:bar -->
+<div id="lhwc-offer" class="lhwc-offer" role="region" aria-label="Keep this website">
+  <div class="lhwc-offer-row">
+    <p class="lhwc-offer-text">This website was made for <strong>PomChi Paws Grooming</strong>. Keep it for $29/month, cancel anytime.</p>
+    <a class="lhwc-offer-btn" href="sms:+19793550557?body=I%20want%20to%20keep%20the%20website%20you%20made%20for%20PomChi%20Paws%20Grooming%20%28pomchi-paws-grooming-humble%29.">Make it mine</a>
+  </div>
+  <button type="button" class="lhwc-offer-x" aria-label="Dismiss offer">×</button>
+</div>
+<script>(function(){var bar=document.getElementById('lhwc-offer');if(!bar)return;var btn=bar.querySelector('.lhwc-offer-x');if(!btn)return;btn.addEventListener('click',function(){document.documentElement.classList.add('lhwc-offer-off');try{sessionStorage.setItem('lhwc-offer-dismissed','1')}catch(err){}});})();</script>
+<!-- /lhwc-offer:bar -->
 <div class="demo">Website concept preview, prepared for PomChi Paws Grooming</div>
 <nav>
   <div class="wrap">

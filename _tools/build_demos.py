@@ -9,7 +9,8 @@ Usage: python3 build_demos.py <output_root> [slug ...]   (no slugs = build all)
 
 Per-business switches in the JSON:
   "launched": true  -> the client's real, live site: search engines may index it,
-                       and the footer shows a "Website by Lake Houston Web Co" credit.
+                       the "Make it mine" bar is left off, and the footer shows a
+                       "Website by Lake Houston Web Co" credit.
   "credit": false   -> on a launched site, leave the credit off (owner said no).
 
 Owner-editable extras (all optional):
@@ -25,9 +26,9 @@ import os
 import sys
 from datetime import date
 
+from offer import bar_block, head_block, spanish_eligible
 from online_section import section as online_section, CSS as ONLINE_CSS
 from schema import local_business, script_tag
-import offer
 
 PROPER = {"Mexican", "Salvadoran", "Tex-Mex", "Honduran", "Cajun", "Creole", "Haitian", "Jamaican", "Thai", "Chinese", "Vietnamese",
           "Korean", "Italian", "Cuban", "Guatemalan", "Peruvian", "Colombian", "Venezuelan", "Filipino", "Indian", "Greek",
@@ -302,11 +303,11 @@ def page(b):
         nav.append('<a href="#reviews">Reviews</a>')
     head_cta = f'<a class="pill" href="tel:{tel(phone)}">Call</a>' if phone else (f'<a class="pill" href="{e(maps(locs[0]["address"]))}" target="_blank" rel="noopener">Directions</a>' if locs else "")
 
-    keepbar = offer.bar_html(b)
-    if keepbar:
-        extra_css += "\n" + offer.CSS
     ld = script_tag(local_business(b, kind=b["theme"], phone=phone, same_as=[b.get("facebook", "")],
                                    description=b["tagline"], hours=locs[0].get("hours") if locs else None))
+    launched = bool(b.get("launched"))
+    offer_head = "" if launched else head_block()
+    offer_bar = "" if launched else bar_block(name, b["slug"], spanish_eligible(b))
 
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -370,9 +371,9 @@ figcaption {{ color: var(--muted); font-weight: 600; }}
 @media (max-width: 560px) {{ .top nav a:not(.pill) {{ display:none; }} .hero {{ padding-top: 36px; }} }}
 @media (prefers-reduced-motion: reduce) {{ html {{ scroll-behavior: auto; }} }}{extra_css}
 </style>
-</head>
+{offer_head}</head>
 <body>
-{keepbar}<header class="top"><div class="in"><a class="brand" href="#">{e(b.get("short", name))}</a><nav>{"".join(nav)}{head_cta}</nav></div></header>
+{offer_bar}<header class="top"><div class="in"><a class="brand" href="#">{e(b.get("short", name))}</a><nav>{"".join(nav)}{head_cta}</nav></div></header>
 <div class="motif" aria-hidden="true"></div>{notice}
 <main>
 <section class="hero">

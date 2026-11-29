@@ -13,6 +13,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from offer import email_keep_sentence  # noqa: E402
+
 SIGNATURE = ["Todd DeLuise", "Lake Houston Web Co", "(979) 355-0557", "lakehoustonwebco.com"]
 # CAN-SPAM requires a valid physical postal address in every commercial email.
 POSTAL_ADDRESS = "2032 Legacy Ln, College Station, TX 77840"
@@ -23,8 +26,7 @@ def paragraph(call_button):
     has = ("a quote request form and a tap-to-call button" if call_button
            else "and a quote request form")
     return ("It has your services, a side-by-side look at where you stand online today, "
-            f"{has}. If you like it, tap \"Make it mine\" at the top of the page to keep it for "
-            "$29 a month. Cancel anytime, no contract. If not, no worries.")
+            f"{has}. I can add your real photos, prices and hours. {email_keep_sentence()}")
 
 
 def build(hook, url, call_button, image):

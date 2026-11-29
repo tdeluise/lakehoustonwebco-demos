@@ -1,8 +1,10 @@
 """Build local search landing pages for lakehoustonwebco.com.
 Run from repo root: python3 _tools/seo/build_local.py"""
-import json, glob, os, re, collections, datetime, html
+import json, glob, os, re, sys, collections, datetime, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, "_tools"))
+from offer import OFFER_SHORT, PRICE_DISPLAY, PRICE_PER  # noqa: E402
 home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 CSS = re.search(r"<style>(.*?)</style>", home, re.S).group(1)
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">'
@@ -55,7 +57,7 @@ INDUSTRIES = [
 
 def page(path, title, desc, h1, lede, body, crumbs, schema_area):
     url = "https://lakehoustonwebco.com/" + path
-    schema = {"@context":"https://schema.org","@type":"ProfessionalService","name":"Lake Houston Web Co","url":"https://lakehoustonwebco.com/","telephone":"+1-979-355-0557","email":MAIL,"priceRange":"$29/month","founder":{"@type":"Person","name":"Todd De Luise"},"areaServed":schema_area,"description":desc}
+    schema = {"@context":"https://schema.org","@type":"ProfessionalService","name":"Lake Houston Web Co","url":"https://lakehoustonwebco.com/","telephone":"+1-979-355-0557","email":MAIL,"priceRange":PRICE_PER,"founder":{"@type":"Person","name":"Todd De Luise"},"areaServed":schema_area,"description":desc}
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,10 +97,10 @@ def page(path, title, desc, h1, lede, body, crumbs, schema_area):
 </section>
 <section aria-label="Price">
 <div class="ticket">
-<div class="main"><span class="was"><s>$2,000</s> typical agency price</span><b>$29</b><span>A month to keep your site live</span></div>
-<div><b>$0</b><span>Up front. Pay only if you keep it</span></div>
-<div><b>Anytime</b><span>Cancel with no contract</span></div>
-<div><b>Free</b><span>Edits from your phone, any time</span></div>
+<div class="main"><span class="was"><s>$2,000</s> typical agency price</span><b>{PRICE_DISPLAY}</b><span>A month to keep the site. Cancel anytime.</span></div>
+<div><b>$0</b><span>To see your free preview</span></div>
+<div><b>Anytime</b><span>Cancel, and the page goes back to a demo</span></div>
+<div><b>Edits</b><span>Text me when hours or prices change</span></div>
 </div>
 </section>
 {body}
@@ -107,8 +109,8 @@ def page(path, title, desc, h1, lede, body, crumbs, schema_area):
 <ol class="steps">
 <li><h3>I build a preview</h3><p>From your public listing: name, hours, address and real reviews. Nothing made up.</p></li>
 <li><h3>You look it over</h3><p>I text you the link. Tell me what you'd change.</p></li>
-<li><h3>It goes live</h3><p>Tap \"Make it mine\", pay $29 a month, and your site goes live in minutes.</p></li>
-<li><h3>Change it from your phone</h3><p>Update hours, specials and photos yourself, or just text me.</p></li>
+<li><h3>You keep it</h3><p>It's {PRICE_PER}. Cancel anytime, and the page goes back to a demo.</p></li>
+<li><h3>Text me for changes</h3><p>New hours or prices? Text me. That's part of keeping the site.</p></li>
 </ol>
 </section>
 <section class="contact" id="contact">
@@ -155,7 +157,7 @@ for slug, name, where, near, detail in CITIES:
 {built}
 <ul class="facts">
 <li><b>Built for phones</b>Call and directions buttons, today's hours highlighted, loads fast on any phone.</li>
-<li><b>Yours to keep</b>The domain is registered in your name. No contract, cancel anytime.</li>
+<li><b>Yours while you subscribe</b>$29 a month keeps the site online. Cancel anytime.</li>
 <li><b>See it first</b>I build a free preview of your site before you pay anything.</li>
 <li><b>Local and reachable</b>Text me directly. No call centers and no tickets.</li>
 </ul>
@@ -167,10 +169,10 @@ for slug, name, where, near, detail in CITIES:
 <ul class="links">{near_links}<li><a href="/web-design/">All areas</a></li></ul>
 </section>"""
     p = f"web-design/{slug}/"
-    write(p, page(p, f"Website Design in {name}, TX | $29/Month, Cancel Anytime | Lake Houston Web Co",
-        f"Affordable website design for {name}, TX small businesses. Your site is built first, then $29 a month if you keep it. Cancel anytime. Text Todd at {PHONE}.",
-        f"Website design for {name} businesses: $29 a month, cancel anytime",
-        f"Serving {where}. I build you a free preview from your public listing. If you like it, keep it for $29 a month.",
+    write(p, page(p, f"Website Design in {name}, TX | {PRICE_PER} | Lake Houston Web Co",
+        f"Affordable website design for {name}, TX small businesses. Free preview first, then {OFFER_SHORT}. Text Todd at {PHONE}.",
+        f"Website design for {name} businesses: {OFFER_SHORT}",
+        f"Serving {where}. I build you a free preview from your public listing. If you like it, keep it for {PRICE_PER}. Cancel anytime.",
         body, f'<a href="/">Home</a> › <a href="/web-design/">Areas</a> › {name}', [f"{name}, TX"]))
     paths.append(p)
 
@@ -192,20 +194,20 @@ for slug, plural, T, pitch, feats in INDUSTRIES:
 <ul class="links">{area_links}</ul>
 </section>"""
     p = f"websites-for/{slug}/"
-    write(p, page(p, f"Websites for {T} | $29/Month | Lake Houston Web Co",
-        f"Simple, phone-friendly websites for {plural} around Lake Houston, Houston and Bryan–College Station. Free preview, then $29 a month, cancel anytime.",
-        f"Websites for {plural}, $29 a month",
-        pitch + " Your site is built first, then $29 a month if you keep it.",
+    write(p, page(p, f"Websites for {T} | {PRICE_PER} | Lake Houston Web Co",
+        f"Simple, phone-friendly websites for {plural} around Lake Houston, Houston and Bryan–College Station. Free preview, then {OFFER_SHORT}.",
+        f"Websites for {plural}, {OFFER_SHORT}",
+        pitch + f" Free preview first, then {OFFER_SHORT}.",
         body, f'<a href="/">Home</a> › <a href="/websites-for/">Industries</a> › {T}', [c[1]+", TX" for c in CITIES]))
     paths.append(p)
 
 # hubs
 write("web-design/", page("web-design/", "Website Design Near Lake Houston, Houston & Bryan–College Station | Lake Houston Web Co",
-    "Local website design for small businesses in Atascocita, Humble, Kingwood, Houston, Bryan and College Station. $29 a month, cancel anytime.",
-    "Local website design, $29 a month", "Pick your area. Every site starts with a free preview built from your public listing.",
+    f"Local website design for small businesses in Atascocita, Humble, Kingwood, Houston, Bryan and College Station. {OFFER_SHORT}.",
+    f"Local website design, {OFFER_SHORT}", "Pick your area. Every site starts with a free preview built from your public listing.",
     f'<section class="block"><h2>Areas I serve</h2><ul class="links">{area_links}</ul></section>', '<a href="/">Home</a> › Areas', [c[1]+", TX" for c in CITIES]))
 write("websites-for/", page("websites-for/", "Websites for Local Businesses by Industry | Lake Houston Web Co",
-    "Websites for restaurants, food trucks, barbershops, salons, auto shops, cleaners, landscapers and contractors. $29 a month, cancel anytime.",
+    f"Websites for restaurants, food trucks, barbershops, salons, auto shops, cleaners, landscapers and contractors. {OFFER_SHORT}.",
     "Websites for local businesses", "Pick your type of business to see what goes on your site.",
     f'<section class="block"><h2>Industries</h2><ul class="links">{ind_links}</ul></section>', '<a href="/">Home</a> › Industries', [c[1]+", TX" for c in CITIES]))
 paths += ["web-design/", "websites-for/"]

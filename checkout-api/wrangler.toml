@@ -1,24 +1,25 @@
 name = "lhwc-checkout"
-main = "worker.js"
-compatibility_date = "2026-11-01"
+main = "src/worker.js"
+compatibility_date = "2026-11-18"
 
 [vars]
-SQUARE_API = "https://connect.squareup.com"   # sandbox: https://connect.squareupsandbox.com
-SQUARE_LOCATION_ID = ""                        # printed by square-setup.mjs
-SQUARE_PLAN_VARIATION_ID = ""                  # printed by square-setup.mjs
-WEBHOOK_URL = ""                               # https://lhwc-checkout.<subdomain>.workers.dev/square-webhook
-SITE_BASE = "https://lakehoustonwebco.com/"
 GITHUB_REPO = "tdeluise/lakehoustonwebco-demos"
-LIVE_BRANCH = "gh-pages"
-SOURCE_BRANCH = "main"
+# The worker commits the launched flag to main so the Build sites Action republishes.
+# This file does not push anything by itself.
+GITHUB_BRANCH = "main"
+SQUARE_ENV = "production"
+SQUARE_VERSION = "2026-11-18"
+# Not secrets. Fill these in the Cloudflare dashboard (or replace the blanks before deploy).
+# SQUARE_NOTIFICATION_URL must be the webhook URL exactly as it is saved in Square, including https and the path.
+SQUARE_LOCATION_ID = ""
+SQUARE_PLAN_VARIATION_ID = ""
+SQUARE_NOTIFICATION_URL = ""
+WELCOME_URL = "https://lakehoustonwebco.com/welcome/"
 EDITOR_URL = "https://lakehoustonwebco.com/editor/"
 ALLOWED_ORIGINS = "https://lakehoustonwebco.com,https://www.lakehoustonwebco.com"
+SITE_BASE = "https://lakehoustonwebco.com/"
 
-# order -> site and subscription -> site, so payments and cancellations find the right page.
-# Create once: npx wrangler kv namespace create ORDERS, then paste the id here.
-[[kv_namespaces]]
-binding = "ORDERS"
-id = ""
-
-# Secrets, never committed. Set each once with `npx wrangler secret put <NAME>`:
-#   SQUARE_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, GITHUB_TOKEN
+# Secrets, never committed. Set them once with:
+#   npx wrangler secret put SQUARE_ACCESS_TOKEN
+#   npx wrangler secret put SQUARE_WEBHOOK_SIGNATURE_KEY
+#   npx wrangler secret put GITHUB_TOKEN
