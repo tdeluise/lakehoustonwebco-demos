@@ -1,0 +1,62 @@
+/* Lake Houston Web Co: the "Make it mine" bar shown on every demo page.
+ *
+ * Each demo loads this file with:  <script src="/keep.js" defer data-name="Business Name"></script>
+ * so the offer (price, checkout link, wording) changes here once instead of on 4,800 pages.
+ *
+ * CHECKOUT_URL is a Stripe Payment Link for $29/month. The page's folder name (slug) is passed as
+ * client_reference_id so the checkout API knows which site to launch after payment.
+ * Until it's set, the button opens a text message to Todd.
+ */
+(function () {
+  var CHECKOUT_URL = ""; // e.g. "https://buy.stripe.com/xxxx"
+  var TODD_SMS = "+19793550557";
+  var PRICE = "$29/month", PRICE_ES = "$29 al mes";
+  var ES_HINTS = ["taquer", "taco", "pupus", "mariscos", "carnicer", "panader", "tortas", "raspas", "refresquer", "tamal", "birria", "cocina", "restaurante", "antojitos"];
+
+  var me = document.currentScript;
+  if (document.querySelector(".keepbar")) return; // page already has one (built by the generator)
+  var slug = (location.pathname.split("/").filter(Boolean)[0] || "").toLowerCase();
+  if (!slug) return;
+  var name = (me && me.getAttribute("data-name")) || document.title.split(/ [—|] /)[0];
+  var es = ES_HINTS.some(function (h) { return slug.indexOf(h) !== -1; });
+
+  var href = CHECKOUT_URL
+    ? CHECKOUT_URL + "?client_reference_id=" + encodeURIComponent(slug)
+    : "sms:" + TODD_SMS + "?&body=" + encodeURIComponent("Hi Todd, I want to keep my website: " + name + " (lakehoustonwebco.com/" + slug + "/)");
+
+  var css = ".keepbar{position:relative;z-index:9999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;" +
+    "padding:10px 16px;background:#13262a;color:#fff;font:600 15px/1.35 system-ui,-apple-system,'Segoe UI',Arial,sans-serif;text-align:center}" +
+    ".keepbar p{margin:0;color:#fff}.keepbar .kb-es{display:block;font-weight:500;opacity:.85;font-size:13.5px}" +
+    ".keepbar .kb-btn{flex:none;background:#22c55e;color:#06210f;text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px;white-space:nowrap}" +
+    ".keepbar .kb-btn:hover{background:#16a34a}" +
+    "@media(max-width:560px){.keepbar{font-size:13.5px;gap:8px;padding:8px 12px}.keepbar .kb-btn{padding:9px 16px}}";
+
+  function add() {
+    var st = document.createElement("style");
+    st.textContent = css;
+    document.head.appendChild(st);
+    var bar = document.createElement("div");
+    bar.className = "keepbar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Keep this website");
+    var p = document.createElement("p");
+    p.textContent = "This website was made for " + name + ". Keep it for " + PRICE + ", cancel anytime.";
+    if (es) {
+      var s = document.createElement("span");
+      s.className = "kb-es";
+      s.textContent = "Quédesela por " + PRICE_ES + ", cancele cuando quiera.";
+      p.appendChild(s);
+    }
+    var a = document.createElement("a");
+    a.className = "kb-btn";
+    a.href = href;
+    a.textContent = "Make it mine" + (es ? " · ¡La quiero!" : "");
+    bar.appendChild(p);
+    bar.appendChild(a);
+    document.body.insertBefore(bar, document.body.firstChild);
+    // The old banner said "concept preview"; the bar now says it, so hide the duplicate.
+    var old = document.querySelector("body > .demo");
+    if (old) old.style.display = "none";
+  }
+  if (document.body) add(); else document.addEventListener("DOMContentLoaded", add);
+})();
