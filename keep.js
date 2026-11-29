@@ -3,12 +3,13 @@
  * Each demo loads this file with:  <script src="/keep.js" defer data-name="Business Name"></script>
  * so the offer (price, checkout link, wording) changes here once instead of on 4,800 pages.
  *
- * CHECKOUT_URL is a Stripe Payment Link for $29/month. The page's folder name (slug) is passed as
- * client_reference_id so the checkout API knows which site to launch after payment.
+ * CHECKOUT_URL is the checkout API's /buy address (checkout-api/worker.js on main). It creates a
+ * Square payment link for the $29/month plan for this page's folder name (slug) and sends the
+ * owner to Square; after payment the API launches the site.
  * Until it's set, the button opens a text message to Todd.
  */
 (function () {
-  var CHECKOUT_URL = ""; // e.g. "https://buy.stripe.com/xxxx"
+  var CHECKOUT_URL = ""; // e.g. "https://lhwc-checkout.<subdomain>.workers.dev/buy"
   var TODD_SMS = "+19793550557";
   var PRICE = "$29/month", PRICE_ES = "$29 al mes";
   var ES_HINTS = ["taquer", "taco", "pupus", "mariscos", "carnicer", "panader", "tortas", "raspas", "refresquer", "tamal", "birria", "cocina", "restaurante", "antojitos"];
@@ -21,7 +22,7 @@
   var es = ES_HINTS.some(function (h) { return slug.indexOf(h) !== -1; });
 
   var href = CHECKOUT_URL
-    ? CHECKOUT_URL + "?client_reference_id=" + encodeURIComponent(slug)
+    ? CHECKOUT_URL + "?slug=" + encodeURIComponent(slug)
     : "sms:" + TODD_SMS + "?&body=" + encodeURIComponent("Hi Todd, I want to keep my website: " + name + " (lakehoustonwebco.com/" + slug + "/)");
 
   var css = ".keepbar{position:relative;z-index:9999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;" +
