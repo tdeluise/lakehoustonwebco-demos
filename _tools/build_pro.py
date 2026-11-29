@@ -1042,6 +1042,9 @@ def main():
         b.setdefault("slug", slugify(b["name"] + "-" + b["city"]))
         d = os.path.join(root, b["slug"])
         os.makedirs(d, exist_ok=True)
+        if b.get("handbuilt"):
+            print("left handbuilt", b["slug"])
+            continue
         if b.get("layout") == "restaurant":
             html_page, src = page_restaurant(b), sources_restaurant(b)
         else:
