@@ -26,6 +26,7 @@ import sys
 from datetime import date
 
 from online_section import section as online_section, CSS as ONLINE_CSS
+from schema import local_business, script_tag
 
 PROPER = {"Mexican", "Salvadoran", "Tex-Mex", "Honduran", "Cajun", "Creole", "Haitian", "Jamaican", "Thai", "Chinese", "Vietnamese",
           "Korean", "Italian", "Cuban", "Guatemalan", "Peruvian", "Colombian", "Venezuelan", "Filipino", "Indian", "Greek",
@@ -300,6 +301,9 @@ def page(b):
         nav.append('<a href="#reviews">Reviews</a>')
     head_cta = f'<a class="pill" href="tel:{tel(phone)}">Call</a>' if phone else (f'<a class="pill" href="{e(maps(locs[0]["address"]))}" target="_blank" rel="noopener">Directions</a>' if locs else "")
 
+    ld = script_tag(local_business(b, kind=b["theme"], phone=phone, same_as=[b.get("facebook", "")],
+                                   description=b["tagline"], hours=locs[0].get("hours") if locs else None))
+
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -308,6 +312,7 @@ def page(b):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(name)} — {e(b["city"])}, {e(b.get("st","TX"))}</title>
 <meta name="description" content="{e(b["tagline"])}">
+{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{t["fonts"]}&display=swap" rel="stylesheet">
 <style>

@@ -18,6 +18,8 @@ import sys
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from schema import local_business, script_tag  # noqa: E402
 DATA = os.path.join(HERE, "pro")
 
 
@@ -919,6 +921,8 @@ def page(b):
     callbar = f'<a class="callbar" href="tel:{tel(phone)}">Call {e(phone)}</a>' if phone else f'<a class="callbar" href="#contact">{e(cta)}</a>'
     ph_placeholder = phone or "(555) 555-0100"
 
+    ld = script_tag(local_business(b, kind=b.get("ind"), phone=phone, same_as=[social], description=desc))
+
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -927,6 +931,7 @@ def page(b):
 <meta name="robots" content="noindex, nofollow">
 <title>{e(name)}</title>
 <meta name="description" content="{e(desc)}">
+{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{font[1]}&display=swap" rel="stylesheet">
