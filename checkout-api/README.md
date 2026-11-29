@@ -32,3 +32,9 @@ Web Co". Checked on all 4,835 live demos. If the site also has a JSON spec on ma
    `_tools/offer.py` as `CHECKOUT_URL`, and the Worker URL in `welcome/config.js`.
 
 `npm test` runs the tests.
+
+Running `square-setup.mjs` from a Claude cloud session: Node needs the proxy turned on:
+`NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt SQUARE_TOKEN=proxy-injected SQUARE_API=https://connect.squareupsandbox.com node square-setup.mjs`
+(the proxy adds the real token).
+
+Status (Nov 29, 2026): sandbox plan created and a test subscription payment link made successfully.

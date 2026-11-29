@@ -3,9 +3,9 @@ main = "worker.js"
 compatibility_date = "2026-11-01"
 
 [vars]
-SQUARE_API = "https://connect.squareup.com"   # sandbox: https://connect.squareupsandbox.com
-SQUARE_LOCATION_ID = ""                        # printed by square-setup.mjs
-SQUARE_PLAN_VARIATION_ID = ""                  # printed by square-setup.mjs
+SQUARE_API = "https://connect.squareupsandbox.com"   # SANDBOX (fake cards). Live: https://connect.squareup.com
+SQUARE_LOCATION_ID = "LSC11DP8QY2NH"           # sandbox "Default Test Account"; re-run square-setup.mjs for live
+SQUARE_PLAN_VARIATION_ID = "O72VYDFIB7LAI5MOYOQZJDKF"  # sandbox "Website $29/month"; re-run for live
 WEBHOOK_URL = ""                               # https://lhwc-checkout.<subdomain>.workers.dev/square-webhook
 SITE_BASE = "https://lakehoustonwebco.com/"
 GITHUB_REPO = "tdeluise/lakehoustonwebco-demos"
