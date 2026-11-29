@@ -23,8 +23,8 @@ def paragraph(call_button):
     has = ("a quote request form and a tap-to-call button" if call_button
            else "and a quote request form")
     return ("It has your services, a side-by-side look at where you stand online today, "
-            f"{has}. I can add your real photos, prices and hours. If you like it, I can put it "
-            "on your own domain for a one-time $500, with any changes you want. If not, no worries.")
+            f"{has}. If you like it, tap \"Make it mine\" at the top of the page to keep it for "
+            "$29 a month. Cancel anytime, no contract. If not, no worries.")
 
 
 def build(hook, url, call_button, image):

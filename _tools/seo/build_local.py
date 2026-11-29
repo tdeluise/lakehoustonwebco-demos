@@ -34,7 +34,7 @@ CITIES = [
  ("crosby","Crosby","east Harris County, on the east side of Lake Houston",["Huffman","Atascocita","Baytown"],"Crosby runs on word of mouth. A website makes sure the people hearing about you can actually find your number and hours."),
  ("huffman","Huffman","the northeast shore of Lake Houston",["Crosby","Atascocita","Kingwood"],"Huffman businesses often serve customers from across the lake. A simple site with directions and hours saves them a wasted trip."),
  ("porter","Porter","south Montgomery County along US 59 / I-69",["Kingwood","New Caney","Humble"],"Porter is growing fast, and new residents search online before they pick a mechanic, barber or restaurant."),
- ("new-caney","New Caney","Montgomery County, just north of Kingwood",["Porter","Kingwood","Humble"],"New Caney's local shops compete with chains that all have websites. A real page levels that field for $500."),
+ ("new-caney","New Caney","Montgomery County, just north of Kingwood",["Porter","Kingwood","Humble"],"New Caney's local shops compete with chains that all have websites. A real page levels that field for $29 a month."),
  ("spring","Spring","north Harris County along I-45 and FM 1960",["Humble","Houston"],"Spring has a huge number of small service businesses competing for the same searches. Showing up with your own page matters."),
  ("baytown","Baytown","east Harris County on Galveston Bay",["Crosby","Houston"],"Baytown customers search for trades, auto repair and food on their phones. A fast, simple page puts your call button right there."),
  ("houston","Houston","the greater Houston area",["Humble","Spring","Pasadena","Baytown"],"Houston has more small businesses than almost anywhere, and plenty of the best ones still don't have a website."),
@@ -55,7 +55,7 @@ INDUSTRIES = [
 
 def page(path, title, desc, h1, lede, body, crumbs, schema_area):
     url = "https://lakehoustonwebco.com/" + path
-    schema = {"@context":"https://schema.org","@type":"ProfessionalService","name":"Lake Houston Web Co","url":"https://lakehoustonwebco.com/","telephone":"+1-979-355-0557","email":MAIL,"priceRange":"$500","founder":{"@type":"Person","name":"Todd De Luise"},"areaServed":schema_area,"description":desc}
+    schema = {"@context":"https://schema.org","@type":"ProfessionalService","name":"Lake Houston Web Co","url":"https://lakehoustonwebco.com/","telephone":"+1-979-355-0557","email":MAIL,"priceRange":"$29/month","founder":{"@type":"Person","name":"Todd De Luise"},"areaServed":schema_area,"description":desc}
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,10 +95,10 @@ def page(path, title, desc, h1, lede, body, crumbs, schema_area):
 </section>
 <section aria-label="Price">
 <div class="ticket">
-<div class="main"><span class="was"><s>$2,000</s> typical agency price</span><b>$500</b><span>One time, to put your site live</span></div>
-<div><b>$0</b><span>Monthly fee</span></div>
-<div><b>~$12</b><span>A year for your domain, in your name</span></div>
-<div><b>30 days</b><span>Of free text edits after launch</span></div>
+<div class="main"><span class="was"><s>$2,000</s> typical agency price</span><b>$29</b><span>A month to keep your site live</span></div>
+<div><b>$0</b><span>Up front. Pay only if you keep it</span></div>
+<div><b>Anytime</b><span>Cancel with no contract</span></div>
+<div><b>Free</b><span>Edits from your phone, any time</span></div>
 </div>
 </section>
 {body}
@@ -107,8 +107,8 @@ def page(path, title, desc, h1, lede, body, crumbs, schema_area):
 <ol class="steps">
 <li><h3>I build a preview</h3><p>From your public listing: name, hours, address and real reviews. Nothing made up.</p></li>
 <li><h3>You look it over</h3><p>I text you the link. Tell me what you'd change.</p></li>
-<li><h3>It goes live</h3><p>For $500 I register a domain in your name and put the site on it.</p></li>
-<li><h3>Small edits are free</h3><p>New hours or prices in the first 30 days? Just text me.</p></li>
+<li><h3>It goes live</h3><p>Tap \"Make it mine\", pay $29 a month, and your site goes live in minutes.</p></li>
+<li><h3>Change it from your phone</h3><p>Update hours, specials and photos yourself, or just text me.</p></li>
 </ol>
 </section>
 <section class="contact" id="contact">
@@ -155,7 +155,7 @@ for slug, name, where, near, detail in CITIES:
 {built}
 <ul class="facts">
 <li><b>Built for phones</b>Call and directions buttons, today's hours highlighted, loads fast on any phone.</li>
-<li><b>Yours to keep</b>The domain is registered in your name. No contract and no monthly fee.</li>
+<li><b>Yours to keep</b>The domain is registered in your name. No contract, cancel anytime.</li>
 <li><b>See it first</b>I build a free preview of your site before you pay anything.</li>
 <li><b>Local and reachable</b>Text me directly. No call centers and no tickets.</li>
 </ul>
@@ -167,10 +167,10 @@ for slug, name, where, near, detail in CITIES:
 <ul class="links">{near_links}<li><a href="/web-design/">All areas</a></li></ul>
 </section>"""
     p = f"web-design/{slug}/"
-    write(p, page(p, f"Website Design in {name}, TX | $500, No Monthly Fee | Lake Houston Web Co",
-        f"Affordable website design for {name}, TX small businesses. Free preview first, then $500 one time. Domain in your name, no monthly fee. Text Todd at {PHONE}.",
-        f"Website design for {name} businesses: $500, no monthly fee",
-        f"Serving {where}. I build you a free preview from your public listing. If you like it, it goes live on a domain in your name for $500, one time.",
+    write(p, page(p, f"Website Design in {name}, TX | $29/Month, Cancel Anytime | Lake Houston Web Co",
+        f"Affordable website design for {name}, TX small businesses. Your site is built first, then $29 a month if you keep it. Cancel anytime. Text Todd at {PHONE}.",
+        f"Website design for {name} businesses: $29 a month, cancel anytime",
+        f"Serving {where}. I build you a free preview from your public listing. If you like it, keep it for $29 a month.",
         body, f'<a href="/">Home</a> › <a href="/web-design/">Areas</a> › {name}', [f"{name}, TX"]))
     paths.append(p)
 
@@ -192,20 +192,20 @@ for slug, plural, T, pitch, feats in INDUSTRIES:
 <ul class="links">{area_links}</ul>
 </section>"""
     p = f"websites-for/{slug}/"
-    write(p, page(p, f"Websites for {T} | $500 One Time | Lake Houston Web Co",
-        f"Simple, phone-friendly websites for {plural} around Lake Houston, Houston and Bryan–College Station. Free preview, then $500 one time, no monthly fee.",
-        f"Websites for {plural}, $500 one time",
-        pitch + " Free preview first, then $500 one time with no monthly fee.",
+    write(p, page(p, f"Websites for {T} | $29/Month | Lake Houston Web Co",
+        f"Simple, phone-friendly websites for {plural} around Lake Houston, Houston and Bryan–College Station. Free preview, then $29 a month, cancel anytime.",
+        f"Websites for {plural}, $29 a month",
+        pitch + " Your site is built first, then $29 a month if you keep it.",
         body, f'<a href="/">Home</a> › <a href="/websites-for/">Industries</a> › {T}', [c[1]+", TX" for c in CITIES]))
     paths.append(p)
 
 # hubs
 write("web-design/", page("web-design/", "Website Design Near Lake Houston, Houston & Bryan–College Station | Lake Houston Web Co",
-    "Local website design for small businesses in Atascocita, Humble, Kingwood, Houston, Bryan and College Station. $500 one time, no monthly fee.",
-    "Local website design, $500 one time", "Pick your area. Every site starts with a free preview built from your public listing.",
+    "Local website design for small businesses in Atascocita, Humble, Kingwood, Houston, Bryan and College Station. $29 a month, cancel anytime.",
+    "Local website design, $29 a month", "Pick your area. Every site starts with a free preview built from your public listing.",
     f'<section class="block"><h2>Areas I serve</h2><ul class="links">{area_links}</ul></section>', '<a href="/">Home</a> › Areas', [c[1]+", TX" for c in CITIES]))
 write("websites-for/", page("websites-for/", "Websites for Local Businesses by Industry | Lake Houston Web Co",
-    "Websites for restaurants, food trucks, barbershops, salons, auto shops, cleaners, landscapers and contractors. $500 one time, no monthly fee.",
+    "Websites for restaurants, food trucks, barbershops, salons, auto shops, cleaners, landscapers and contractors. $29 a month, cancel anytime.",
     "Websites for local businesses", "Pick your type of business to see what goes on your site.",
     f'<section class="block"><h2>Industries</h2><ul class="links">{ind_links}</ul></section>', '<a href="/">Home</a> › Industries', [c[1]+", TX" for c in CITIES]))
 paths += ["web-design/", "websites-for/"]

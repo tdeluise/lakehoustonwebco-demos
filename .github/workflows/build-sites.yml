@@ -9,6 +9,7 @@ on:
     paths:
       - "_tools/sites/**"
       - "_tools/build_demos.py"
+      - "_tools/pro/**"
   workflow_dispatch:
 
 permissions:
@@ -23,11 +24,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Build
         run: python3 _tools/build_demos.py .
+      # Pro pages are rebuilt one by one, only when their own JSON changed (for example the
+      # checkout API launching a paid site). Never rebuild all of them: about 120 pro pages
+      # were edited by hand and don't match their JSON.
+      - name: Build changed pro sites
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then echo "No previous commit to compare."; exit 0; fi
+          slugs=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- '_tools/pro/*.json' | xargs -r -n1 basename | sed 's/\.json$//')
+          if [ -n "$slugs" ]; then python3 _tools/build_pro.py . $slugs; else echo "No pro sites changed."; fi
       - name: Commit rebuilt pages
         env:
           SOURCE_MSG: ${{ github.event.head_commit.message || 'manual run' }}

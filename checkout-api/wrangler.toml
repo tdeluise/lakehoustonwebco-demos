@@ -1,0 +1,13 @@
+name = "lhwc-checkout"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+GITHUB_REPO = "tdeluise/lakehoustonwebco-demos"
+GITHUB_BRANCH = "main"
+ALLOWED_ORIGINS = "https://lakehoustonwebco.com,https://www.lakehoustonwebco.com"
+SITE_BASE = "https://lakehoustonwebco.com/"
+EDITOR_URL = "https://lakehoustonwebco.com/editor/"
+
+# Secrets, never committed. Set each once with `npx wrangler secret put <NAME>`:
+#   STRIPE_KEY, STRIPE_WEBHOOK_SECRET, GITHUB_TOKEN

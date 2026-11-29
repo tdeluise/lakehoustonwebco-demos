@@ -27,6 +27,7 @@ from datetime import date
 
 from online_section import section as online_section, CSS as ONLINE_CSS
 from schema import local_business, script_tag
+import offer
 
 PROPER = {"Mexican", "Salvadoran", "Tex-Mex", "Honduran", "Cajun", "Creole", "Haitian", "Jamaican", "Thai", "Chinese", "Vietnamese",
           "Korean", "Italian", "Cuban", "Guatemalan", "Peruvian", "Colombian", "Venezuelan", "Filipino", "Indian", "Greek",
@@ -301,6 +302,9 @@ def page(b):
         nav.append('<a href="#reviews">Reviews</a>')
     head_cta = f'<a class="pill" href="tel:{tel(phone)}">Call</a>' if phone else (f'<a class="pill" href="{e(maps(locs[0]["address"]))}" target="_blank" rel="noopener">Directions</a>' if locs else "")
 
+    keepbar = offer.bar_html(b)
+    if keepbar:
+        extra_css += "\n" + offer.CSS
     ld = script_tag(local_business(b, kind=b["theme"], phone=phone, same_as=[b.get("facebook", "")],
                                    description=b["tagline"], hours=locs[0].get("hours") if locs else None))
 
@@ -368,7 +372,7 @@ figcaption {{ color: var(--muted); font-weight: 600; }}
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><a class="brand" href="#">{e(b.get("short", name))}</a><nav>{"".join(nav)}{head_cta}</nav></div></header>
+{keepbar}<header class="top"><div class="in"><a class="brand" href="#">{e(b.get("short", name))}</a><nav>{"".join(nav)}{head_cta}</nav></div></header>
 <div class="motif" aria-hidden="true"></div>{notice}
 <main>
 <section class="hero">
