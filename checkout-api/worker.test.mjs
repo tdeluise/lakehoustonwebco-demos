@@ -52,7 +52,9 @@ test("/buy creates a $29 subscription link and remembers the order", async () =>
   assert.equal(r.headers.get("location"), "https://square.link/u/abc");
   const body = sq.posts[0].b;
   assert.equal(body.checkout_options.subscription_plan_id, "PLANVAR");
-  assert.equal(body.quick_pay.price_money.amount, 2900);
+  assert.equal(body.order.line_items[0].base_price_money.amount, 2900);
+  assert.equal(body.order.metadata.slug, "tacos-bryan");
+  assert.equal(body.order.reference_id, "tacos-bryan");
   const ref = new URL(body.checkout_options.redirect_url).searchParams.get("ref");
   assert.ok(body.checkout_options.redirect_url.startsWith("https://lakehoustonwebco.com/welcome/?ref="));
   assert.equal(kv.m.get("order:ORDER123456"), "tacos-bryan");
@@ -121,4 +123,20 @@ test("welcome works from our ref when Square doesn't append orderId", async () =
   const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED" } } });
   const r = await worker.fetch(new Request("https://x/welcome?ref=abcdefghijkl"), env(gh, kv, sq));
   assert.equal(r.status, 200);
+});
+
+test("webhook finds the site from Square's order metadata when KV has nothing", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const sq = fakeSquare({ orders: { ORDER777777: { state: "COMPLETED", metadata: { slug: "tacos-bryan" } } } });
+  const r = await hook(env(gh, fakeKv(), sq), { type: "payment.updated", data: { object: { payment: { status: "COMPLETED", order_id: "ORDER777777" } } } });
+  assert.equal(r.status, 200);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("lhwc:launched"));
+});
+
+test("payments for other things (no slug anywhere) are ignored", async () => {
+  const gh = fakeGh({});
+  const sq = fakeSquare({ orders: { ORDER888888: { state: "COMPLETED" } } });
+  const r = await hook(env(gh, fakeKv(), sq), { type: "payment.updated", data: { object: { payment: { status: "COMPLETED", order_id: "ORDER888888" } } } });
+  assert.equal((await r.json()).ignored, "not a website order");
+  assert.equal(gh.writes.length, 0);
 });

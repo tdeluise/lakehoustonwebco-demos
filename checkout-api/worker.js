@@ -48,6 +48,9 @@ async function route(request, env) {
   const kv = env.ORDERS;
 
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
+  if (url.pathname === "/" || url.pathname === "/health") {
+    return json({ ok: true, square: Boolean(env.SQUARE_LOCATION_ID && env.SQUARE_PLAN_VARIATION_ID), sandbox: /sandbox/.test(env.SQUARE_API || "") });
+  }
 
   // 1. Owner taps "Make it mine".
   if (url.pathname === "/buy" && request.method === "GET") {
@@ -63,10 +66,13 @@ async function route(request, env) {
       idempotency_key: crypto.randomUUID(),
       description: `Website for ${name}`.slice(0, 255),
       payment_note: `lhwc:${slug}`,
-      quick_pay: {
-        name: `Website: ${name}`.slice(0, 255),
-        price_money: { amount: 2900, currency: "USD" },
+      // The order carries the slug itself (metadata, and reference_id when it fits in 40 chars),
+      // so Square's own records say which site was bought even without KV. Tested in sandbox.
+      order: {
         location_id: env.SQUARE_LOCATION_ID,
+        ...(slug.length <= 40 ? { reference_id: slug } : {}),
+        metadata: { slug },
+        line_items: [{ name: `Website: ${name}`.slice(0, 255), quantity: "1", base_price_money: { amount: 2900, currency: "USD" } }],
       },
       checkout_options: {
         subscription_plan_id: env.SQUARE_PLAN_VARIATION_ID,
@@ -85,9 +91,9 @@ async function route(request, env) {
     const ref = url.searchParams.get("ref") || "";
     const orderId = url.searchParams.get("orderId") || (/^[A-Za-z0-9_-]{8,40}$/.test(ref) ? (await kv.get(`ref:${ref}`)) || "" : "");
     if (!/^[A-Za-z0-9_-]{8,100}$/.test(orderId)) throw httpError(400, "Missing order.");
-    const slug = await kv.get(`order:${orderId}`);
-    if (!slug) throw httpError(404, "This payment isn't linked to a website. Text Todd at (979) 355-0557.");
     const { order } = await sq.get(`orders/${orderId}`);
+    const slug = (await kv.get(`order:${orderId}`)) || slugFromOrder(order);
+    if (!slug) throw httpError(404, "This payment isn't linked to a website. Text Todd at (979) 355-0557.");
     if (!isPaid(order)) throw httpError(402, "Payment isn't finished yet. Refresh in a minute.");
     const site = await launch(gh, env, slug);
     await rememberSubscription(sq, kv, order, slug);
@@ -105,10 +111,11 @@ async function route(request, env) {
     if (ev.type === "payment.updated" || ev.type === "payment.created") {
       const p = obj.payment || {};
       if (p.status !== "COMPLETED" || !p.order_id) return json({ ignored: "not completed" });
-      const slug = await kv.get(`order:${p.order_id}`);
+      const { order } = await sq.get(`orders/${p.order_id}`);
+      const slug = (await kv.get(`order:${p.order_id}`)) || slugFromOrder(order);
       if (!slug) return json({ ignored: "not a website order" });
       const r = await launch(gh, env, slug);
-      try { await rememberSubscription(sq, kv, (await sq.get(`orders/${p.order_id}`)).order, slug); } catch (e) { console.error(e); }
+      try { await rememberSubscription(sq, kv, order, slug); } catch (e) { console.error(e); }
       return json({ ok: true, slug, changed: r.changed });
     }
     if (ev.type === "subscription.updated" || ev.type === "subscription.created") {
@@ -127,6 +134,11 @@ async function route(request, env) {
   }
 
   return json({ error: "Not found" }, 404);
+}
+
+export function slugFromOrder(order) {
+  const s = order && ((order.metadata && order.metadata.slug) || order.reference_id);
+  return s && SLUG_RE.test(s) ? s : null;
 }
 
 export function isPaid(order) {
