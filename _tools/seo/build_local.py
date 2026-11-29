@@ -8,7 +8,7 @@ CSS = re.search(r"<style>(.*?)</style>", home, re.S).group(1)
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">'
 ICON = re.search(r'<link rel="icon"[^>]*>', home).group(0)
 LOGO = re.search(r'<svg viewBox="0 0 64 64".*?</svg>', home, re.S).group(0)
-PHONE, TEL, MAIL = "(979) 355-0557", "+19793550557", "lakehoustonwebco@gmail.com"
+PHONE, TEL, MAIL = "(979) 355-0557", "+19793550557", "todd@lakehoustonwebco.com"
 EXTRA = """
 .crumbs{font-size:.9rem;color:var(--ink-soft);margin:8px 0 0}
 .crumbs a{color:var(--ink-soft)}
