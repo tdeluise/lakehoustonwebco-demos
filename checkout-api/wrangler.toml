@@ -6,7 +6,7 @@ compatibility_date = "2026-11-01"
 SQUARE_API = "https://connect.squareupsandbox.com"   # SANDBOX (fake cards). Live: https://connect.squareup.com
 SQUARE_LOCATION_ID = "LSC11DP8QY2NH"           # sandbox "Default Test Account"; re-run square-setup.mjs for live
 SQUARE_PLAN_VARIATION_ID = "O72VYDFIB7LAI5MOYOQZJDKF"  # sandbox "Website $29/month"; re-run for live
-WEBHOOK_URL = ""                               # https://lhwc-checkout.<subdomain>.workers.dev/square-webhook
+WEBHOOK_URL = "https://lhwc-checkout.lakehoustonwebco.workers.dev/square-webhook"
 SITE_BASE = "https://lakehoustonwebco.com/"
 GITHUB_REPO = "tdeluise/lakehoustonwebco-demos"
 LIVE_BRANCH = "gh-pages"
@@ -14,11 +14,7 @@ SOURCE_BRANCH = "main"
 EDITOR_URL = "https://lakehoustonwebco.com/editor/"
 ALLOWED_ORIGINS = "https://lakehoustonwebco.com,https://www.lakehoustonwebco.com"
 
-# order -> site and subscription -> site, so payments and cancellations find the right page.
-# Create once: npx wrangler kv namespace create ORDERS, then paste the id here.
-[[kv_namespaces]]
-binding = "ORDERS"
-id = ""
+# No KV needed: the site is stored on the Square order itself (see worker.js).
 
 # Secrets, never committed. Set each once with `npx wrangler secret put <NAME>`:
 #   SQUARE_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, GITHUB_TOKEN

@@ -18,7 +18,10 @@
 // Secrets:  SQUARE_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, GITHUB_TOKEN
 // Vars:     SQUARE_API, SQUARE_LOCATION_ID, SQUARE_PLAN_VARIATION_ID, WEBHOOK_URL, SITE_BASE,
 //           GITHUB_REPO, LIVE_BRANCH (gh-pages), SOURCE_BRANCH (main), EDITOR_URL, ALLOWED_ORIGINS
-// KV:       ORDERS  (order:<id> -> slug, sub:<id> -> slug)
+// No database: the slug lives on the Square order itself (metadata.slug and reference_id), and
+// the order id is put into the return link right after the link is made. Cancellations find
+// the site by searching that customer's orders. (Optional KV binding ORDERS is used as a cache
+// if present.)
 //
 // Nothing about the customer goes in the public repo: only the page change itself.
 
@@ -45,7 +48,7 @@ async function route(request, env) {
   const url = new URL(request.url);
   const gh = env.__gh || githubApi(env);
   const sq = env.__square || squareApi(env);
-  const kv = env.ORDERS;
+  const kv = env.ORDERS || NO_KV;
 
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
   if (url.pathname === "/" || url.pathname === "/health") {
@@ -60,8 +63,6 @@ async function route(request, env) {
     if (!page) throw httpError(404, "Unknown website.");
     if (page.text.includes(LIVE_MARK)) return Response.redirect(`${siteBase(env)}${slug}/`, 302);
     const name = businessName(page.text) || slug;
-    // Our own reference in the return link, in case Square doesn't append orderId.
-    const ref = randomKey().slice(0, 16);
     const r = await sq.post("online-checkout/payment-links", {
       idempotency_key: crypto.randomUUID(),
       description: `Website for ${name}`.slice(0, 255),
@@ -76,20 +77,24 @@ async function route(request, env) {
       },
       checkout_options: {
         subscription_plan_id: env.SQUARE_PLAN_VARIATION_ID,
-        redirect_url: `${siteBase(env)}welcome/?ref=${ref}`,
+        redirect_url: `${siteBase(env)}welcome/`,
         ask_for_shipping_address: false,
       },
     });
     const link = r.payment_link;
+    // Put the order id in the return link so the welcome page can check this exact payment.
+    // (Square doesn't reliably append it on its own.)
+    try {
+      await sq.put(`online-checkout/payment-links/${link.id}`, { payment_link: { version: link.version, checkout_options: {
+        subscription_plan_id: env.SQUARE_PLAN_VARIATION_ID, redirect_url: `${siteBase(env)}welcome/?orderId=${link.order_id}` } } });
+    } catch (e) { console.error(e); }
     await kv.put(`order:${link.order_id}`, slug);
-    await kv.put(`ref:${ref}`, link.order_id, { expirationTtl: 60 * 60 * 24 * 30 });
     return Response.redirect(link.url, 302);
   }
 
   // 2. Owner lands on the welcome page after paying.
   if (url.pathname === "/welcome" && request.method === "GET") {
-    const ref = url.searchParams.get("ref") || "";
-    const orderId = url.searchParams.get("orderId") || (/^[A-Za-z0-9_-]{8,40}$/.test(ref) ? (await kv.get(`ref:${ref}`)) || "" : "");
+    const orderId = url.searchParams.get("orderId") || "";
     if (!/^[A-Za-z0-9_-]{8,100}$/.test(orderId)) throw httpError(400, "Missing order.");
     const { order } = await sq.get(`orders/${orderId}`);
     const slug = (await kv.get(`order:${orderId}`)) || slugFromOrder(order);
@@ -121,7 +126,7 @@ async function route(request, env) {
     if (ev.type === "subscription.updated" || ev.type === "subscription.created") {
       const s = obj.subscription || {};
       let slug = await kv.get(`sub:${s.id}`);
-      if (!slug && s.customer_id) slug = await kv.get(`cust:${s.customer_id}`);
+      if (!slug && s.customer_id) slug = (await kv.get(`cust:${s.customer_id}`)) || (await slugForCustomer(sq, env, s.customer_id));
       if (!slug) return json({ ignored: "unknown subscription" });
       await kv.put(`sub:${s.id}`, slug);
       if (["CANCELED", "DEACTIVATED"].includes(s.status)) {
@@ -134,6 +139,16 @@ async function route(request, env) {
   }
 
   return json({ error: "Not found" }, 404);
+}
+
+const NO_KV = { async get() { return null; }, async put() {} };
+
+// Newest website order for this customer that carries a slug.
+async function slugForCustomer(sq, env, customerId) {
+  const r = await sq.post("orders/search", { location_ids: [env.SQUARE_LOCATION_ID], limit: 50,
+    query: { filter: { customer_filter: { customer_ids: [customerId] } }, sort: { sort_field: "CREATED_AT", sort_order: "DESC" } } });
+  for (const o of r.orders || []) { const sl = slugFromOrder(o); if (sl) return sl; }
+  return null;
 }
 
 export function slugFromOrder(order) {
@@ -265,7 +280,7 @@ function squareApi(env) {
     if (!r.ok) throw new Error(`Square ${method} ${path}: ${r.status} ${JSON.stringify(j.errors || j)}`);
     return j;
   };
-  return { get: (p) => call("GET", p), post: (p, b) => call("POST", p, b) };
+  return { get: (p) => call("GET", p), post: (p, b) => call("POST", p, b), put: (p, b) => call("PUT", p, b) };
 }
 
 // ---------- GitHub ----------

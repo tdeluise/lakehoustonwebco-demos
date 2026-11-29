@@ -23,8 +23,10 @@ function fakeSquare({ orders = {}, subs = [] } = {}) {
   const posts = [];
   return { posts,
     async get(p) { const id = p.split("/").pop(); if (!orders[id]) { const e = new Error("nf"); e.status = 404; throw e; } return { order: orders[id] }; },
-    async post(p, b) { posts.push({ p, b }); if (p === "online-checkout/payment-links") return { payment_link: { url: "https://square.link/u/abc", order_id: "ORDER123456" } };
-      if (p === "subscriptions/search") return { subscriptions: subs }; return {}; } };
+    async post(p, b) { posts.push({ p, b }); if (p === "online-checkout/payment-links") return { payment_link: { id: "LINK1", version: 1, url: "https://square.link/u/abc", order_id: "ORDER123456" } };
+      if (p === "subscriptions/search") return { subscriptions: subs };
+      if (p === "orders/search") return { orders: Object.values(orders) }; return {}; },
+    async put(p, b) { posts.push({ p, b, put: true }); return {}; } };
 }
 const env = (gh, kv, sq) => ({ __gh: gh, __square: sq, ORDERS: kv, SQUARE_WEBHOOK_SIGNATURE_KEY: SIG_KEY, WEBHOOK_URL: HOOK_URL,
   SQUARE_LOCATION_ID: "LOC", SQUARE_PLAN_VARIATION_ID: "PLANVAR", ALLOWED_ORIGINS: "https://lakehoustonwebco.com" });
@@ -55,10 +57,9 @@ test("/buy creates a $29 subscription link and remembers the order", async () =>
   assert.equal(body.order.line_items[0].base_price_money.amount, 2900);
   assert.equal(body.order.metadata.slug, "tacos-bryan");
   assert.equal(body.order.reference_id, "tacos-bryan");
-  const ref = new URL(body.checkout_options.redirect_url).searchParams.get("ref");
-  assert.ok(body.checkout_options.redirect_url.startsWith("https://lakehoustonwebco.com/welcome/?ref="));
-  assert.equal(kv.m.get("order:ORDER123456"), "tacos-bryan");
-  assert.equal(kv.m.get("ref:" + ref), "ORDER123456");
+  const upd = sq.posts.find((x) => x.put);
+  assert.equal(upd.p, "online-checkout/payment-links/LINK1");
+  assert.equal(upd.b.payment_link.checkout_options.redirect_url, "https://lakehoustonwebco.com/welcome/?orderId=ORDER123456");
 });
 
 test("/buy rejects unknown sites", async () => {
@@ -117,12 +118,15 @@ test("isPaid", () => {
   assert.equal(isPaid({ state: "OPEN", tenders: [] }), false);
 });
 
-test("welcome works from our ref when Square doesn't append orderId", async () => {
+test("works with no KV at all: welcome and cancellation use Square's own records", async () => {
   const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
-  const kv = fakeKv(); kv.m.set("order:ORDER123456", "tacos-bryan"); kv.m.set("ref:abcdefghijkl", "ORDER123456");
-  const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED" } } });
-  const r = await worker.fetch(new Request("https://x/welcome?ref=abcdefghijkl"), env(gh, kv, sq));
+  const sq = fakeSquare({ orders: { ORDER123456: { state: "COMPLETED", customer_id: "CUST9", metadata: { slug: "tacos-bryan" } } } });
+  const e = env(gh, undefined, sq);
+  let r = await worker.fetch(new Request("https://x/welcome?orderId=ORDER123456"), e);
   assert.equal(r.status, 200);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("lhwc:launched"));
+  r = await hook(e, { type: "subscription.updated", data: { object: { subscription: { id: "SUB9", customer_id: "CUST9", status: "CANCELED" } } } });
+  assert.equal((await r.json()).unlaunched, true);
 });
 
 test("webhook finds the site from Square's order metadata when KV has nothing", async () => {
