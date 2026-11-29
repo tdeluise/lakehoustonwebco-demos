@@ -4,229 +4,311 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Section 3301 Bar &amp; Eats — Spring</title>
-<meta name="description" content="Section 3301 Bar &amp; Eats is a neighborhood sports bar at 3301 Louetta Rd, Suite 204, in Spring. Their page describes cold beer, food and games on the screen">
+<title>Section 3301 - Bar &amp; Eats — Spring</title>
+<meta name="description" content="Section 3301 - Bar &amp; Eats, 3301 Louetta Rd, Ste 204, Spring. Karaoke Mondays, trivia Tuesdays, music bingo Wednesdays. Call (346) 443-4333.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1220;--bg2:#22221d;--card:#302c1b;--line:#514217;--text:#f7f1e3;--muted:#bfac83;--a1:#f5b301;--a2:#3b82f6;--on:#14110e;--glow1:#f5b30155;--glow2:#3b82f644;--disp:'Anton', Impact, sans-serif;--dw:400;color-scheme:dark}
-
+:root{
+  --navy:#071433; --navy2:#0c1e4a; --orange:#ff7a18; --pink:#ff2ea6; --cyan:#2de2ff;
+  --ink:#100c0b; --text:#f7f2ea; --muted:#cbbfb2; --card:#1a1412;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body{
+  color:var(--text); font-family:Outfit,system-ui,sans-serif; line-height:1.55; overflow-x:hidden;
+  background-color:#140e0c;
+  background-image:
+    linear-gradient(90deg, rgba(0,0,0,.55) 1px, transparent 1px),
+    linear-gradient(rgba(0,0,0,.45) 1px, transparent 1px),
+    linear-gradient(#2a1b16, #120c0a);
+  background-size: 52px 26px, 52px 26px, 100% 100%;
+  background-position: 0 0, 26px 13px, 0 0;
+}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-img,svg{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:var(--disp);font-weight:var(--dw);line-height:1.05;letter-spacing:-.02em}
-.eyebrow{display:inline-block;color:var(--a2);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;font-family:Inter,system-ui,sans-serif;transition:transform .2s}
-.btn-primary{background:var(--a1);color:var(--on);box-shadow:0 10px 28px -14px var(--a1)}
-.btn-primary:hover{transform:translateY(-2px)}
-.btn-ghost{border:1.5px solid var(--line);color:var(--text);background:transparent}
-.demo{background:var(--a1);color:var(--on);text-align:center;font-size:.82rem;padding:8px 16px;font-weight:600}
-nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo{background:var(--orange);color:#1a0d06;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.04em;padding:8px 14px}
+nav{position:sticky;top:0;z-index:40;background:rgba(7,20,51,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(45,226,255,.25)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
-.logo-mark{font-family:var(--disp);font-weight:var(--dw);font-size:1.25rem;letter-spacing:-.02em;white-space:nowrap}
-.nav-links{display:flex;gap:22px;color:var(--muted);font-weight:600;font-size:.95rem}
-.nav-links a:hover{color:var(--text)}
-.nav-cta{padding:10px 16px;font-size:.9rem}
-.burger{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
-.hero{position:relative;padding:84px 0 72px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 90% 0%,var(--glow1),transparent 60%),radial-gradient(480px 360px at 0% 100%,var(--glow2),transparent 60%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
-.hero h1{font-size:clamp(2.6rem,6vw,4.6rem)}
-.hl{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:1.12rem;color:var(--muted);margin:18px 0 28px;max-width:46ch}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
-.badges{display:flex;gap:10px 18px;margin-top:28px;flex-wrap:wrap}
-.badge{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem;font-weight:600}
-.badge i{width:8px;height:8px;border-radius:50%;background:var(--a2);box-shadow:0 0 10px var(--a2)}
-.stage{position:relative;aspect-ratio:1;border-radius:28px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
-.stage-bg{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,var(--glow1),transparent 55%),radial-gradient(circle at 80% 80%,var(--glow2),transparent 50%),linear-gradient(160deg,var(--bg2),var(--bg))}
-.stage svg{position:relative;width:100%;height:100%;padding:8%}
-.stage-kicker{position:absolute;left:16px;bottom:16px;padding:8px 12px;border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);border:1px solid var(--line);font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-section,header.hero{scroll-margin-top:84px}
-section{padding:84px 0}
-.sec-head{max-width:680px;margin-bottom:36px}
-.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
-.sec-head h2{font-size:clamp(2rem,4vw,3.1rem)}
-.sec-head p,.sec-head div p{color:var(--muted);margin-top:12px;font-size:1.05rem}
-.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;border-top:4px solid var(--a1)}
-.card.altc{border-top-color:var(--a2)}
-.card h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.15rem;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
-.card p{color:var(--muted);font-size:.96rem}
-.price{color:var(--a1);white-space:nowrap;font-variant-numeric:tabular-nums}
-.gallery{display:grid;grid-template-columns:1.3fr .7fr;grid-template-rows:1fr 1fr;gap:14px}
-.plate{position:relative;min-height:180px;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
-.plate.tall{grid-row:span 2;min-height:380px}
-.plate .wash{position:absolute;inset:0}
-.p0 .wash{background:radial-gradient(circle at 20% 20%,var(--glow1),transparent 50%),linear-gradient(160deg,var(--a1),var(--bg))}
-.p1 .wash{background:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,var(--a2) 35%,transparent) 12px 14px),linear-gradient(var(--bg2),var(--a2))}
-.p2 .wash{background:radial-gradient(circle at 70% 30%,var(--a2),transparent 40%),radial-gradient(circle at 30% 80%,var(--a1),transparent 42%),var(--card)}
-.cap{position:absolute;left:14px;right:14px;bottom:14px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
-.cap b{display:block}
-.cap span{color:var(--muted);font-size:.88rem}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--disp);font-size:2rem;color:transparent;-webkit-text-stroke:1.5px var(--a1);display:block;margin-bottom:8px}
-.step h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:6px}
-.step p{color:var(--muted);font-size:.92rem}
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.addr{font-size:1.15rem;font-weight:700}
-.hours{width:100%;border-collapse:collapse;margin-top:14px}
-.hours th,.hours td{text-align:left;padding:8px 4px;border-bottom:1px dashed var(--line)}
-.hours th{font-weight:650;width:42%}
-.map{border:0;width:100%;height:320px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
-.fine{color:var(--muted);font-size:.88rem;margin-top:10px}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
-form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:14px}
-label.f{display:grid;gap:6px;font-size:.84rem;font-weight:650;color:var(--muted)}
-input,select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 12px;width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--a1);border-color:transparent}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.thanks{display:none;text-align:center;padding:24px 8px}
-.ci{display:flex;gap:12px;align-items:center;margin:12px 0;font-weight:650}
-.ci small{display:block;color:var(--muted);font-weight:500}
-footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.brand{font-family:"Bebas Neue",sans-serif;font-size:1.7rem;letter-spacing:.04em;line-height:1}
+.brand small{display:block;font-family:Outfit,sans-serif;font-size:.62rem;letter-spacing:.22em;color:var(--orange);font-weight:700}
+.nav-links{display:flex;gap:22px;font-weight:650;color:#d5e7ff;font-size:.95rem}
+.nav-links a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:800;border:0;cursor:pointer;font:inherit}
+.btn-orange{background:var(--orange);color:#1a0d06;box-shadow:0 0 18px rgba(255,122,24,.45)}
+.btn-ghost{border:1px solid rgba(45,226,255,.45);color:var(--text);background:rgba(7,20,51,.45)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+.hero{position:relative;min-height:92svh;display:grid;align-items:end;background:#071433}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,51,.18) 0%,rgba(7,20,51,.05) 38%,rgba(16,12,11,.55) 70%,#140e0c 100%)}
+.hero-copy{position:relative;padding:0 0 48px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(7,20,51,.82);border:1px solid rgba(45,226,255,.55);color:var(--cyan);border-radius:999px;padding:7px 12px;font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+.hero h1{font-family:"Bebas Neue",sans-serif;font-size:clamp(3.4rem,8vw,6.2rem);letter-spacing:.02em;line-height:.9;margin:14px 0 8px;text-shadow:0 0 12px rgba(45,226,255,.45),0 8px 30px rgba(0,0,0,.6)}
+.hero h1 span{color:var(--orange);text-shadow:0 0 12px rgba(255,122,24,.7)}
+.hero .sub{max-width:46ch;color:#f3ece3;font-size:1.08rem;margin-bottom:18px;text-shadow:0 2px 12px #000}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.decal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 16px;background:#071433;border-top:1px solid rgba(45,226,255,.3);border-bottom:1px solid rgba(255,122,24,.35)}
+.decal span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.decal span:nth-child(odd){color:var(--cyan)}
+.decal span:nth-child(even){color:var(--orange)}
+section{padding:88px 0}
+.kicker{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem}
+.kicker.pink{color:var(--pink)} .kicker.cyan{color:var(--cyan)} .kicker.orange{color:var(--orange)}
+h2{font-family:"Bebas Neue",sans-serif;font-size:clamp(3rem,7vw,5.4rem);letter-spacing:.03em;line-height:.9;font-weight:400}
+.glow-pink{color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--pink),0 0 32px var(--pink)}
+.glow-cyan{color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--cyan),0 0 32px var(--cyan)}
+.glow-orange{color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--orange),0 0 28px var(--orange)}
+.flicker{animation:flick 5.5s infinite}
+@keyframes flick{0%,19%,21%,54%,56%,100%{opacity:1}20%,55%{opacity:.72}}
+.intro{color:var(--muted);max-width:62ch;margin-top:12px;font-size:1.05rem}
+.nights{position:relative}
+.eq{display:flex;align-items:flex-end;gap:5px;height:36px;margin:18px 0 8px}
+.eq i{display:block;width:7px;background:linear-gradient(var(--cyan),var(--pink));border-radius:3px;animation:eq 1.1s ease-in-out infinite;transform-origin:bottom}
+.eq i:nth-child(2){animation-delay:.1s;height:70%}
+.eq i:nth-child(3){animation-delay:.2s}
+.eq i:nth-child(4){animation-delay:.05s;height:55%}
+.eq i:nth-child(5){animation-delay:.3s;height:80%}
+.eq i:nth-child(6){animation-delay:.15s;height:40%}
+.eq i:nth-child(7){animation-delay:.25s;height:65%}
+.eq i:nth-child(8){animation-delay:.08s;height:50%}
+@keyframes eq{50%{transform:scaleY(.35)}}
+.neon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.neon-card{position:relative;background:rgba(8,6,8,.72);border-radius:22px;padding:26px 20px 22px;min-height:380px;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 20px 50px -28px #000}
+.neon-card.pink{box-shadow:inset 0 0 0 1px rgba(255,46,166,.55),0 0 28px rgba(255,46,166,.18)}
+.neon-card.cyan{box-shadow:inset 0 0 0 1px rgba(45,226,255,.5),0 0 28px rgba(45,226,255,.16)}
+.neon-card.orange{box-shadow:inset 0 0 0 1px rgba(255,122,24,.55),0 0 28px rgba(255,122,24,.16)}
+.icon{width:72px;height:72px;margin-bottom:8px}
+.neon-card h3{font-family:"Bebas Neue",sans-serif;font-size:3.1rem;letter-spacing:.04em;line-height:.9;font-weight:400}
+.when{font-family:"Bebas Neue",sans-serif;font-size:2rem;letter-spacing:.04em;margin:8px 0 14px}
+.burst{background:#fff;color:#16120f;font-weight:800;font-size:.92rem;line-height:1.35;padding:14px 14px 16px;text-transform:uppercase;
+  clip-path:polygon(6% 8%,18% 0,32% 7%,48% 0,66% 8%,82% 0,96% 10%,100% 28%,94% 46%,100% 68%,92% 100%,74% 92%,54% 100%,36% 92%,14% 100%,0 78%,6% 52%,0 28%)}
+.notes{position:absolute;right:12px;top:14px;font-size:1.3rem;opacity:.85}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.card{background:rgba(7,20,51,.72);border:1px solid rgba(45,226,255,.22);border-radius:16px;padding:18px 16px}
+.card h3{font-family:"Bebas Neue",sans-serif;font-size:1.7rem;letter-spacing:.04em;font-weight:400;color:#fff}
+.card p{color:var(--muted);font-size:.95rem;margin-top:6px}
+.card .tag{color:var(--orange);font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:center}
+.split img{width:100%;height:460px;object-fit:cover;border-radius:20px;border:1px solid rgba(255,122,24,.35)}
+.quote{margin-top:22px;font-family:"Bebas Neue",sans-serif;font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:.02em;line-height:1.05;color:#fff;text-shadow:0 0 12px rgba(255,46,166,.35)}
+.quote cite{display:block;margin-top:8px;font-family:Outfit,sans-serif;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-style:normal}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:22px}
+.gallery figure{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.gallery img{width:100%;height:100%;object-fit:cover;min-height:220px}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;right:10px;font-size:.8rem;background:rgba(0,0,0,.55);padding:6px 8px;border-radius:8px}
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:start}
+.addr{font-family:"Bebas Neue",sans-serif;font-size:clamp(2.2rem,4vw,3.2rem);letter-spacing:.03em;line-height:.95;margin:8px 0 10px}
+.map{width:100%;height:420px;border:0;border-radius:18px;border:1px solid rgba(45,226,255,.35)}
+.fine{color:var(--muted);font-size:.9rem;margin-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+footer{border-top:1px solid rgba(255,122,24,.3);padding:26px 0 36px;color:var(--muted);font-size:.9rem;background:#071433}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .callbar{display:none}
-.reveal{opacity:0;transform:translateY(16px);animation:rise .7s ease forwards}
-@keyframes rise{to{opacity:1;transform:none}}
-:focus-visible{outline:2px solid var(--a1);outline-offset:3px}
+.callbar.show{display:flex}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 @media(max-width:900px){
-  .hero-grid,.visit-grid,.contact-grid,.gallery{grid-template-columns:1fr}
-  .stage{order:-1;aspect-ratio:16/10;max-height:300px}
-  .plate.tall{grid-row:auto;min-height:220px}
-  .cards,.steps{grid-template-columns:1fr 1fr}
-  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+  .neon-grid,.cards,.split,.visit,.gallery{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#071433;border-bottom:1px solid rgba(45,226,255,.3)}
   .nav-links.open{display:flex}
-  .nav-links a{padding:14px 20px;border-top:1px solid var(--line)}
+  .nav-links a{padding:14px 22px;border-top:1px solid rgba(255,255,255,.06)}
   .burger{display:block}
   .nav-cta{display:none}
+  .split img{height:260px}
+  .hero{min-height:0;display:block}
+  .hero img{position:relative;height:auto;object-fit:contain;object-position:center}
+  .hero-copy{position:absolute;left:0;right:0;bottom:0}
 }
 @media(max-width:600px){
   .wrap{padding:0 16px}
   section{padding:64px 0}
-  .hero{padding:56px 0 48px}
-  .cards,.steps,.row2{grid-template-columns:1fr}
-  .callbar.show{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:18px;background:color-mix(in srgb,var(--bg) 92%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px)}
+  .neon-card{min-height:0}
+  .callbar.show{position:fixed;left:12px;right:12px;bottom:12px;z-index:50}
   .callbar a{flex:1}
-  footer{padding-bottom:92px}
+  footer{padding-bottom:88px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;scroll-behavior:auto!important}
+}
 </style>
 </head>
 <body>
-<div class="demo">Website concept preview — prepared for Section 3301 Bar &amp; Eats</div>
+<div class="demo">Demo site prepared by Lake Houston Web Co. Not an official site.</div>
 <nav>
   <div class="wrap">
-    <a class="logo-mark" href="#top">Section 3301</a>
-    <div class="nav-links" id="navLinks"><a href="#menu">Menu</a><a href="#drinks">Drinks</a><a href="#atmosphere">Atmosphere</a><a href="#visit">Location</a><a href="#reserve">Reserve</a></div>
-    <a class="btn btn-primary nav-cta" href="tel:+13464434333">Reserve / order</a>
+    <a class="brand" href="#top">Section 3301<small>Bar &amp; Eats</small></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#nights">Nights</a>
+      <a href="#drinks">Drinks</a>
+      <a href="#food">Food</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="btn btn-orange nav-cta" href="tel:+13464434333">Call</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu">&#9776;</button>
   </div>
 </nav>
+
 <header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Sports bar · Spring · Louetta Road</span>
-      <h1>Games on, and <span class="hl">eats</span> with them.</h1>
-      <p class="lead">Section 3301 Bar &amp; Eats is a neighborhood sports bar at 3301 Louetta Rd, Suite 204, in Spring. Their page describes cold beer, food and games on the screens. An itemized menu was not on the pages checked here.</p>
-      <div class="hero-ctas"><a class="btn btn-primary" href="tel:+13464434333">Call (346) 443-4333</a><a class="btn btn-ghost" href="tel:+13464434333">Reserve / order</a></div>
-      <div class="badges"><span class="badge"><i></i>Suite 204, Louetta Rd</span><span class="badge"><i></i>Neighborhood sports bar</span><span class="badge"><i></i>(346) 443-4333</span></div>
+  <img src="assets/storefront.jpg" alt="Night photo of the Section 3301 Bar and Eats storefront on Louetta Road, with the lit blue and orange sign and a blue neon awning.">
+  <div class="veil"></div>
+  <div class="wrap hero-copy">
+    <p class="pill"><i></i> Now open</p>
+    <h1>Section 3301 <span>Bar &amp; Eats</span></h1>
+    <p class="sub">Neighborhood sports bar at 3301 Louetta Rd, Ste 204, Spring. Grand opening Saturday, November 21.</p>
+    <div class="ctas">
+      <a class="btn btn-orange" href="tel:+13464434333">Call (346) 443-4333</a>
+      <a class="btn btn-ghost" href="#nights">See the week</a>
     </div>
-    <div class="stage" aria-hidden="true"><div class="stage-bg"></div><svg viewBox="0 0 400 400"><rect x="70" y="90" width="260" height="150" rx="16" fill="none" stroke="var(--a1)" stroke-width="8"/>
-      <path d="M100 140h70M230 140h70M100 185h70M230 185h70" stroke="var(--a2)" stroke-width="10" stroke-linecap="round"/>
-      <path d="M40 280h320M40 300h320M200 250v90M120 300l80-50 80 50" fill="none" stroke="var(--a1)" stroke-width="6" opacity=".8"/></svg><span class="stage-kicker">Sports bar</span></div>
   </div>
 </header>
-<section id="menu">
+
+<div class="decal" aria-label="Window decals">
+  <span>Craft beer</span>
+  <span>Spirits</span>
+  <span>Sports</span>
+  <span>Food</span>
+  <span>Karaoke</span>
+  <span>21 &amp; up after 9 pm</span>
+</div>
+
+<section class="nights" id="nights">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">Menu</span><h2>The menu was announced, not posted here.</h2><p>In October 2026 the page said the menu was finalized. The dish list itself was not in the posts we used, so this preview does not invent plates.</p></div>
-    <div class="cards"><article class="card reveal"><h3>Eats</h3><p>Their own line is cold beer, food, and games. Ask what the kitchen is running.</p></article><article class="card reveal"><h3>Gluten-free on request</h3><p>A public listing says gluten-free options are available on request.</p></article><article class="card reveal"><h3>Ask about today&#x27;s specials</h3><p>Opening-week drink prices were a dated post, not a standing menu, so they are not printed here.</p></article></div>
-    <p class="fine">Call (346) 443-4333 for the current board.</p>
-  </div>
-</section>
-<section id="drinks" class="alt">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">The bar</span><h2>Beer, and a moonshine post.</h2><p>No full cocktail list was copied. One drink fact is from their own October 2026 post.</p></div>
-    <div class="cards"><article class="card altc reveal"><h3>Cold beer</h3><p>Named in the page&#x27;s own description of the bar.</p></article><article class="card altc reveal"><h3>Sugarlands Shine</h3><p>An October 2, 2026 post said Sugarlands Shine would be featured on the cocktail menu and behind the bar.</p></article><article class="card altc reveal"><h3>Signature cocktails</h3><p>The same post said signature cocktails were in the works. Names were not published, so none are listed here.</p></article></div>
-    
-  </div>
-</section>
-<section id="atmosphere">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">Atmosphere</span><h2>A sports bar on Louetta.</h2>
-      <div style="color:var(--muted);margin-top:12px"><p>The page calls it a neighborhood sports bar: your neighborhood, your team, your bar. They posted an opening day in early November 2026 and a grand opening weekend of November 21–22, 2026.</p><p>Hours on public listings do not agree, so this preview leaves the weekly grid off and asks you to call.</p></div>
+    <p class="kicker cyan">LivePlay Games · every week</p>
+    <h2 class="glow-cyan flicker">The week, in lights.</h2>
+    <div class="eq" aria-hidden="true"><i style="height:80%"></i><i></i><i style="height:90%"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="intro">Their page set these three nights as the weekly lineup. Pool, darts, and Golden Tee are in the house, and the screens are on for the games.</p>
+    <div class="neon-grid">
+      <article class="neon-card pink">
+        <div class="notes" aria-hidden="true">&#9835;</div>
+        <svg class="icon" viewBox="0 0 72 72" aria-hidden="true">
+          <rect x="28" y="6" width="16" height="28" rx="8" fill="none" stroke="#ff2ea6" stroke-width="3"/>
+          <path d="M24 30a12 12 0 0 0 24 0" fill="none" stroke="#2de2ff" stroke-width="3"/>
+          <path d="M36 42v14M26 56h20" stroke="#ff7a18" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <h3 class="glow-pink">Karaoke</h3>
+        <p class="when glow-pink">Mondays 5–9pm</p>
+        <p class="burst">Stand in the spotlight and sing the songs that get you pumped up!</p>
+      </article>
+      <article class="neon-card cyan">
+        <svg class="icon" viewBox="0 0 72 72" aria-hidden="true">
+          <rect x="8" y="16" width="56" height="10" rx="3" fill="none" stroke="#2de2ff" stroke-width="3"/>
+          <rect x="8" y="32" width="56" height="10" rx="3" fill="none" stroke="#ff2ea6" stroke-width="3"/>
+          <rect x="8" y="48" width="56" height="10" rx="3" fill="none" stroke="#ff7a18" stroke-width="3"/>
+        </svg>
+        <h3 class="glow-cyan">Trivia</h3>
+        <p class="when glow-cyan">Tuesdays @ 7:00</p>
+        <p class="burst">Four quick games that all ages can play right from their phones!</p>
+      </article>
+      <article class="neon-card orange">
+        <svg class="icon" viewBox="0 0 72 72" aria-hidden="true">
+          <circle cx="36" cy="36" r="22" fill="none" stroke="#ff7a18" stroke-width="3"/>
+          <circle cx="36" cy="36" r="6" fill="#2de2ff"/>
+          <path d="M36 14v8M36 50v8M14 36h8M50 36h8" stroke="#ff2ea6" stroke-width="3"/>
+        </svg>
+        <h3 class="glow-orange">Music bingo</h3>
+        <p class="when glow-orange">Wednesdays @ 7:00</p>
+        <p class="burst">Jam out to great music from all different genres and decades!</p>
+      </article>
     </div>
-    <div class="gallery"><figure class="plate tall p0"><div class="wash"></div><figcaption class="cap"><b>Every game on</b><span>From their description: cold beer, food, and the games.</span></figcaption></figure><figure class="plate p1"><div class="wash"></div><figcaption class="cap"><b>Suite 204</b><span>3301 Louetta Rd, Suite 204, Spring, TX 77388.</span></figcaption></figure><figure class="plate p2"><div class="wash"></div><figcaption class="cap"><b>Opened November 2026</b><span>They posted the doors opening, then a grand opening weekend of November 21–22.</span></figcaption></figure></div>
-    <p class="fine">Illustrations on this page are original graphics for the preview, not photos of the business.</p>
   </div>
 </section>
 
-<section id="why" class="alt">
+<section id="room" style="background:#071433">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">Why come by</span><h2>What we can say for sure.</h2></div>
-    <div class="cards"><article class="card reveal"><h3>Sports bar, in their words</h3><p>Neighborhood bar with games on the screens and food from the kitchen.</p></article><article class="card reveal"><h3>A real address</h3><p>Suite 204 at 3301 Louetta Rd, Spring.</p></article><article class="card reveal"><h3>One number</h3><p>(346) 443-4333 is the public phone.</p></article></div>
+    <p class="kicker orange">The room</p>
+    <h2>Find your seat.</h2>
+    <p class="intro">They opened November 2, kept a soft opening through November 20, and posted the grand opening for Saturday, November 21. Their page also carried the celebration through Sunday the 22nd, with vendors and Chris Boise listed at 6 p.m. that Sunday. The address used to be Hero’s Bar &amp; Grill. Section 3301 has described this as a new concept: a neighborhood gathering place for the game.</p>
+    <p class="quote">“At Section 3301, we're building more than a sports bar. We're creating your neighborhood gathering place.”<cite>The team, reported November 4, 2026</cite></p>
   </div>
 </section>
-<section id="process">
+
+<section id="drinks">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">A visit</span><h2>From the page to the table.</h2></div>
-    <div class="steps"><div class="step reveal"><h3>Look it over</h3><p>Highlights here are names and details that showed up in a public listing or the business&#x27;s own posts.</p></div><div class="step reveal"><h3>Call</h3><p>Call (346) 443-4333. Listed hours disagree, so ask before you drive.</p></div><div class="step reveal"><h3>Come by</h3><p>3301 Louetta Rd, Suite 204, Spring.</p></div><div class="step reveal"><h3>Ask what&#x27;s on</h3><p>Ask about today&#x27;s specials. Menus move.</p></div></div>
+    <p class="kicker pink">The bar</p>
+    <h2 class="glow-pink">Named like a drive.</h2>
+    <p class="intro">A November 4 report of the soft-opening menu listed these cocktails, plus The Shine Lineup: Sugarlands moonshine drinks over ice in mason jars. Bottled and canned beer was on that report. Late-November posts say draft is pouring. A November 19 post says they were open until midnight that night. The rest of the line was cut off, so this page does not print a weekly hours grid.</p>
+    <div class="cards">
+      <article class="card"><p class="tag">Cocktail</p><h3>Hail Mary</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Cocktail</p><h3>2-Minute Warning</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Cocktail</p><h3>Sudden Death</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Cocktail</p><h3>Overtime</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Cocktail</p><h3>End Zone</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Cocktail</p><h3>Strike Out</h3><p>On the reported opening list.</p></article>
+      <article class="card"><p class="tag">Moonshine</p><h3>The Shine Lineup</h3><p>Sugarlands, in mason jars. Their October page said Sugarlands Shine would be on the cocktail menu.</p></article>
+      <article class="card"><p class="tag">Beer</p><h3>Draft, bottles, cans</h3><p>Window says craft beer. Late-November posts say draft is flowing.</p></article>
+      <article class="card"><p class="tag">Posted that weekend</p><h3>Seltzers, teas, frozen</h3><p>A November 28 post listed $3 seltzers and teas and $10 frozen drinks. Call before you count on the price.</p></article>
+    </div>
+    <p class="fine">Gluten-free options are available on request, per their page. Call (346) 443-4333 for today’s hours.</p>
   </div>
 </section>
-<section id="visit" class="alt">
-  <div class="wrap visit-grid">
+
+<section id="food" style="background:#071433">
+  <div class="wrap split">
+    <img src="assets/pizza.jpg" alt="A sliced cheese pizza on a wooden board. Stock photo, not their kitchen.">
     <div>
-      <span class="eyebrow">Find us</span>
-      <h2>Location</h2>
-      <p class="addr">3301 Louetta Rd, Suite 204, Spring, TX 77388</p>
-      <p><a href="tel:+13464434333">(346) 443-4333</a></p>
-      <p class="fine">Hours were not printed. One listing shows 11 a.m.–midnight daily. Another shows Tuesday from 4 p.m., Friday and Saturday until 2 a.m., and no Monday. Call to confirm.</p>
-    </div>
-    <div><iframe class="map" title="Map showing Section 3301 Bar &amp; Eats" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-95.47304%2C30.04520%2C-95.44904%2C30.06120&amp;layer=mapnik&amp;marker=30.05320%2C-95.46104"></iframe><p class="fine"><a href="https://www.openstreetmap.org/?mlat=30.05320&amp;mlon=-95.46104#map=17/30.05320/-95.46104">Open the map</a></p></div>
-  </div>
-</section>
-<section id="reserve">
-  <div class="wrap contact-grid">
-    <div>
-      <span class="eyebrow">Reserve / order</span>
-      <h2>Call to reserve or order.</h2>
-      <p class="lead">Reserve or order by phone. This form does not send a request.</p>
-      <a class="ci" href="tel:+13464434333"><span>(346) 443-4333<small>Call</small></span></a><a class="ci" href="https://www.facebook.com/109093064943847"><span>Facebook<small>Public page</small></span></a>
-    </div>
-    <form id="reserveForm">
-      <div id="formFields" style="display:grid;gap:14px">
-        <div class="row2"><label class="f">Name<input name="name" required placeholder="Your name" autocomplete="name"></label>
-        <label class="f">Phone<input name="phone" type="tel" placeholder="(346) 443-4333" autocomplete="tel"></label></div>
-        <div class="row2"><label class="f">Party size<select name="party"><option>1</option><option>2</option><option>3–4</option><option>5–8</option><option>9 or more</option><option>Ordering, not a table</option></select></label>
-        <label class="f">Day<input name="day" type="text" placeholder="A day that works"></label></div>
-        <label class="f">Note<textarea name="note" rows="4" placeholder="Ask about today's specials"></textarea></label>
-        <button class="btn btn-primary" type="submit">Request a table</button>
-        <p class="fine">Demo form. Nothing is sent, and no reservation is made.</p>
+      <p class="kicker cyan">The kitchen</p>
+      <h2>Pizza just got in the game.</h2>
+      <p class="intro">On November 23 they posted that 12-inch pizzas were out, with 16-inch and Chicago-style deep dish still coming. The November 4 report also named the plates below. Ask what’s on tonight.</p>
+      <div class="cards" style="grid-template-columns:1fr 1fr">
+        <article class="card"><h3>Wings</h3><p>Bone-in and boneless. Sauces named: Classic Buffalo, Nashville Hot Honey, Korean Gochujang, Garlic Parmesan, Spicy Peach, Sweet Chili BBQ.</p></article>
+        <article class="card"><h3>Sandwiches</h3><p>Blitz Burger, Grilled Chicken Club, Meatball Sub.</p></article>
+        <article class="card"><h3>To start</h3><p>Buffalo Cauliflower Bites, Meatball Skillet Bake, Pizza Nachos, Pizza Dough Beignets.</p></article>
+        <article class="card"><h3>Salads &amp; ice</h3><p>Field Goal Caesar and Kickoff Chopped Salad. Gelu Italian ice: mango, strawberry, watermelon, green apple, plus a Mangonada and a Willy Wonka.</p></article>
       </div>
-      <div class="thanks" id="thanks"><h3>Noted on this page only.</h3><p>Nothing was sent. Call (346) 443-4333 to reserve or order.</p></div>
-    </form>
+    </div>
   </div>
 </section>
-<footer><div class="wrap"><span>Section 3301 Bar &amp; Eats · Spring</span><span>Demo site prepared by Lake Houston Web Co. Not an official site.</span></div></footer>
-<div class="callbar"><a class="btn btn-primary" href="tel:+13464434333">Call</a><a class="btn btn-ghost" href="tel:+13464434333">Reserve / order</a></div>
+
+<section id="gallery">
+  <div class="wrap">
+    <p class="kicker orange">Look</p>
+    <h2>The sign, then the mood.</h2>
+    <div class="gallery">
+      <figure><img src="assets/storefront.jpg" alt="The Section 3301 storefront at night."><figcaption>Their storefront, from the grand-opening post.</figcaption></figure>
+      <figure><img src="assets/pour.jpg" alt="An amber cocktail being poured. Stock photo."><figcaption>Stock photo, not this bar.</figcaption></figure>
+    </div>
+    <p class="fine">The storefront is from their November grand-opening post, cropped to the photo. Other pictures on this page are Unsplash stock, not their food or their room.</p>
+  </div>
+</section>
+
+<section id="visit" style="background:#071433">
+  <div class="wrap visit">
+    <div>
+      <p class="kicker cyan">Visit</p>
+      <p class="addr">3301 Louetta Rd<br>Ste 204<br>Spring, TX 77388</p>
+      <p><a href="tel:+13464434333">(346) 443-4333</a></p>
+      <p class="fine">Call for today’s hours. A November 19 post says they were open until midnight that night. The rest of the line was cut off, and other listings don’t agree, so no weekly grid is printed here.</p>
+      <div class="links">
+        <a class="btn btn-orange" href="tel:+13464434333">Call to grab a seat</a>
+        <a class="btn btn-ghost" href="https://www.openstreetmap.org/?mlat=30.05320&amp;mlon=-95.46104#map=17/30.05320/-95.46104">Directions</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/109093064943847">Facebook</a>
+      </div>
+      <p class="fine">They also point people to Instagram and TikTok. No public handle was found, so those are not linked.</p>
+    </div>
+    <iframe class="map" title="Map of 3301 Louetta Road, Suite 204, Spring" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-95.47304%2C30.04520%2C-95.44904%2C30.06120&amp;layer=mapnik&amp;marker=30.05320%2C-95.46104"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Section 3301 - Bar &amp; Eats · Spring</span>
+    <span>Demo site prepared by Lake Houston Web Co. Not an official site.</span>
+  </div>
+</footer>
+<a class="callbar btn btn-orange" href="tel:+13464434333">Call (346) 443-4333</a>
 <script>
+if(location.hash){var t=document.querySelector(location.hash);if(t)t.scrollIntoView()}
 document.getElementById('burger').onclick=function(){document.getElementById('navLinks').classList.toggle('open')};
 document.querySelectorAll('#navLinks a').forEach(function(a){a.onclick=function(){document.getElementById('navLinks').classList.remove('open')}});
-document.getElementById('reserveForm').onsubmit=function(ev){ev.preventDefault();document.getElementById('formFields').style.display='none';document.getElementById('thanks').style.display='block';return false};
 (function(){
   var bar=document.querySelector('.callbar'), hero=document.querySelector('.hero');
   if(!bar||!hero) return;
   function sync(){
     var narrow=window.matchMedia('(max-width:600px)').matches;
-    var past=hero.getBoundingClientRect().bottom<72;
-    bar.classList.toggle('show', narrow&&past);
+    bar.classList.toggle('show', narrow && hero.getBoundingClientRect().bottom<64);
   }
   addEventListener('scroll', sync, {passive:true});
   addEventListener('resize', sync);
