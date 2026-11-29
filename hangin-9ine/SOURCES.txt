@@ -1,0 +1,14 @@
+Hangin' 9ine - Micheladas & Tacos — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address and phone: https://toast.app/r/hangin-9ine-micheladas-tacos-213-23rd-st
+- Permit BG 200203650, Hangin' 9ine LLC, 213 23rd St, Galveston 77550, issued Sept 22, 2026: https://licensecheck.best/license/tx/200203650
+- Same address on a September 2026 new-license list: https://asktexasbarsales.com/new-licenses/2026-09
+
+Conflicts / left off the page:
+- A openings tracker shows a different street and a different legal name behind a paywall. It was not used. Address here is the TABC and shop-page address.
+- No hours, prices, reviews or a taco menu.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.
