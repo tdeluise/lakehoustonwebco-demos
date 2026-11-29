@@ -1,0 +1,9 @@
+Facts used on this demo come from BBB and the Google listing, viewed Nov 29, 2026:
+- Owner Colton Johnson, sole proprietorship, business started August 26, 2016, BBB file opened July 6, 2021, rating A+, not accredited, no complaints in the prior 3 years at the time of that check, category Auto Detailing: https://www.bbb.org/us/tx/college-station/profile/auto-detailing/black-diamond-mobile-detailing-0825-1000196550
+- Phone (979) 436-4051, hours, 5.0 from 14 reviews, listing address 400 Holleman Dr E, Facebook as the website: verified fact sheet.
+- Facebook: https://www.facebook.com/blackdiamondmobiledetailing16/
+- Map pin: Nominatim for 400 Holleman Dr E, College Station, TX 77840 (30.6172323, -96.3095357). The pin is the listing address only.
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

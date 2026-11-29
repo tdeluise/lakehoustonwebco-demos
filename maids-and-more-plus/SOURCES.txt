@@ -1,0 +1,10 @@
+Facts used on this demo come from the Google listing, Facebook, and a failed check of maidsandmoreplus.com, viewed Nov 29, 2026:
+- Address, phone, weekday hours, 5.0 from 9 reviews, category Professional Cleaning Service, Facebook as the website: verified fact sheet.
+- Facebook: https://www.facebook.com/MaidsandMorePlus/
+- maidsandmoreplus.com returned HTTP 404 at the time of the fact-sheet check.
+- Directory mention: https://bcs411.com/business/maids-and-more-plus
+- Map pin: Nominatim for 420 Tarrow St, College Station, TX 77840 (30.6360778, -96.3283188).
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

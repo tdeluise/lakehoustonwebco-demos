@@ -1,0 +1,9 @@
+Facts used on this demo come from the Google listing, Facebook, and Yelp's second address, viewed Nov 29, 2026:
+- Address 1713 Park Pl, phone (281) 682-4596, email toppawpetspa@gmail.com, hours, 4.6 from 7 reviews, Facebook only: verified fact sheet (Google / Exa place szdtybwx58z).
+- A second address, 700 University Dr E, Suite 202B, appears on some directories including Yelp: https://www.yelp.com/biz/top-paw-pet-spa-college-station-2
+- Facebook: https://facebook.com/301557573265002
+- Map pin: Nominatim for 1713 Park Pl, College Station, TX 77840 (30.6132352, -96.3195940). The University Drive address is not pinned.
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

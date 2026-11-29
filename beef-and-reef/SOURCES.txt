@@ -1,0 +1,11 @@
+Facts used on this demo come from Around BCS, the Google listing, Instagram, and the Toast order page, viewed Nov 29, 2026:
+- Surf-and-turf street food with seafood and beef favorites: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).
+- Address 303 University Dr, College Station, TX 77840; phone (979) 777-0641; email; hours; 4.4 from 54 reviews; Instagram listed as the website: verified fact sheet (Google / Exa place 9vfkm4v4dhj).
+- Instagram: https://www.instagram.com/thebeefandreef2/
+- Facebook: https://facebook.com/1011653045644839
+- Toast ordering page (an ordering page, not a website). The link is printed as a button only; a street name inside that URL is not shown as a truck location: https://order.toasttab.com/online/beefandreef-truck-1-917-turtle-dove-trail
+- Map pin: Nominatim for 303 University Dr, College Station, TX 77840 (30.6172636, -96.3467642).
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

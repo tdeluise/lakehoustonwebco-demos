@@ -1,0 +1,10 @@
+Facts used on this demo come from Destination Bryan and the Google listing, viewed Nov 29, 2026:
+- Address, phone, cash only, late-night hot spot, north end of Historic Downtown Bryan, Bryan Taco Trail, and a Tuesday 7:00 PM–midnight line that conflicts with Google: https://www.destinationbryan.com/directory/taqueria-san-francisco/
+- Taco Trail context: https://www.destinationbryan.com/eat-drink/tacos/
+- Google hours (Tuesday closed; Friday–Saturday until 3:00 AM), 4.8 from 50 reviews, Facebook only: verified fact sheet.
+- Facebook: https://facebook.com/100894695814130
+- Map pin: Nominatim for 600 N Bryan Ave, Bryan, TX 77803 (30.6784960, -96.3734980).
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

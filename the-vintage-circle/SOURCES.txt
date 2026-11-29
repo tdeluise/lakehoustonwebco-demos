@@ -1,0 +1,11 @@
+Facts used on this demo come from Destination Bryan, the Google listing, and the shop's Instagram, viewed Nov 29, 2026:
+- Address, phone, furniture, home decor, vintage clothing, jewelry, accessories, antiques, packed shop: https://www.destinationbryan.com/directory/the-vintage-circle/ — that page lists 9:00 AM–6:00 PM daily, treated here as a placeholder.
+- Google hours (closed Monday–Tuesday, Wednesday–Saturday 10–6, Sunday 11–3), 4.6 from 57 reviews, email, Facebook as the website: verified fact sheet.
+- Instagram, including Cook's Vintage Hodgepodge as a booth the shop has posted: https://www.instagram.com/the_vintage_circle/
+- Facebook: https://www.facebook.com/profile.php?id=100063778311653
+- Also noted in https://around-bcs.com/new-businesses-bryan-college-station/
+- Map pin: Nominatim for 3828 S Texas Ave, Bryan, TX 77802 (30.6364884, -96.3452768).
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.

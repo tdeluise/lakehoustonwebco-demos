@@ -1,0 +1,9 @@
+Facts used on this demo come from the public Google listing and Facebook, viewed Nov 29, 2026:
+- Address, phone, hours, 4.7 from 24 reviews, handmade tortillas, gorditas, breakfast plate (eggs, bacon, beans, potatoes), breakfast note before 9:30 AM, Facebook, g.page link that is not a website: verified fact sheet (Google / Exa place p58fmkycykz).
+- Facebook: https://facebook.com/109994058442933
+- The March 11, 2026 Around BCS food-truck guide (https://around-bcs.com/best-food-trucks-bryan-college-station/) did not name La Jefa when this page was written, so this demo does not claim a current feature there.
+- Map pin: Nominatim for 14889 Wellborn Rd, Wellborn, TX 77845 (30.5353060, -96.3016880).
+- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+
+Hero and gallery art is SVG illustration, not photos of this business.
+No reviews, prices, or awards were invented. A year is included only when a cited page states it.
