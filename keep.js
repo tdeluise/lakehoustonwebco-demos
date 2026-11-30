@@ -9,7 +9,7 @@
  * Until it's set, the button opens a text message to Todd.
  */
 (function () {
-  var CHECKOUT_URL = ""; // e.g. "https://lhwc-checkout.<subdomain>.workers.dev/buy"
+  var CHECKOUT_URL = "https://lhwc-checkout.lakehoustonwebco.workers.dev/buy";
   var TODD_SMS = "+19793550557";
   var PRICE = "$29/month", PRICE_ES = "$29 al mes";
   var ES_HINTS = ["taquer", "taco", "pupus", "mariscos", "carnicer", "panader", "tortas", "raspas", "refresquer", "tamal", "birria", "cocina", "restaurante", "antojitos"];
