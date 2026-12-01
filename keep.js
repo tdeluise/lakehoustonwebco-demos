@@ -22,7 +22,13 @@
   var name = (me && me.getAttribute("data-name")) || document.title.split(/ [—|] /)[0];
   var es = ES_HINTS.some(function (h) { return slug.indexOf(h) !== -1; });
 
-  var href = CHECKOUT_URL
+  // Showpiece demos (hand-designed) load this file with data-offer="custom": they link to the
+  // claim page, which explains the Custom plan and lets the owner text or call Todd.
+  var custom = me && me.getAttribute("data-offer") === "custom";
+
+  var href = custom
+    ? "/claim/?b=" + encodeURIComponent(slug)
+    : CHECKOUT_URL
     ? CHECKOUT_URL + "?slug=" + encodeURIComponent(slug)
     : "sms:" + TODD_SMS + "?&body=" + encodeURIComponent("Hi Todd, I want to keep my website: " + name + " (lakehoustonwebco.com/" + slug + "/)");
 
@@ -42,8 +48,10 @@
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Keep this website");
     var p = document.createElement("p");
-    p.textContent = "This website was made for " + name + ". Keep it for " + PRICE + ", cancel anytime.";
-    if (es) {
+    p.textContent = custom
+      ? "This website was designed for " + name + " by Todd at Lake Houston Web Co. Like it? It can be live this week."
+      : "This website was made for " + name + ". Keep it for " + PRICE + ", cancel anytime.";
+    if (es && !custom) {
       var s = document.createElement("span");
       s.className = "kb-es";
       s.textContent = "Quédesela por " + PRICE_ES + ", cancele cuando quiera.";
@@ -52,7 +60,7 @@
     var a = document.createElement("a");
     a.className = "kb-btn";
     a.href = href;
-    a.textContent = "Make it mine" + (es ? " · ¡La quiero!" : "");
+    a.textContent = "Make it mine" + (es && !custom ? " · ¡La quiero!" : "");
     bar.appendChild(p);
     bar.appendChild(a);
     document.body.insertBefore(bar, document.body.firstChild);
