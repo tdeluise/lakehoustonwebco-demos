@@ -1,0 +1,14 @@
+Dr. Kool A/C & Heating — showpiece prepared by Lake Houston Web Co.
+Every fact on the page is listed here. Nothing was added from outside this file.
+Prices are omitted because none of these sources give a current price.
+
+- Name, category, rating and review count: Google listing (LHWC master list, checked on Google Maps), Nov 23, 2026. Recorded in _tools/pro/dr-kool-ac-and-heating-college-station.json.
+- Address and map: https://www.google.com/maps/search/?api=1&query=Dr.%20Kool%20A/C%20%26%20Heating%2012575%20N%20Dowling%20Rd%2C%20College%20Station%2C%20TX%2077845
+- Hours (Mon–Fri 7 AM–7 PM), Texas license TACLB85702E, BBB A+, owner first name Patrick: Nextdoor, https://nextdoor.com/pages/dr-kool-ac-heating-college-station-tx/
+- Phone (979) 696-7881: same research file.
+- Website status: drkooltx.com did not load, Nov 22, 2026.
+- Service names on the picker (A/C repair, heating, tune-up, new system quote) are the service list in that research file. No prices and no review quotes are in the file, so this page shows neither.
+
+The research has the Google rating and review count. It does not include review quotes, so none are shown.
+
+Monday through Friday, 7:00 AM to 7:00 PM, from the Nextdoor listing cited in the Nov 23 research. Saturday and Sunday are not in that hours line, so they are not shown as open or closed.

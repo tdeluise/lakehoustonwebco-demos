@@ -1,0 +1,13 @@
+Taqueria Los Chavos — showpiece prepared by Lake Houston Web Co.
+Every fact on the page is listed here. Nothing was added from outside this file.
+Prices are omitted because none of these sources give a current price.
+
+- Name, category, 4.7 stars from 129 Google reviews: Google listing (LHWC master list, checked on Google Maps), Nov 23, 2026. Recorded in _tools/pro/taqueria-los-chavos-college-station.json.
+- Phone (979) 422-0186, hours Mon–Sat 7 AM–2 PM, and menu items named in reviews: that same research file.
+- Address: 1800 Harvey Mitchell Pkwy S, College Station, TX.
+- Map: https://www.google.com/maps/search/?api=1&query=Taqueria%20Los%20Chavos%20Authentic%20Mexican%20Food%20College%20Station%2C%20TX
+- This is the Harvey Mitchell truck, not the Franky's location at 2801 Texas Ave S.
+
+4.7 stars from 129 Google reviews. The research file does not include review quotes, so none are shown.
+
+Monday through Saturday, 7:00 AM to 2:00 PM, from the Nov 23 research file. Sunday is not in that hours line, so it is not shown as open or closed.

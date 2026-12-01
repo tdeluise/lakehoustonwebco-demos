@@ -1,0 +1,56 @@
+{
+  "slug": "dr-kool",
+  "name": "Dr. Kool A/C & Heating",
+  "short": "Dr. Kool",
+  "city": "College Station",
+  "phone": "(979) 696-7881",
+  "address": "12575 N Dowling Rd, College Station, TX 77845",
+  "eyebrow": "Heating and air · N Dowling Rd",
+  "headline": "A/C out? *Call the doctor.*",
+  "lead": "Dr. Kool A/C & Heating is at 12575 N Dowling Rd in College Station. The Google listing is a perfect 5.0 from 185 reviews. The shop is BBB A+ accredited, holds Texas license TACLB85702E, and is run by Patrick.",
+  "opener": "Patrick, the Google listing is a perfect 5.0 from 185 reviews, and drkooltx.com did not load when we checked on Nov 22. I built this for Dr. Kool.",
+  "theme": {
+    "bg": "#061018",
+    "ink": "#f4f8fb",
+    "muted": "#b7c5d1",
+    "accent": "#3ec1ff",
+    "accent2": "#ff8b7a",
+    "card": "#102433",
+    "line": "#1e3a4d",
+    "display": "Fraunces",
+    "body": "Outfit",
+    "fonts": "Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;600;700"
+  },
+  "hours": [
+    {"day": "Monday", "open": 420, "close": 1140},
+    {"day": "Tuesday", "open": 420, "close": 1140},
+    {"day": "Wednesday", "open": 420, "close": 1140},
+    {"day": "Thursday", "open": 420, "close": 1140},
+    {"day": "Friday", "open": 420, "close": 1140},
+    {"day": "Saturday"},
+    {"day": "Sunday"}
+  ],
+  "hours_note": "Monday through Friday, 7:00 AM to 7:00 PM, from the Nextdoor listing cited in the Nov 23 research. Saturday and Sunday are not in that hours line, so they are not shown as open or closed.",
+  "rating": {"value": "5.0", "count": "185", "where": "Google"},
+  "about": [
+    "Dr. Kool A/C & Heating is a licensed heating and air company at 12575 N Dowling Rd in College Station, run by Patrick.",
+    "It is BBB A+ accredited and holds Texas license TACLB85702E.",
+    "The website linked from the listing, drkooltx.com, did not load on Nov 22, 2026."
+  ],
+  "feature": {
+    "kicker": "What do you need?",
+    "title": "Tell the shop what's going on.",
+    "note": "These four are the service names in the Nov 23 research file. No prices were in that file, so none are shown. Tapping Text opens a message to the shop. Nothing is sent until you send it.",
+    "options": ["A/C repair", "Heating", "Tune-up", "New system quote"]
+  },
+  "reviews": [],
+  "review_note": "The research has the Google rating and review count. It does not include review quotes, so none are shown.",
+  "sources": [
+    "Name, category, rating and review count: Google listing (LHWC master list, checked on Google Maps), Nov 23, 2026. Recorded in _tools/pro/dr-kool-ac-and-heating-college-station.json.",
+    "Address and map: https://www.google.com/maps/search/?api=1&query=Dr.%20Kool%20A/C%20%26%20Heating%2012575%20N%20Dowling%20Rd%2C%20College%20Station%2C%20TX%2077845",
+    "Hours (Mon–Fri 7 AM–7 PM), Texas license TACLB85702E, BBB A+, owner first name Patrick: Nextdoor, https://nextdoor.com/pages/dr-kool-ac-heating-college-station-tx/",
+    "Phone (979) 696-7881: same research file.",
+    "Website status: drkooltx.com did not load, Nov 22, 2026.",
+    "Service names on the picker (A/C repair, heating, tune-up, new system quote) are the service list in that research file. No prices and no review quotes are in the file, so this page shows neither."
+  ]
+}

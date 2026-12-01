@@ -1,0 +1,54 @@
+{
+  "slug": "los-chavos",
+  "name": "Taqueria Los Chavos",
+  "short": "Los Chavos",
+  "city": "College Station",
+  "phone": "(979) 422-0186",
+  "address": "1800 Harvey Mitchell Pkwy S, College Station, TX",
+  "eyebrow": "Taco truck · Harvey Mitchell Pkwy S",
+  "headline": "Birria, *made on the spot.*",
+  "lead": "Taqueria Los Chavos is a taco truck at 1800 Harvey Mitchell Pkwy S. Reviewers name the birria torta, quesabirria, gorditas, breakfast tacos and green salsa. The Google listing is 4.7 stars from 129 reviews.",
+  "opener": "I built a page for the Los Chavos truck on Harvey Mitchell, with the birria people review and the Monday-through-Saturday 7-to-2 hours.",
+  "theme": {
+    "bg": "#140c08",
+    "ink": "#f8f1e8",
+    "muted": "#d0c0b0",
+    "accent": "#f97316",
+    "accent2": "#fbbf24",
+    "card": "#24160f",
+    "line": "#3d291c",
+    "display": "Fraunces",
+    "body": "Outfit",
+    "fonts": "Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;600;700"
+  },
+  "hours": [
+    {"day": "Monday", "open": 420, "close": 840},
+    {"day": "Tuesday", "open": 420, "close": 840},
+    {"day": "Wednesday", "open": 420, "close": 840},
+    {"day": "Thursday", "open": 420, "close": 840},
+    {"day": "Friday", "open": 420, "close": 840},
+    {"day": "Saturday", "open": 420, "close": 840},
+    {"day": "Sunday"}
+  ],
+  "hours_note": "Monday through Saturday, 7:00 AM to 2:00 PM, from the Nov 23 research file. Sunday is not in that hours line, so it is not shown as open or closed.",
+  "rating": {"value": "4.7", "count": "129", "where": "Google"},
+  "about": [
+    "Taqueria Los Chavos is a taco truck at 1800 Harvey Mitchell Pkwy S in College Station.",
+    "Reviewers praise the birria torta, quesabirria, gorditas, breakfast tacos and green salsa, and note everything is made on the spot."
+  ],
+  "feature": {
+    "kicker": "From the reviews",
+    "title": "Text the truck what you want.",
+    "note": "Item names are the ones reviewers mention in the Nov 23 research. The full menu and prices are not in that file, so prices are not shown. Nothing is sent until you send the text.",
+    "options": ["Birria torta", "Quesabirria", "Gorditas", "Breakfast tacos", "Green salsa"]
+  },
+  "reviews": [],
+  "review_note": "4.7 stars from 129 Google reviews. The research file does not include review quotes, so none are shown.",
+  "sources": [
+    "Name, category, 4.7 stars from 129 Google reviews: Google listing (LHWC master list, checked on Google Maps), Nov 23, 2026. Recorded in _tools/pro/taqueria-los-chavos-college-station.json.",
+    "Phone (979) 422-0186, hours Mon–Sat 7 AM–2 PM, and menu items named in reviews: that same research file.",
+    "Address: 1800 Harvey Mitchell Pkwy S, College Station, TX.",
+    "Map: https://www.google.com/maps/search/?api=1&query=Taqueria%20Los%20Chavos%20Authentic%20Mexican%20Food%20College%20Station%2C%20TX",
+    "This is the Harvey Mitchell truck, not the Franky's location at 2801 Texas Ave S."
+  ]
+}
