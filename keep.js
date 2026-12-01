@@ -32,7 +32,10 @@
     ? CHECKOUT_URL + "?slug=" + encodeURIComponent(slug)
     : "sms:" + TODD_SMS + "?&body=" + encodeURIComponent("Hi Todd, I want to keep my website: " + name + " (lakehoustonwebco.com/" + slug + "/)");
 
-  var css = ".keepbar{position:relative;z-index:9999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;" +
+  // html{overflow-wrap:anywhere}: long source URLs in the older generated demos pushed pages
+  // 470-870px wide on phones (sideways scrolling). Letting them wrap fixes every page at once.
+  var css = (custom ? "" : "html{overflow-wrap:anywhere}") +
+    ".keepbar{position:relative;z-index:9999;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;" +
     "padding:10px 16px;background:#13262a;color:#fff;font:600 15px/1.35 system-ui,-apple-system,'Segoe UI',Arial,sans-serif;text-align:center}" +
     ".keepbar p{margin:0;color:#fff}.keepbar .kb-es{display:block;font-weight:500;opacity:.85;font-size:13.5px}" +
     ".keepbar .kb-btn{flex:none;background:#22c55e;color:#06210f;text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px;white-space:nowrap}" +
