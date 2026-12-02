@@ -1,0 +1,33 @@
+McGinty's Best Thing Smoking BBQ — showpiece demo prepared by Lake Houston Web Co, Dec 2, 2026.
+
+Facts used on this page and where they came from:
+- Name, address 1221 S La Salle St, Navasota, TX 77868; phone (936) 870-7524; "Barbeque, Soul Food" tags; price
+  level "$"; 4.8 from 131 ratings; brisket review fragment ("some of the best brisket I have ever had the pleasure of
+  eating", unnamed Restaurantji reviewer); "generous portions and good prices":
+  https://www.restaurantji.com/tx/navasota/best-thing-smoking-bbq-
+- Menu highlights (brisket, pork ribs, baked beans, potatoes): reviews summarized on Restaurantji (see above)
+- Yelp 4.5 from 24 reviews: https://phoenix.aws.mapquest.com/us/texas/mcgintys-bbq-best-thing-smoking-430181161
+- Google 4.8 from 198 reviews: LHWC master list, Nov 23, 2026 (not re-verified)
+- Catering, food truck or cart service, event help and wait staff:
+  https://fash.com/tx/college-station/catering/mcginty-s-best-thing-smoking-bbq-anuvwdHEY
+
+Conflicts / caveats:
+- Hours conflict between Restaurantji (Thu & Fri 11–7, Mon–Wed closed) and Visit Navasota via an older spec
+  (Wed–Thu 11–5, Fri–Sat 11–7, Sun 12–4). The page shows "Call for today's hours" everywhere and has no open/closed
+  status and no hours table.
+- Open status is unknown: MapQuest showed "Closed" and an older spec cited a Navasota Examiner "fire sparks community
+  support" article that couldn't be tied to McGinty's. CALL BEFORE SHOWING this demo.
+- Catering comes from a third-party listing (Fash), not the business itself. The page says "McGinty's is listed for"
+  and the form only sends a request to talk it over. Whole-brisket orders are a request, not a promise. Confirm.
+- "Potatoes" are named in reviews; the style (loaded/baked) is unverified, so the card says "Ask how they're fixing
+  them today." The potato illustration is decorative.
+- No prices are published; the page says "Call for today's menu and prices."
+
+Not used / unverified:
+- Owner name (Mark McGinty) and the KBTX profile: not re-verified this pass, so left out.
+- Years in business ("5 years" on Fash, undated), Navasota Examiner Best of Grimes County, Black-owned profile.
+- Fish Friday and Soul Food Sunday weekly specials (not re-verified); the page only says "Ask about this week's specials."
+- Restaurantji's note about the owner's hugs; Facebook/Instagram (none found); drive time from College Station.
+
+No photos are used on this page. All illustrations are hand-drawn inline SVG.
+No reviews, hours or prices were invented.

@@ -1,0 +1,47 @@
+Brazos Valley Automotive (College Station, TX) — demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name, address (1702 Ponderosa Dr, Ste A, College Station, TX 77845), phone (979) 680-1234; independent
+  "full-service auto repair, tire and service shop"; business started 12/28/2004 (LLC); partners Gordon Wilhelm
+  and Pat Wolf: https://www.bbb.org/us/tx/college-station/profile/auto-repair/brazos-valley-automotive-0825-12001942
+- Pat Wolf listed as Technician/Owner: https://iatn.net/directory/usa/texas/college-station
+- Hours Mon–Fri 7:30 AM–5:30 PM, closed Sat–Sun:
+  https://www.yellowpages.com/college-station-tx/mip/brazos-valley-automotive-6382632 ;
+  https://iatn.net/repair/usa/texas/college-station/brazos-valley-automotive
+- Tire sales and service (BBB; Yellow Pages "Tire Dealers"); oil change (Chamber of Commerce category):
+  https://www.chamberofcommerce.com/business-directory/texas/college-station/oil-change-service/2017071113-brazos-valley-automotive
+- Payment accepted: AmEx, Discover, MasterCard, Visa, cash, personal check (Yellow Pages, link above).
+- Google rating 4.7 from 160 reviews: LHWC master list Google Maps check, Nov 23, 2026.
+- Popular with Texas A&M students and long-time locals; honesty / no upselling (recurring review theme):
+  TexAgs threads https://texags.com/forums/35/topics/1859378 , https://texags.com/forums/35/topics/3452311 ,
+  https://texags.com/forums/35/topics/3431299
+- Reviews (verbatim; no reviewer names captured, so attributed by platform):
+  - "As a college student, I couldn't be more grateful for their honesty and accommodation." — online review
+    (Yelp review highlight; platform name deliberately not shown on the page):
+    https://www.yelp.com/biz/brazos-valley-automotive-college-station
+  - "Gordon and Bobby and Brazos VAlley Automotive have been my GO TO Auto Shop for years." — TexAgs forum
+  - "Never been upsold on anything" — TexAgs forum
+  - "Bobby and Pat were fantastic." — review mirrored on Loc8NearMe:
+    https://www.loc8nearme.com/texas/college-station/brazos-valley-automotive/4473370/
+  - "Always professional and do excellent work" — Carfax:
+    https://www.carfax.com/Reviews-Brazos-Valley-Automotive-College-Station-TX_WJCBFS8AZ4
+  - "very considerate and honest" — Nextdoor: https://nextdoor.com/pages/brazos-valley-automotive-college-station-tx/
+- Section heading "My go-to auto shop for years." is a shortened form of the TexAgs quote above.
+
+Conflicts / caveats:
+- Ratings differ by site (Yelp 3.8/33, Birdeye 4.5/189, Carfax 5.0/128, AutoRepairScore 4.7/118). The page
+  shows only the Google 4.7/160 figure, which was not re-checked after Nov 23.
+- TexAgs quotes come from mechanic-recommendation threads; the exact thread for each quote is unverified.
+- Review quotes came from search-result text; verify wording on the source pages before going live.
+- Symptom write-up text, safety notes, the holiday-trip tip and drop-off windows are general guidance, not shop
+  policies. The weekday picker only offers Mon–Fri to match published hours.
+
+Not used / unverified:
+- bvautomotive.com and service@bvautomotive.com (domain appears parked; not mentioned per brief).
+- Facebook page ID from AllBiz (not opened, unverified) — no social link on the page.
+- "Bobby" appears only inside verbatim quotes; his role is unverified and not stated.
+- Parts brands listed on Yellow Pages (Detroit Diesel, Interstate, Raybestos, Titan) — left out.
+- Cross street (Longmire Dr) — not shown; the map card is a stylized, not-to-scale drawing.
+
+No photos are used on this page; all art is hand-drawn inline SVG.
+No reviews, hours or prices were invented.

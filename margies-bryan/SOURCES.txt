@@ -1,0 +1,39 @@
+Margie's Bar and Grill — showpiece demo prepared by Lake Houston Web Co, Dec 2, 2026.
+
+Facts used on this page and where they came from:
+- Address 320 N Main St, Bryan, TX 77803; phone (979) 822-8422; weekly hours (Mon–Thu 11 AM–9 PM, Fri 11 AM–12 AM,
+  Sat 11 AM–5 PM, Sun closed); Facebook page; opened 1924 as the Opersteny Saloon; paper-wrapper story; Opersteny
+  Burger still made the old-fashioned way on the original grill; Texas Time Travel "10 Burger Joints with a Story":
+  https://www.destinationbryan.com/directory/margies
+- North end of Main Street, Opersteny family opened it in 1924, tastiest-burgers roundup:
+  https://www.destinationbryan.com/blog/11-restaurants-bars-with-the-tastiest-burgers/
+- Menu items, builds and prices (Regular $3.04, Cheeseburger $3.34, All American 1/4 lb $5.34 with 1/2 lb also
+  listed, bacon $1.50, egg $1.30, jalapeños/grilled onions $0.50, cheese sticks $5.49, cheese quesadilla $4.69,
+  nachos $6.49/$9.49, chili $5.99/$7.99, fountain drink $1.50, sweet tea $1.99):
+  https://places.singleplatform.com/margies-bar-and-grill/menu
+- Onion rings and tots as customer favorites: https://pos.do/en/bryan/restaurant/margies-bar-and-grill-bryan
+- Chili pie (specialty; "when it's available" per reviews): research specialties field
+- Google 4.7 from 591 reviews: LHWC master list, Nov 23, 2026 (pos.do showed 4.7/540 on Nov 18)
+- Review quotes from Brandon D. and David S. (Yelp) and an unnamed Foursquare reviewer:
+  https://www.mapquest.com/us/texas/margies-bar-grill-9566652
+- Phone also on Restaurant Guru: https://restaurantguru.com/Margies-Bar-and-Grill-College-Station
+
+Conflicts / caveats:
+- All prices come from SinglePlatform (third-party, undated) and are probably stale. The menu board says "Prices may
+  have changed ... Call to confirm today's prices." Confirm with the owner before launch. Onion rings and tots have no
+  published price, so they show "Ask".
+- Hours are from Destination Bryan and were not re-verified this pass. The page adds "Holiday and game-day hours can
+  change. Call ahead."
+- SinglePlatform lists 320-662-4678 (data error); this page uses (979) 822-8422.
+- margiesbcs.com is a domain-for-sale page; it is not linked.
+- Gift cards and party bookings are not a published service. The form only sends a question/request; it does not
+  claim gift cards are sold. Confirm with the owner.
+- The "Regular burger" is labeled "The original" based on research noting it is the Opersteny-style build.
+
+Not used / unverified:
+- Owner name (unknown; only the Opersteny family history is used).
+- TDLR renovation records, delivery claim from pos.do, any drink prices beyond fountain drink and sweet tea.
+- Paraphrased review about the chili pie (not quoted).
+
+No photos are used on this page. All illustrations are hand-drawn inline SVG.
+No reviews, hours or prices were invented.

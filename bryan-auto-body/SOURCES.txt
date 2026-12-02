@@ -1,0 +1,30 @@
+Bryan Auto Body (Bryan, TX) — demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name, address (2002 Fountain Ave, Bryan, TX 77801), phone (979) 823-2245:
+  https://www.yelp.com/biz/bryan-auto-body-bryan ; https://www.yellowpages.com/bryan-tx/mip/bryan-auto-body-2752656
+- Hours Mon–Fri 8:00 AM–5:00 PM, closed Sat–Sun:
+  https://www.yelp.com/biz/bryan-auto-body-bryan ; https://reviews.birdeye.com/bryan-auto-body-156052936029500
+- Services (bumper repair, frame testing, rear-end damage repair, steering & suspension): Yelp business profile,
+  https://www.yelp.com/biz/bryan-auto-body-bryan
+- Google rating 4.7 from 173 reviews: LHWC master list Google Maps check, Nov 23, 2026.
+- Yelp 4.5 (20 reviews, Aug 2026): https://www.yelp.com/biz/bryan-auto-body-bryan
+- "Read the Google reviews" button is a plain Google search link for the shop name and address.
+
+Conflicts / caveats:
+- One Birdeye snapshot shows a 7:00 AM Monday opening; the page uses 8 AM every weekday (Yelp). Confirm with owner.
+- Google 4.7/173 is from the Nov 23 master list and was not re-checked; Birdeye shows 4.7 from 190-199 reviews.
+- The insurance steps, photo tips and estimate questions are general guidance, not stated shop policies.
+- No verbatim review quotes were captured in research, so the page shows the rating only and links to Google.
+
+Not used / unverified:
+- Owner name (Buzzfile partner "Ilham Saleh"; a Superpages snippet mentions "Ray") — unverified, left out.
+- "34 years in business" (Yellow Pages) — unverified, left out.
+- Possible car sales ("Bryan Autobody & Autosales" on Buzzfile) — unverified, left out.
+- Collision repair/restoration/hail/insurance-help wording from MapQuest (generic text) — not presented as a
+  verified service list; the page lists only the four Yelp services and describes the trade generally.
+- Dealer referrals (Yelp review summary, not verbatim) — left out until confirmed.
+- No website, Facebook or Instagram found.
+
+No photos are used on this page; all art is hand-drawn inline SVG.
+No reviews, hours or prices were invented.
