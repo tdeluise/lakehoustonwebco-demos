@@ -1,0 +1,39 @@
+CR 424 Auto Repair (Navasota, TX) — demo prepared by Lake Houston Web Co, Dec 2026.
+Research pass: Dec 1, 2026 (search-only).
+
+Facts used on this page and where they came from:
+- Name, address (8867 Co Rd 424, Navasota, TX 77868), phone (936) 500-8421: directory listings
+  https://www.chamberofcommerce.com/business-directory/texas/navasota/auto-repair-shop/2027478519-cr-424-auto-repair
+  https://www.yelp.com/biz/cr-424-auto-repair-navasota
+- Owners Kemmar and Tonya Emanuel; brand line "home of the Honest Mechanics":
+  https://www.linkedin.com/in/kemmar-and-tonya-emanuel-7a831911b/
+- Facebook link: https://www.facebook.com/CR424AutoRepair/
+- Posted hours Mon-Fri 8 AM-4 PM, closed Sat-Sun: https://maps.roadtrippers.com/us/navasota-tx/services/cr-424-auto-repair
+  (and directory listings; see caveats)
+- Services (auto maintenance, brake service, engine service & repair, oil changes): directory "top services" lists
+  (Chamber of Commerce / Roadtrippers listings above)
+- Jeep "fixed right the first time": Carfax review https://www.carfax.com/Reviews-CR-424-Auto-Repair-Navasota-TX_YEOVARSZYR
+- Google 4.9 from 96 reviews: LHWC master list (Google Maps check, Nov 23, 2026)
+- Birdeye 5.0 / 102, Chamber of Commerce 5.0 / 48, Carfax 4.9 / 14: search snapshots Dec 1, 2026
+  https://reviews.birdeye.com/cr-424-auto-repair-167539625765949 ; Chamber and Carfax URLs above
+- Review quote "The diagnosis and estimate were done quickly and were accurate." (Google review mirrored on Birdeye,
+  reviewer thanks Kemmar) and the story of the customer who came over from a shop that seemed to be overcharging and
+  has brought two vehicles back: https://reviews.birdeye.com/cr-424-auto-repair-167539625765949
+- Review fragment "great communication, very friendly and professional staff":
+  https://www.loc8nearme.com/texas/navasota/auto-repair/
+- Navasota is in Grimes County (geography).
+
+Conflicts / caveats:
+- Hours are inconsistent across directories. The page shows them as "posted hours", labels the live status
+  "Usually open / call ahead", and carries a "call ahead" note. Confirm with the owners.
+- Phone: a LinkedIn post shows 936-500-7421; all listings show (936) 500-8421 (used).
+- Review quotes came from search-result text; reviewer names were not shown, so none are given. Verify full wording.
+- The Google rating/count is from Nov 23 and was not re-verified in the Dec 1 pass.
+
+Not used / unverified:
+- Truck / mobile / roadside repair (third-party truck directory only), "Service Calls", "Free Quotes".
+- Year founded, warranties, staff size, logo/brand colors (Facebook not viewed; colors here are a design choice).
+- Seasonal items from the pitch notes (batteries, heaters, hunting-season trucks) were not presented as services.
+- Facebook/Yelp photos (not copied; all art is hand-made SVG/CSS).
+
+No reviews, hours or prices were invented.

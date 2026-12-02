@@ -1,0 +1,38 @@
+EZ Garage Auto Repair (College Station, TX) — demo prepared by Lake Houston Web Co, Dec 2026.
+Research pass: Dec 1, 2026 (search-only).
+
+Facts used on this page and where they came from:
+- Name, owner Francisco Navarro (Managing Member), business started 3/18/2019 (LLC), BBB rating A+ (not accredited):
+  https://www.bbb.org/us/tx/college-station/profile/auto-repair/ez-garage-auto-repair-0825-1000231942
+- Address 505 William D Fitch Pkwy, College Station, TX 77845; phone (979) 676-0352:
+  https://www.yellowpages.com/college-station-tx/mip/ez-garage-auto-repair-575833668 ;
+  https://www.chamberofcommerce.com/business-directory/texas/college-station/auto-repair-shop/2017075035-ez-garage-auto-repair
+- Hours Mon-Fri 9 AM-5 PM, Sat 10 AM-2 PM, Sun closed: Yellow Pages (above) and
+  https://reviews.birdeye.com/ez-garage-auto-repair-166887345965367
+- Services: general auto repair & diagnostics; auto A/C repair: https://firmania.com/college-station/ez-garage-auto-repair-10674307
+  and reviews below
+- Google 4.7 from 130 reviews: LHWC master list (Google Maps check, Nov 23, 2026); Birdeye 4.7 from 124 (Dec 1 snapshot)
+- Yelp page: https://www.yelp.com/biz/ez-garage-auto-repair-college-station-2
+- Review quotes (reviewer names not shown in sources, so none are given):
+  "was quoted over $2000. Here, my TOTAL was $380." — https://local.yahoo.com/info-220391740-ez-garage-auto-repair-college-station/ (Yelp data)
+  "it has been almost 2 months since my A/C was repaired by EZ Garage, and it is still blowing ice cold" —
+    https://autorepairscore.com/tx/college-station/ez-garage-auto-repair-college-station-texas
+  "several car repairs done by Paco and his staff" —
+    https://usjunkyards.com/st-texas/cy-brazos/ci-college-station/yd-18080-ez-garage-auto-repair/
+- Recurring review theme of lower prices than other quotes: research "specialties" summary of the sources above.
+
+Conflicts / caveats:
+- One outlier directory lists different hours; the page uses Yellow Pages/Birdeye hours. Confirm with owner.
+- "Paco" appears only inside a quoted review; that he is Francisco is likely but unverified, so the page does not say so.
+- The $2000 -> $380 comparison is shown as one customer's experience, labeled "not a price".
+- Google rating/count from Nov 23, not re-verified Dec 1. Review quotes come from search-result text; verify wording.
+- Second-opinion steps are generic copy (bring it by, compare, you decide); no turnaround, warranty or pricing promise.
+
+Not used / unverified:
+- Facebook page https://www.facebook.com/257419268481771 (from Nov 23 spec, not re-verified, so not linked).
+- Steering & suspension (unverified listing), "never proceeds with repairs without approval" (unverified source).
+- Review fragment "fair and affordable compared to other auto shops" (marked "verify" in research).
+- Yelp 4.2/24 and the negative reviews (no lift; $150 labor complaint) are noted for Todd, not shown.
+- Brand colors/logo (none found; palette and wrench-bubble mark are design choices). No photos; all art is SVG/CSS.
+
+No reviews, hours or prices were invented.
