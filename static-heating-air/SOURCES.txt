@@ -1,0 +1,48 @@
+Static Heating and Air Conditioning: showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name, phone (979) 402-1832: Google listing (LHWC master list); BBB
+  https://www.bbb.org/us/tx/bryan/profile/heating-and-air-conditioning/static-heating-and-air-conditioning-0825-1000212307
+- Owner Luis Reyes ("Mr. Luis Reyes, Managing Member"): BBB (above); Nextdoor neighbor recommendations
+  https://nextdoor.com/pages/static-heating-and-air-conditioning-bryan-tx/
+- Hours Mon–Fri open 24 hours, Sat 7 AM–3 PM, Sun closed: Yelp https://www.yelp.com/biz/static-heating-and-air-conditioning-bryan ;
+  YellowPages https://www.yellowpages.com/bryan-tx/mip/static-heating-and-air-conditioning-564503491
+- Rating 5.0 from 70 Google reviews: LHWC master list, checked on Google Maps Nov 23, 2026
+- Angi 4.9 rating: https://www.angi.com/companylist/us/tx/bryan/static-heating-and-air-conditioning-reviews-10249805.htm
+- In business since 2021, free estimates: HomeAdvisor https://www.homeadvisor.com/rated.StaticHeatingAndAir.114095721.html
+  (Angi also shows "5 Years In Business")
+- Services (central A/C service & repair, ductless mini-split install/replacement, ductwork, A/C replacement, furnaces &
+  heat pumps, thermostats, maintenance check-ups): Angi service list; MapQuest
+  https://www.mapquest.com/us/texas/static-heating-and-air-conditioning-431286164 ; Nextdoor ("has replaced my a/c",
+  "does my Check ups")
+- Service area Bryan–College Station: research (BBB / directory listings)
+- Review excerpts (verbatim from search-result snippets; names only where research gives one):
+  "installed a mini-split system the same week we made the inquiry" (Amanda G., Angi, Jul 2023)
+  "Static Air and Heating beat the other quotes, and one by half, and installed it the next day." (Angi, May 2023)
+  "very prompt, friendly, knowledgeable and professional" (Angi, Jul 2022, about Luis; partial quote)
+  "Professional and not expensive." (Nextdoor)
+  "Static HVAC is a locally owned small business looking out and caring for their customers." (Nextdoor)
+  The hero line "quotes neighbors say beat the competition" paraphrases the May 2023 Angi review.
+
+Conflicts / caveats:
+- Address conflict: 600 N Bryan Ave, Bryan 77803 (BBB, Yelp, MapQuest, YellowPages) vs 1508 Frankfort St, Bryan
+  (Angi/HomeAdvisor). Research notes the listing address may be a mailing address, so the page shows "Bryan, TX" only
+  and links to Google Maps by business name instead of a street address. Confirm with Luis.
+- Emergency service: listings disagree (Angi FAQ says no; HomeAdvisor says yes). The page does not claim
+  "emergency service". The "No heat tonight?" card relies only on the listed 24-hour weekday hours and switches its
+  message when the business is listed as closed (Sat after 3 PM, Sunday).
+- Mini-split "good fits" (garages, shops, additions) is general product copy, not a claim about past jobs.
+- "While you dial" checklist is general homeowner HVAC advice.
+- One Apr 2025 Angi review says a problem persisted after payment (not shown; noted for Todd).
+- Review quotes come from search-result snippets; the review pages themselves could not be opened.
+- A site at static-heating-air-bryan.pages.dev presents itself as theirs (builder unknown). Ask Luis.
+- Condenser, mini-split, owner card ("LR" monogram as a photo placeholder) and area map are illustrations; the map is stylized.
+
+Not used / unverified:
+- Street address (see conflict above).
+- "Nights and weekends", "same-day callouts" and "67 verified Google reviews" from the unverified pages.dev site.
+- Warranties, emergency service, BBB (not accredited / not rated), HomeAdvisor 4.95 count variants.
+- No logo or brand colors exist; yellow/charcoal is a design choice built on the "Static" name.
+
+No photos are used on this page.
+No reviews, hours or prices were invented.

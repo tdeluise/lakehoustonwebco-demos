@@ -1,0 +1,50 @@
+Dr. Kool A/C & Heating: showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name "Dr. Kool A/C & Heating", phone (979) 696-7881: Google listing (LHWC master list); Nextdoor
+  https://nextdoor.com/pages/dr-kool-ac-heating-college-station-tx/
+- Owner first name Patrick, "owner and operator" (quoted verbatim: "My name is Patrick and I am the owner and
+  operator of Dr Kool."): Nextdoor https://nextdoor.com/pages/dr-kool-ac-heating-college-station-tx/
+- Address 12575 N Dowling Rd, College Station, TX 77845 (the most current per research): Yelp
+  https://www.yelp.com/biz/dr-kool-ac-and-heating-college-station ; GuildQuality
+  https://www.guildquality.com/profile/dr-kool-ac-and-heating ; https://thebuildermarket.com/pros/dr-kool-heating-air-conditioning-e1b7ee
+- Hours Mon–Fri 7 AM–7 PM (Sat/Sun shown closed because no listing gives weekend hours): Nextdoor (above); Yelp shows Mon 7 AM–7 PM
+- Rating 5.0 from 185 Google reviews: LHWC master list, checked on Google Maps Nov 23, 2026
+- HomeAdvisor 5.0 (13 reviews), emergency service offered: https://www.homeadvisor.com/rated.DRKOOL.109938043.html ;
+  https://angi.com/companylist/us/tx/college-station/dr-kool-reviews-5328833.htm
+- BBB Accredited since 8/31/2018; serves the Bryan and College Station area:
+  https://www.bbb.org/us/tx/college-station/profile/heating-and-air-conditioning/dr-kool-heating-air-conditioning-0825-10000568
+- Residential, commercial and industrial HVAC experience: GuildQuality https://www.guildquality.com/profile/dr-kool-ac-and-heating
+- Services (A/C repair & service, new central A/C systems, heating & furnace repair, heat pumps, window A/C,
+  swamp coolers, central air cleaners, refrigeration, emergency service): HomeAdvisor, Angi, Thumbtack and BBB
+  category listings; refrigeration per https://www.chamberofcommerce.com/united-states/texas/college-station/hvac-contractor/2017731351-dr-kool-ac-heating-and-refrigeration
+- "Owner does the work himself": research specialties (Nextdoor owner-operator statement)
+- Review excerpts (verbatim from search-result snippets; reviewer names were not shown, so cards name the platform):
+  "Very professional, experts, Patrick was trained by Dr. Kool himself and does a great job." (HomeAdvisor)
+  "Dr. Kool is very good at what they do and very affordable." (Angi/HomeAdvisor)
+  "Honest and fast ... Very friendly and super knowledgeable." (Yelp)
+  "All excellent work. I can't recommend him enough." (Angi)
+  "Very courteous and responsive" (Thumbtack)
+  "performed the service I requested at a fraction of the cost quoted by one of their competitors" (Thumbtack)
+  Hero line "Neighbors call him honest, fast and very affordable" paraphrases the Yelp and Angi excerpts above.
+
+Conflicts / caveats:
+- Hours conflict across listings: Angi 7:30 AM–5:30 PM weekdays, YellowPages Mon–Fri 7 AM–8 PM, Homeyou 8–6, and an
+  unverified pages.dev site claims 7 days 7–7. The page uses Nextdoor's Mon–Fri 7–7. Confirm with Patrick.
+- Older listings (BBB, Angi, YellowPages, Homeyou) show 904 Pershing Dr, College Station 77840, probably outdated.
+  N Dowling Rd looks like a home/shop base, so the page says "Dr. Kool comes to you. Call before driving out."
+- Review quotes come from search-result snippets; the review pages themselves could not be opened.
+- A site at drkooltx-bryan.pages.dev presents itself as Dr. Kool's (builder unknown). Ask Patrick.
+- Triage tips in the symptom picker are general homeowner HVAC advice, labeled "General tips only".
+- The "68° HEAT" thermostat, ID badge (with "P" monogram as a photo placeholder) and map are illustrations; the map is stylized, not to scale.
+
+Not used / unverified:
+- Surname "Gutierrez" (only on the unverified pages.dev site).
+- Year established (Yelp 1985, BBB 43 yrs, Thumbtack 39 yrs, HomeAdvisor 2017: conflicting, so no year is shown).
+- Texas license TACLB85702E and "BBB A+" from the older spec (not in the current research).
+- "Warranties offered" (Angi/HomeAdvisor) and any warranty or guarantee language.
+- Thumbtack 4.6 (9) and ChamberofCommerce 4.8 (56) ratings; hvacservice.io 174-review snapshot.
+- The dead drkooltx.com domain is not mentioned on the page.
+
+No photos are used on this page.
+No reviews, hours or prices were invented.
