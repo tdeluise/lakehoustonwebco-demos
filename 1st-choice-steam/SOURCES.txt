@@ -1,0 +1,36 @@
+1st Choice Steam Cleaning — showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+Folder: /1st-choice-steam/
+
+Facts used on this page and where they came from:
+- Name, phone (979) 220-8253, College Station TX 77845: Yelp https://www.yelp.com/biz/1st-choice-steam-cleaning-college-station ,
+  MapQuest https://www.mapquest.com/us/texas/1st-choice-steam-cleaning-365416049 , Birdeye https://reviews.birdeye.com/1st-choice-steam-cleaning-148988196495868
+- Google rating 4.9 from 62 reviews: LHWC master list, checked on Google Maps Nov 23, 2026
+- Yelp 5.0 from 7 reviews: https://www.yelp.com/biz/1st-choice-steam-cleaning-college-station (per web-search results Dec 1, 2026)
+- "Since 2007": Yelp ("established 2007")
+- Owner Jason Wolfington: BBB profile https://www.bbb.org/us/tx/college-station/profile/steam-cleaning/1st-choice-steam-cleaning-0825-1000166064 ;
+  Nextdoor recommendation names "Jason" https://nextdoor.com/pages/1st-choice-steam-cleaning-college-station-tx/
+- Services (residential carpet, commercial carpet for apartments / commercial buildings / restaurants, tile & grout, upholstery,
+  carpet stretching & repair, stain removal incl. red stains, pet urine odor & stain removal, automotive & RV interiors): Yelp service list and directory listings
+- Review quote (verbatim, no name shown): "Can vouch for Jason, he's on time, and flexible. We used him many times for many of our clients homes."
+  Nextdoor https://nextdoor.com/pages/1st-choice-steam-cleaning-college-station-tx/ (from search-result snippet)
+- Service area Bryan–College Station: research file / listings
+- Facebook https://www.facebook.com/1stchoicesteamcleaning/ ; Instagram https://www.instagram.com/1stchoicecarpet/
+
+Conflicts / caveats:
+- Two street addresses on file: 3215 Sunflower Trl (Yelp, MapQuest, Birdeye) vs 3705 Springfield Dr (BBB, YellowPages). Both look home-based
+  and the business is not walk-in, so the page shows the service area only, no street address and no directions button. Confirm with owner.
+- The only verbatim review is the Nextdoor snippet; the reviewer's name was not shown, so it is credited to "A neighbor on Nextdoor".
+  Pull Google review quotes with names before launch.
+- Holiday and A&M move-out copy is generic seasonal framing, not a claimed offer.
+- The "Build your cleaning" picker lists only researched services; it shows no prices (none are published).
+- Possible dormant domain 1stchoicesteamcleaning.com (RocketReach); not linked.
+
+Not used / unverified:
+- "IICRC certified, insured, fully trained" and "family-owned" (RocketReach listing only, not on their own channels).
+- BBB A+ rating; Birdeye 4.9 (87) count (kept to Google + Yelp numbers).
+- Holiday specials / deals (Nextdoor mention, no specific offer found).
+- Hours (not found) -> page says "Call for hours and scheduling"; no open/closed status.
+- Email (none found). Texting (not published as a contact method).
+
+No photos are used on this page; all art is hand-written inline SVG.
+No reviews, hours or prices were invented.

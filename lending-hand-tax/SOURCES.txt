@@ -1,0 +1,36 @@
+BCS Lending Hand Tax & Business Firm — showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+Folder: /lending-hand-tax/
+
+Facts used on this page and where they came from:
+- Name, address 707 Texas Ave, Suite 218-D, College Station, TX 77840: Facebook page https://www.facebook.com/bcstaxslayers/ (and LHWC Nov 23 spec)
+- Phone (979) 355-2200: Facebook page / directory listings (research file)
+- Email collegestationtaxslayer@gmail.com: listed on the business's Facebook page (search-index snippet); also https://cparanked.com/city/college-station
+- Owner Chavonne Creeks: https://www.bbb.org/us/tx/bryan/profile/tax-return-preparation/bcs-lending-hand-tax-business-service-0825-1000224176
+- Since 2015: same BBB profile (business started 1/5/2015); Thervo "10 years in business"
+  https://thervo.com/tx/college-station/tax-preparation/lending-hand-tax--business-services
+- "Year-round" (self-description "Year Round Tax Consultant Firm"): Thervo listing above
+- Services: current-year tax returns, prior-year taxes, amended returns, IRS audits (Facebook page); IRS audit representation
+  (https://weloans.com/store/bcs-lending-hand-tax-business-service-024198ae); business consulting (Facebook); business classes (Thervo)
+- Google rating 4.9 from 122 reviews: LHWC master list Nov 23, 2026; also https://www.bookkeepersranked.com/bookkeepers/bryan-tx
+- "Tax season checklist" items are generic IRS document lists (W-2, 1099 series, 1098, 1098-T/E, 1095-A, SSA-1099, IP PIN, childcare
+  provider tax ID, etc.), not claims about this firm.
+- Filing-season note says only "IRS e-file season typically opens in late January" plus a rough week count; no exact date.
+
+Conflicts / caveats:
+- Address conflicts: Suite 206-D (some directories), 310 University Dr E (BBB, older), 4040 SH-6 S (ZoomInfo). Page uses Ste 218-D per Facebook. Confirm.
+- Second phone (979) 307-0027 (BBB, cparanked) not used. Confirm which number is primary.
+- Owner name variants: Chavonne Creeks-Lotts (Thervo), Chavonne Jenkins (ZoomInfo), "Mrs Jenkins" in a review. Page uses Chavonne Creeks; confirm what she goes by.
+- The email address contains the "taxslayer" handle; it is shown only as the contact address. No "Tax Slayers" branding is used on the page.
+- Likely part of a multi-city "Lending Hand" brand (unverified); confirm who controls branding/website before launch.
+- "Business consulting" is listed; "business returns" and bookkeeping are not listed, so the form offers only researched services plus "Something else".
+
+Not used / unverified:
+- Review quotes: the only one found ("Mrs Jenkins work very hard and quickly on my taxes", Thervo) has uncertain attribution, so no quotes are shown.
+  Pull 4-5 named Google reviews before launch.
+- CPA / "certified public accounts" claim (Facebook, unverified). Credit services (unverified for this office).
+- BBB rating and BBB reviews; franchise ties; tax software brands; anything about refunds or guarantees.
+- Hours (only a partial "Tuesday 9AM-6PM" directory entry) -> page says "Call or email for appointments"; no open/closed status.
+- taxprep.me portal link (reported broken Nov 23) is not linked.
+
+No photos are used on this page; all art is hand-written inline SVG.
+No reviews, hours or prices were invented.

@@ -1,0 +1,35 @@
+Hernandez Pro Drywall & Painting — showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name, phone (979) 571-0045, address 700 E William Joel Bryan Pkwy, Bryan, TX 77803:
+  https://www.yelp.com/biz/hernandez-pro-drywall-and-painting-bryan (address used by most listings)
+- Hours Mon–Sat 8 AM–6 PM, Sun closed: https://www.yelp.com/biz/hernandez-pro-drywall-and-painting-bryan
+- In business since 2015 (sole proprietorship started 9/16/2015):
+  https://www.bbb.org/us/tx/bryan/profile/painting-contractors/hernandez-pro-drywall-painting-0825-1000149498 (per search summary)
+- Services: drywall contractor + painting contractor, commercial subcontract work:
+  https://www.thebluebook.com/iProView/1370893/hernandez-professional-painting-drywall/subcontractors/ ; business name
+- "Drywall + paint from one crew", homeowners and general contractors: research specialties (Blue Book listing + business name)
+- Google 5.0 rating / 26 reviews: LHWC master list, checked on Google Maps Nov 23, 2026
+- Birdeye 5.0 (27), Yelp 5.0 (1): web-search results Dec 1, 2026
+  (https://reviews.birdeye.com/hernandez-pro-drywall-painting-166340472293701)
+- Review quote "Great customer service and very responsive." — Birdeye/Yelp, reviewer name not shown
+  (verbatim per search-result snippet; page not opened)
+- Process steps and before/after slider copy: generic description of drywall repair work, no business-specific claims.
+
+Conflicts / caveats:
+- Address conflicts: Yelp/most listings 700 E William Joel Bryan Pkwy; MapQuest shows 700 N Bryan Ave; Yahoo shows 700 S Bryan Ave.
+  The page uses the Yelp address. Confirm, and confirm whether it is a storefront.
+- Quote picker includes water damage, interior/exterior painting, texture/ceiling and move-out make-ready (per the project
+  direction and pitch angle). Interior/exterior split and texture work are not published anywhere. Confirm with owner;
+  the Services section only lists verified services.
+- The before/after slider is an SVG illustration and is labeled as one; it is not a photo of their work.
+- Service area (Bryan–College Station) is unverified, so the page only says "Bryan, Texas".
+
+Not used / unverified:
+- Owner name (from a BBB search summary, unverified): not named anywhere on the page.
+- Free estimates, warranties, licensing, insurance, response times: none published, none claimed.
+- Only one verbatim review exists; no other reviews were added.
+- Blue Book alternate name "Hernandez Professional Painting & Drywall".
+
+No photos are used on this page; all art is hand-drawn inline SVG/CSS.
+No reviews, hours or prices were invented.

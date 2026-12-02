@@ -1,0 +1,43 @@
+College Station Sprinkler Repair — showpiece demo prepared by Lake Houston Web Co, Dec 2026.
+
+Facts used on this page and where they came from:
+- Name, address (4097 Hicks Ln, College Station, TX 77845), phone (979) 739-8841:
+  https://nextdoor.com/pages/college-station-sprinkler-repair/ ; https://www.homeadvisor.com/rated.CollegeStationSprinkler.40306111.html ;
+  https://www.mapquest.com/us/texas/college-station-sprinkler-repair-422604568
+- Hours Mon–Fri 7:30 AM–5:30 PM, closed Sat–Sun (no weekend service):
+  https://www.yelp.com/biz/college-station-sprinkler-repair-college-station-2 ;
+  https://local.yahoo.com/info-221340416-college-station-sprinkler-repair-college-station/ ; Nextdoor page above
+- Services (repair, modification & adjustment, scheduling, check-ups, parts): cssprinklerrepair.com (seen only in search index) ;
+  MapQuest listing above. Irrigation design / new systems: Yelp categories. Drip zone and freeze-damage repair: Angi/HomeAdvisor review.
+- Owner first name Rhett: HomeAdvisor owner replies signed "-Rhett"; Yelp/Angi reviews naming Rhett.
+- Family-owned & operated: Yelp listing above.
+- Nextdoor Neighborhood Favorite 2024 and 2025: Nextdoor page above.
+- Google 4.9 rating / 197 reviews: LHWC master list, checked on Google Maps Nov 23, 2026.
+- Yelp 5.0 (18), HomeAdvisor 5.0 (7), Angi 5.0 (7): web-search results Dec 1, 2026
+  (https://www.angi.com/companylist/us/tx/college-station/college-station-sprinkler-repair-reviews-1.htm).
+- Review quotes (verbatim from search-result snippets; review pages not opened):
+  "Rhett will shoot you straight..." — Landon P., Yelp
+  "EXTREMELY AFFORDABLE..." — Yelp (reviewer name not shown)
+  "...responded shortly after being contacted..." — Yelp (name not shown; leading words trimmed with …)
+  "Rhett from College Station Sprinkler Repair fixed my sprinkler system after the freeze..." — Angi/HomeAdvisor (name not shown)
+  "I am never disappointed and I recommend them to everyone…" — Oj S., Angi, May 2025 (trimmed)
+  "Watching Rhett run his business..." — HomeAdvisor (name not shown)
+- Freeze-prep checklist and "how your system works" text: general irrigation guidance written for this demo; it states
+  nothing specific about this business (no prices, no service promises).
+
+Conflicts / caveats:
+- Website cssprinklerrepair.com: LHWC found it parked Nov 23, 2026; search index still shows a one-page version. Re-check.
+- Years in business conflict (Yelp 10 years, HomeAdvisor 18 years, TexAgs poster 20+), so no year is shown.
+- Hicks Ln appears to be a home/shop base, not a storefront; the page asks people to call or request a visit first.
+- Service area radius not published; page says "the College Station–Bryan area" only.
+- Reviews shown on the cards are from Yelp/Angi/HomeAdvisor; the headline rating is Google's. The cards are labeled by platform.
+
+Not used / unverified:
+- Owner surname; team member named in an Angi review (direction: first name Rhett only).
+- HomeAdvisor FAQ "emergency service" and "warranties" (terms unknown, and conflicts with no weekend service).
+- HomeAdvisor FAQ says no free estimates, so the page never offers a free estimate.
+- TexAgs comment about same-day call-backs (no response times promised).
+- Birdeye 4.9 (210); email address (none confirmed).
+
+No photos are used on this page; all art is hand-drawn inline SVG/CSS.
+No reviews, hours or prices were invented.
