@@ -1,0 +1,37 @@
+The Smooth Fairy Wax Studio: demo prepared by Lake Houston Web Co, Dec 2, 2026.
+
+Facts used on this page and where they came from:
+- Name, address 3807 Old College Rd, Bryan, TX 77801, phone (979) 703-0146: research file (Square booking page,
+  Instagram https://www.instagram.com/thesmoothfairy/)
+- Online booking (all "Book" buttons):
+  https://book.squareup.com/appointments/911g9znsm2glh8/location/LP9NZ7J9G5T7S/services
+- "Meet Val", licensed, fairy-themed, judgement-free, focused on women's Brazilian waxing, accepting new clients:
+  https://www.instagram.com/thesmoothfairy/ ; https://www.facebook.com/ValeriaLisethA/ ;
+  TikTok listing text via https://www.tiktok.com/discover/things-to-do-in-bryan-texas
+- "Serves BCS and the surrounding area" and the "COLLEGE STATION TX WAXING (BCS)" line:
+  https://beauty-by-valxx.square.site/ ; Instagram bio
+- 5.0 Google rating, 107 reviews (as of Nov 23, 2026): Google Maps via LHWC master list
+  (/home/user/lakehoustonwebco-demos/_tools/pro/the-smooth-fairy-wax-studio-college-station-waxi-bryan.json);
+  Fresha also shows 5.0: https://www.fresha.com/lvp/beauty-by-val-xx-texas-avenue-college-station-A7MaXy
+- Facebook link: https://www.facebook.com/ValeriaLisethA/
+
+Conflicts / caveats:
+- Hours conflict (Instagram says Tue–Sat; Fresha shows Tue, Thu, Fri, Sat). Page says "By appointment… call for
+  hours" and shows no open-now status.
+- Rating/count are from the Nov 23 master list and were not re-verified on Dec 1.
+- Older "Beauty by Val" name and a Fresha listing on Texas Ave suggest a rebrand/earlier location; not mentioned.
+- The "first wax" FAQ is general waxing guidance (hair length, prep, aftercare, rebooking rhythm), clearly
+  labelled as general; it states no studio policy. Confirm Val's own prep/aftercare advice with her.
+- Gift card section is a request form only; whether gift cards are set up in Square is unverified. No amounts given.
+- "Read the reviews" is a Google Maps search link, not a direct listing URL.
+- The "Val" oval is a placeholder for her photo.
+
+Not used / unverified:
+- Prices (Square menu not readable).
+- Years of experience ("4+ years", "7+ years", "8 years" all appear; conflicting, left out).
+- Other face/body waxing services by name (older spec only); page points to the booking page instead.
+- TikTok handle (unverified); full name beyond "Val".
+- Review quotes (none retrievable).
+
+No photos are used on this page. All art is hand-drawn inline SVG.
+No reviews, hours or prices were invented.

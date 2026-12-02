@@ -1,0 +1,31 @@
+Ash Beauty & Brows: demo prepared by Lake Houston Web Co, Dec 2, 2026.
+
+Facts used on this page and where they came from:
+- Business name, "Welcome to Ash Beauty & Brows", "Walk-ins welcome", "Call or text 979-429-3850",
+  address 1804 Brothers Blvd, Suite B, College Station, TX 77845: https://www.instagram.com/ashbeautybrows/
+- Online booking (all "Book" buttons), walk-ins welcome: https://ashbeautybrows.square.site/
+- Brows as the core service: business name (Instagram / Square page title)
+- 5.0 Google rating, 175 reviews (as of Nov 23, 2026): Google Maps via LHWC master list
+  (/home/user/lakehoustonwebco-demos/_tools/pro/ash-beauty-and-brows-college-station.json)
+- "Near the Walmart Supercenter" (1815 Brothers Blvd) location note: https://www.yelp.com/biz/walmart-supercenter-college-station
+  and research distance note.
+
+Conflicts / caveats:
+- Rating/count are from the Nov 23 master list and were not re-verified on Dec 1.
+- The service menu and prices on the Square page could not be read, so the page shows "Eyebrow services"
+  only and sends visitors to Square for the current list and prices.
+- The "Find your look" picker is generic brow-goal guidance; it names no specific service or price.
+- The gift card section is a request form ("we'll reach out about a gift card"); whether Square e-gift
+  cards are set up is unverified. No gift card amounts are stated.
+- The "Read the reviews" button is a Google Maps search link, not a direct listing URL.
+
+Not used / unverified:
+- Hours (not found in any source): page says "Call or text for today's hours"; no open-now status.
+- Owner/artist name "Ash" (Instagram display name only; owner role unverified) and any link to the
+  threader "Ash" mentioned in Signature Brow Eyebrow Threading's Yelp reviews.
+- Brow tint/lamination, lash services, face waxing/threading (older spec only, unverified).
+- Review quotes (none retrievable for this business).
+- Brand colors/logo (unverified; palette is a design choice).
+
+No photos are used on this page. All art is hand-drawn inline SVG.
+No reviews, hours or prices were invented.
