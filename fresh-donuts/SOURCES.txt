@@ -1,0 +1,39 @@
+Fresh Donuts (Bryan, TX): demo prepared by Lake Houston Web Co, Dec 2026.
+Research by web search snippets, Dec 1, 2026 (listing pages could not be opened directly).
+
+Facts used on this page and where they came from:
+- Name, address 4282 Boonville Rd, Ste 100, Bryan, TX 77802, phone (979) 774-9946:
+  https://startpage.mapquest.com/us/texas/fresh-donuts-421490121 ; https://www.destinationbryan.com/directory/fresh-donuts
+- Hours Mon-Sat 5:00 AM-12:30 PM, closed Sunday: https://www.restaurantji.com/tx/bryan/daylight-donuts-/ ;
+  https://maps.roadtrippers.com/us/bryan-tx/food-drink/fresh-donuts-bryan ; MapQuest (above)
+- Glazed & yeast donuts, star donuts as "a top favorite", "nice variety of breakfast options",
+  Restaurantji rating 4.9 from 128 ratings (food 5.0, atmosphere 4.8), and the summary line
+  "known for having the best doughnuts in town, with star doughnuts being a top favorite":
+  https://www.restaurantji.com/tx/bryan/daylight-donuts-/
+- Sausage kolaches with several sausage options; dozens ordered by customers: review snippets (Restaurantji)
+- Review quote "Best donuts and sausage kolaches in town" (reviewer name not shown):
+  https://www.restaurantji.com/tx/bryan/daylight-donuts-/
+- Google rating 4.9 from 187 reviews: LHWC master list, Nov 23, 2026 (not re-verified)
+- "No-frills" description: https://wanderlog.com/place/details/2654921
+
+Conflicts / caveats:
+- Google 4.9 / 187 was not re-checked; update with the live Google figure before launch.
+- Only one verbatim customer quote could be retrieved, so the page leads with the rating stat and uses that
+  quote plus Restaurantji's own review summary (labelled as such). Add 2-3 Google quotes by hand if wanted.
+- "Build a dozen" pre-order is a proposed feature. Confirm the shop takes advance dozen orders, which items can be
+  pre-ordered, and the earliest pickup time before going live. Pickup times offered run 5:00 AM to 12:00 PM.
+- The "Assorted" option is a request for an assortment from the case, not a named menu item.
+- Restaurantji's page URL still uses an older name for this location; the page uses only "Fresh Donuts".
+- Map card is a stylized illustration, not a real street map.
+
+Not used / unverified:
+- No prices (none published; Restaurantji menu section empty).
+- Owner name, founding date, catering and franchise history: unverified, not mentioned.
+- Specific kolache sausage varieties and other donut flavors: not listed in research, so not named.
+- The DoorDash "Fresh Donuts" page (smoothies, milk tea, no address) is likely a different store and was ignored.
+- Negative review snippets (freshness, service) not used.
+- No website, Facebook or Instagram found. Brand colors unknown, so the pink / chocolate / sprinkle palette
+  and the star-donut mark are original.
+
+No photos are used on this page.
+No reviews, hours or prices were invented.

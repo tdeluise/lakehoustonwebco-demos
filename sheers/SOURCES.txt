@@ -1,0 +1,41 @@
+Sheers Hair Salon (College Station, TX): demo prepared by Lake Houston Web Co, Dec 2026.
+Research by web search snippets, Dec 1, 2026. Their own pages could not be opened directly (network policy).
+
+Facts used on this page and where they came from:
+- Name, "since 1991", "owned and operated by Quint and Maureen Floyd", serving Bryan/College Station and the
+  Texas A&M community, services (haircuts, clipper cuts, foil highlights, "Cover The Gray" coloring "featured by
+  all our stylists", toners, temporary party colors, Chi straightening), specialty in haircuts and highlights,
+  "When we give you a quote for a service it is ALL INCLUSIVE", discount for more frequent visits:
+  http://www.sheershairsalon.com/Home_Page.php
+- Hours (Tue-Fri 9:00-6:00, Sat 9:00-4:00, closed Sun-Mon; later appointments available on request):
+  http://www.sheershairsalon.com/Hours_of_Operation.html (matches Yelp)
+- Husband-and-wife team: https://nextdoor.com/pages/sheers-hair-salon-college-station-tx/
+- Address 209 Brentwood Dr E, College Station, TX 77840; phone (979) 696-4144:
+  https://www.yelp.com/biz/sheers-hair-salon-college-station ; https://www.mapquest.com/us/texas/sheers-hair-salon-9570762
+- Google rating 4.9 from 191 reviews: LHWC master list, Nov 23, 2026 (not re-verified)
+- Yelp 4.8 (16 reviews): https://www.yelp.com/biz/sheers-hair-salon-college-station (Dec 1, 2026)
+- Birdeye 4.8 from 195 reviews: https://reviews.birdeye.com/sheers-hair-salon-170178866359212 (Dec 1, 2026)
+- Review excerpts (verbatim from search snippets; reviewer names were not captured, so cards show the source site):
+  "Sheers is the BEST in the B/CS area!" (Birdeye / YellowPages, c. 2015)
+  "Quint and Maureen are awesome!" (Yelp)
+  "I actually stopped by one day while I was out & met Quint & made an appt for the very next week, wow, fast!" (Yelp)
+  "Maureen is wonderful!" (Nextdoor)
+
+Conflicts / caveats:
+- Google 4.9 / 191 is from the Nov 23 master list and was not re-checked; Birdeye shows 4.8 / 195. Update the
+  hero and badge numbers with the live Google figure before launch.
+- Gift certificates: the Christmas gift certificate section is a proposed feature. Confirm the salon sells gift
+  certificates (and which services) before going live.
+- Frequent-visit discount amount is not published, so no amount is shown.
+- "For more than three decades" is derived from "since 1991".
+- Map card is a stylized illustration, not a real street map.
+
+Not used / unverified:
+- No prices (none published). No online booking link exists, so "Request an appointment" is a demo form.
+- Stylist Taylor (separate Yelp listing) not named: current staffing unverified.
+- Review fragments that were paraphrases ("friendly and fun attitude", "cutting edge knowledge", "beyond an AMAZING job").
+- Brand colors and logo: unverified, so the teal / cream / rose-gold palette and the wordmark are original.
+- No Facebook or Instagram found.
+
+No photos are used on this page.
+No reviews, hours or prices were invented.
