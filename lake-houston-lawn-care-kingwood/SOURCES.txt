@@ -1,0 +1,6 @@
+Facts used on this demo come from Lake Houston Lawn Care's public listings, viewed Nov 28, 2026:
+- Name and phone: Google listing, Nov 28, 2026
+- Current website: http://lakehoustonlawncare.com/
+
+Before/after and hero images are CSS illustrations, not photos of this business's work.
+No reviews, prices, awards or years in business were invented.
