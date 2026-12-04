@@ -1,0 +1,105 @@
+{
+ "slug": "lake-houston-lawn-care-kingwood",
+ "name": "Lake Houston Lawn Care",
+ "short": "Lake Houston Lawn Care",
+ "ind": "lawn",
+ "city": "Kingwood",
+ "st": "TX",
+ "phone": "(281) 354-9584",
+ "where": "Kingwood, TX",
+ "area": "Kingwood and the Lake Houston area",
+ "logo": [
+  "LAKE",
+  "Houston Lawn Care"
+ ],
+ "eyebrow": "Kingwood, TX \u00b7 Lawn Care",
+ "h1": "Kingwood lawn care, *done right.*",
+ "lead": "Lake Houston Lawn Care offers lawn care in Kingwood and the Lake Houston area.",
+ "badges": [
+  "Kingwood, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical lawn care services. Lake Houston Lawn Care would confirm the real list and prices.",
+ "services": [
+  [
+   "Mowing",
+   "Regular cuts, edging and blowing.",
+   "leaf"
+  ],
+  [
+   "Irrigation",
+   "Sprinkler repair and checks.",
+   "drop"
+  ],
+  [
+   "Landscaping",
+   "Beds, plants and mulch.",
+   "leaf"
+  ],
+  [
+   "Cleanups",
+   "Seasonal yard cleanup.",
+   "leaf"
+  ]
+ ],
+ "about": [
+  "Lake Houston Lawn Care provides lawn care in Kingwood, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Lake Houston Lawn Care",
+ "facts": [
+  [
+   "phone",
+   "(281) 354-9584",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "lakehoustonlawncare.com"
+  ],
+  [
+   false,
+   "Placeholder (888) 888-8888 numbers on contact page",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Lake Houston Lawn Care's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://lakehoustonlawncare.com/"
+ ],
+ "cta2": "Get a Quote"
+}
