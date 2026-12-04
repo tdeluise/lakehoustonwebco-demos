@@ -1,0 +1,110 @@
+{
+ "slug": "fv-contractors-porter",
+ "name": "F & V Contractors",
+ "short": "F & V Contractors",
+ "ind": "landscape",
+ "city": "Porter",
+ "st": "TX",
+ "phone": "(832) 340-3031",
+ "where": "Porter, TX",
+ "area": "Porter and the Lake Houston area",
+ "logo": [
+  "F",
+  "& V Contractors"
+ ],
+ "eyebrow": "Porter, TX \u00b7 Landscaping",
+ "h1": "Porter landscaping, *done right.*",
+ "lead": "F & V Contractors offers landscaping in Porter and the Lake Houston area.",
+ "badges": [
+  "Porter, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical landscaping services. F & V Contractors would confirm the real list and prices.",
+ "services": [
+  [
+   "Landscape Design",
+   "Beds, plants and borders.",
+   "leaf"
+  ],
+  [
+   "Sprinklers",
+   "Install and repair.",
+   "drop"
+  ],
+  [
+   "Drainage",
+   "Water moved away from the house.",
+   "drop"
+  ],
+  [
+   "Maintenance",
+   "Ongoing yard care.",
+   "leaf"
+  ]
+ ],
+ "about": [
+  "F & V Contractors provides landscaping in Porter, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About F & V Contractors",
+ "facts": [
+  [
+   "phone",
+   "(832) 340-3031",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "fnvcontractors.com"
+  ],
+  [
+   false,
+   "Footer copyright 2020",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "Placeholder default image",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "F & V Contractors's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://fnvcontractors.com/"
+ ],
+ "cta2": "Get a Quote"
+}

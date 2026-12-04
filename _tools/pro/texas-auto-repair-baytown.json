@@ -1,0 +1,110 @@
+{
+ "slug": "texas-auto-repair-baytown",
+ "name": "Texas Auto Repair",
+ "short": "Texas Auto Repair",
+ "ind": "autoshop",
+ "city": "Baytown",
+ "st": "TX",
+ "phone": "(281) 838-8666",
+ "where": "Baytown, TX",
+ "area": "Baytown and the Lake Houston area",
+ "logo": [
+  "TEXAS",
+  "Auto Repair"
+ ],
+ "eyebrow": "Baytown, TX \u00b7 Auto Repair",
+ "h1": "Baytown auto repair, *done right.*",
+ "lead": "Texas Auto Repair offers auto repair in Baytown and the Lake Houston area.",
+ "badges": [
+  "Baytown, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical auto repair services. Texas Auto Repair would confirm the real list and prices.",
+ "services": [
+  [
+   "Diagnostics",
+   "Warning lights read and explained.",
+   "wrench"
+  ],
+  [
+   "Brakes",
+   "Pads, rotors and brake checks.",
+   "wrench"
+  ],
+  [
+   "Maintenance",
+   "Oil, fluids and scheduled service.",
+   "drop"
+  ],
+  [
+   "General Repair",
+   "Engine, electrical and more.",
+   "wrench"
+  ]
+ ],
+ "about": [
+  "Texas Auto Repair provides auto repair in Baytown, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Texas Auto Repair",
+ "facts": [
+  [
+   "phone",
+   "(281) 838-8666",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "texasautorepairbaytown.com"
+  ],
+  [
+   false,
+   "Unfilled template text in footer",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "Sample phone number on contact page",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Texas Auto Repair's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://texasautorepairbaytown.com/"
+ ],
+ "cta2": "Get a Quote"
+}
