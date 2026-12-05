@@ -605,7 +605,7 @@ def presence_section(b, ind, module):
 # ---------------------------------------------------------------- page
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-wrap:anywhere}
 body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img,svg,canvas{display:block;max-width:100%}
