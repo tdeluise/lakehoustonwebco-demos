@@ -1,0 +1,151 @@
+{
+  "slug": "nana-tortilla",
+  "layout": "restaurant",
+  "name": "Nana Tortilla",
+  "logo": "Nana Tortilla",
+  "city": "San Antonio",
+  "st": "TX",
+  "phone": "(210) 255-8362",
+  "address": "4334 Thousand Oaks Dr, San Antonio, TX 78217",
+  "lat": 29.551591,
+  "lon": -98.4091488,
+  "font": "libre",
+  "visual": "tortilla",
+  "brand": {
+    "mode": "light",
+    "bg": "#fbf3e4",
+    "a1": "#b45309",
+    "a2": "#ca8a04"
+  },
+  "cuisine": "Mexican",
+  "eyebrow": "Mexican · Thousand Oaks · San Antonio",
+  "h1": "Breakfast tacos on *Thousand Oaks.*",
+  "lead": "Nana Tortilla is a Mexican restaurant at 4334 Thousand Oaks Dr in San Antonio. Delivery menus name breakfast tacos, plates and caldos. The phone is (210) 255-8362.",
+  "badges": [
+    "4334 Thousand Oaks Dr",
+    "Breakfast tacos",
+    "(210) 255-8362"
+  ],
+  "menu_title": "Names from delivery menus.",
+  "menu_intro": "These names are on Uber Eats and a second menu page. Prices are left off so an app price is not presented as the counter price.",
+  "menu": [
+    {
+      "title": "Potato and egg taco",
+      "text": "Scrambled eggs and potatoes in a flour tortilla."
+    },
+    {
+      "title": "Chorizo and egg taco",
+      "text": "Eggs with chorizo in a flour tortilla."
+    },
+    {
+      "title": "Bacon and egg, ham and egg",
+      "text": "Both are on the breakfast taco list."
+    },
+    {
+      "title": "Bean and cheese taco",
+      "text": "Refried beans and cheese in a flour tortilla."
+    },
+    {
+      "title": "Migas taco",
+      "text": "Eggs with crispy tortilla strips."
+    },
+    {
+      "title": "Egg a la mexicana",
+      "text": "Eggs with tomato, onion and jalapeño."
+    },
+    {
+      "title": "Menudo and caldo de res",
+      "text": "Both soups are on a published menu for this address, with caldo de pollo and tortilla soup."
+    },
+    {
+      "title": "Carne asada and beef fajita plates",
+      "text": "Plates on that menu, with rice and beans named in the descriptions."
+    },
+    {
+      "title": "Tortillas",
+      "text": "A delivery menu lists tortillas as their own item."
+    }
+  ],
+  "menu_note": "Ask about today's specials. Carne guisada and chicharrón rojo tacos are also named.",
+  "drinks_title": "Ask what's cold.",
+  "drinks_intro": "A drink list was not the focus of the menus we read. Delivery menus include a drinks section without names we are repeating here.",
+  "drinks": [
+    {
+      "title": "Ask for a drink",
+      "text": "No verified drink names are printed."
+    },
+    {
+      "title": "Morning kitchen",
+      "text": "The menus we read are heavy on breakfast tacos and plates."
+    },
+    {
+      "title": "Call",
+      "text": "(210) 255-8362."
+    }
+  ],
+  "about": [
+    "Nana Tortilla is on Thousand Oaks Drive in San Antonio, listed as a Mexican restaurant. Apple Maps has also marked the place as opening soon, so call before a long drive.",
+    "The tortillas on this page are an illustration."
+  ],
+  "atmosphere_title": "A taco counter on Thousand Oaks.",
+  "gallery": [
+    {
+      "title": "Thousand Oaks",
+      "text": "4334 Thousand Oaks Dr, San Antonio, TX 78217."
+    },
+    {
+      "title": "Breakfast tacos",
+      "text": "Potato, chorizo, bacon, ham, beans and migas are all named."
+    },
+    {
+      "title": "Caldos",
+      "text": "Menudo, caldo de res, caldo de pollo and tortilla soup are on a public menu."
+    }
+  ],
+  "why": [
+    {
+      "title": "A long taco list",
+      "text": "Delivery menus name more than a dozen breakfast tacos."
+    },
+    {
+      "title": "Plates too",
+      "text": "Fajita and carne asada plates, quesadillas and nachos are on the same pages."
+    },
+    {
+      "title": "Call the hours",
+      "text": "A maps listing and the delivery apps do not share one clock."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (210) 255-8362. Ask if they are open and until when."
+    },
+    {
+      "title": "Come by",
+      "text": "4334 Thousand Oaks Dr, San Antonio."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "Hours are not printed as a grid. A maps listing shows 6:00 a.m.–3:30 p.m. daily and also says opening soon. Delivery apps show different windows, including evenings. Call.",
+  "contact_text": "Order by phone. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, 6 a.m.–3:30 p.m. line, opening-soon flag: https://maps.apple.com/place?place-id=IA445CBF1F021C83D",
+    "Same hours on a place listing for 4334 Thousand Oaks Dr.",
+    "Breakfast taco names: https://www.ubereats.com/store/nana-tortilla-mexican-restaurant-4334-thousand-oaks-dr-san-antonio-tx/VGPrSFDfQcaIn_lvcHE6kw",
+    "Menudo, caldo de res, fajita and carne asada plates: https://www.zingmyorder.com/restaurants/nana-tortilla-4334-thousand-oaks-dr-san-antonio-tx-78217-usa"
+  ],
+  "conflicts": [
+    "Hours conflict (maps 6–3:30 vs delivery apps open into the evening, and an opening-soon flag). Grid omitted.",
+    "App prices were not printed."
+  ]
+}

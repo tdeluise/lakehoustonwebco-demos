@@ -1,0 +1,27 @@
+Section 3301 - Bar & Eats — custom demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+
+- Name "Section 3301 - Bar & Eats", address 3301 Louetta Rd, Ste 204, Spring, TX, grand opening Saturday, Nov 21: the business's grand-opening Facebook post (photo of the storefront plus the event card). Screenshot supplied by the owner; Facebook UI was cropped off before the photo was saved as assets/storefront.jpg.
+- Window decals on that same photo: Craft Beer, Spirits, Sports, Food, Karaoke, and "21 & up after 9 PM".
+- Weekly LivePlay Games lineup, from their events flyer post:
+  Karaoke Mondays 5-9pm — "Stand in the spotlight and sing the songs that get you pumped up!"
+  Multiple Choice Trivia Tuesdays @ 7:00 — "Four quick games that all ages can play right from their phones!"
+  Music Bingo Wednesdays @ 7:00 — "Jam out to great music from all different genres and decades!"
+  The flyer screenshot is the visual reference. It is not embedded (it included Facebook chrome).
+- A Nov 19 post begins "We are open until 12A". The rest of the line was cut off, so no weekly hours are printed. Call (346) 443-4333.
+- Phone (346) 443-4333, Suite 204, Spring TX 77388, locally owned sports bar, gluten-free on request, soft opening Nov 2–20, grand opening weekend also posted as Nov 21–22, pool, darts, Golden Tee, 12-inch pizza with 16-inch and Chicago deep dish coming soon, draft pouring, Nov 28 prices for seltzers/teas ($3) and frozen drinks ($10): Facebook posts mirrored at https://www.foodyas.com/US/Spring/109093064943847/Section-3301---Bar-%26-Eats
+- Facebook: https://www.facebook.com/109093064943847
+- Soft-opening menu names and the team quote, Nov 4, 2026: https://myneighborhoodnews.com/section-3301-bar-eats-opens-in-spring-bringing-new-sports-bar-concept-to-former-heros-bar-grill-on-louetta-road
+- Sugarlands Shine on the cocktail menu: their Oct 2, 2026 Facebook post.
+- Map pin: Census geocode for 3301 Louetta Rd, Spring, TX 77388 (30.05320, -95.46104).
+
+Not on the page:
+- A full weekly hours table.
+- Instagram or TikTok links (no public handle found).
+- Reviews, ratings, or invented menu prices.
+- The Facebook screenshots themselves.
+
+Photos:
+- assets/storefront.jpg — their grand-opening post, cropped to the storefront, saved as a compressed JPEG.
+- assets/pour.jpg, pizza.jpg, wings.jpg, rounds.jpg — Unsplash stock (photo-1470337458703-46ad1756a187, photo-1513104890138-7c749659a591, photo-1567620832903-9fc6debc209f, photo-1551024709-8f23befc6f87), recompressed. Not pictures of this bar.

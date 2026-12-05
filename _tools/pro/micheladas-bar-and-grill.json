@@ -1,0 +1,155 @@
+{
+  "slug": "micheladas-bar-and-grill",
+  "layout": "restaurant",
+  "name": "Micheladas",
+  "logo": "Micheladas",
+  "city": "Dallas",
+  "st": "TX",
+  "phone": "(972) 807-2783",
+  "address": "2828 Webb Chapel Ext, Dallas, TX 75220",
+  "lat": 32.8563288,
+  "lon": -96.8710103,
+  "font": "oswald",
+  "visual": "salt",
+  "brand": {
+    "mode": "dark",
+    "bg": "#14090c",
+    "a1": "#dc2626",
+    "a2": "#a3e635"
+  },
+  "cuisine": "Michelada bar",
+  "eyebrow": "Michelada bar · Webb Chapel · Dallas",
+  "h1": "Micheladas on *Webb Chapel.*",
+  "lead": "Micheladas is a Mexican bar at 2828 Webb Chapel Ext in Dallas. Listings describe micheladas, beer cocktails, small plates and late hours. The phone is (972) 807-2783.",
+  "badges": [
+    "2828 Webb Chapel Ext",
+    "Late hours",
+    "(972) 807-2783"
+  ],
+  "menu_title": "Small plates, not a printed menu.",
+  "menu_intro": "A structured listing marks comfort food, small plates, late-night food and a kids' menu. Individual plates were not named, so none are invented. A review that names a ceviche tostada is not treated as the menu.",
+  "menu": [
+    {
+      "title": "Small plates",
+      "text": "A listing offers small plates and quick bites."
+    },
+    {
+      "title": "Late-night food",
+      "text": "Marked on the same listing, with comfort food."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "No itemized food menu was copied."
+    }
+  ],
+  "drinks_title": "Micheladas are the point.",
+  "drinks_intro": "A directory description says the bar serves traditional and creative micheladas. Flavors were not itemized.",
+  "drinks": [
+    {
+      "title": "Micheladas",
+      "text": "The published specialty: beer cocktails with different flavors and garnishes."
+    },
+    {
+      "title": "Beer, cocktails, wine",
+      "text": "All three are checked on a listing, plus hard liquor and coffee."
+    },
+    {
+      "title": "Call the bar",
+      "text": "(972) 807-2783."
+    }
+  ],
+  "about": [
+    "The public name on this phone is Micheladas, a Mexican bar on Webb Chapel Extension. This page uses that shorter name. It was also described to us as Micheladas Bar and Grill.",
+    "Listings tag the room casual, with sports and live music among the highlights. That is a tag, not a calendar."
+  ],
+  "atmosphere_title": "A casual bar on Webb Chapel.",
+  "gallery": [
+    {
+      "title": "Webb Chapel Extension",
+      "text": "2828 Webb Chapel Ext, Dallas, TX 75220."
+    },
+    {
+      "title": "Sports and live music",
+      "text": "Both are tags on a listing. Ask what is scheduled."
+    },
+    {
+      "title": "Open late",
+      "text": "The agreeing grid runs to 2 a.m."
+    }
+  ],
+  "why": [
+    {
+      "title": "Micheladas, in the name and the description",
+      "text": "A directory calls them the specialty of the house."
+    },
+    {
+      "title": "Food is listed, not detailed",
+      "text": "Small plates and late-night food are attributes. The dishes are not."
+    },
+    {
+      "title": "Sunday opens earlier",
+      "text": "9 a.m. Sunday, 10 a.m. the other days, on the listings that agree."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (972) 807-2783 and ask the michelada list."
+    },
+    {
+      "title": "Come by",
+      "text": "2828 Webb Chapel Ext, Dallas."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Tuesday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Wednesday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Thursday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Friday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Saturday",
+      "10 AM – 2 AM"
+    ],
+    [
+      "Sunday",
+      "9 AM – 2 AM"
+    ]
+  ],
+  "hours_note": "Zmenu, a Dallas guide and Roadtrippers agree on a 2 a.m. close. MenuPix shows Friday and Saturday until 5 a.m. Call if you are out after 2.",
+  "contact_text": "Call to ask about a table. The listing says it accepts reservations. This form does not send one.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, hours to 2 a.m., Sunday 9 a.m.: https://www.zmenu.com/micheladas-dallas-online-menu/ and https://maps.roadtrippers.com/us/dallas-tx/food-drink/micheladas-dallas",
+    "Offerings (beer, cocktails, wine, hard liquor, small plates, late-night food, live music, sports, reservations): https://www.zmenu.com/micheladas-dallas-online-menu/",
+    "Michelada description: https://www.mapquest.com/us/texas/micheladas-restaurant-377289304",
+    "Friday–Saturday until 5 a.m. on a conflicting listing: https://www.menupix.com/dallas/restaurants/31006282/Micheladas-Dallas-TX"
+  ],
+  "conflicts": [
+    "Weekend close 2 a.m. vs 5 a.m. Table uses 2 a.m. and notes the other listing.",
+    "No prices. A review mentioning micheladas with shrimp was not turned into a menu item."
+  ]
+}

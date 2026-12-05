@@ -1,0 +1,154 @@
+{
+  "slug": "legends-bar-and-patio",
+  "layout": "restaurant",
+  "name": "Legends Bar & Patio",
+  "logo": "Legends",
+  "city": "Marshall",
+  "st": "TX",
+  "phone": "(903) 938-2066",
+  "address": "303 N Columbus St, Marshall, TX 75670",
+  "lat": 32.5468488,
+  "lon": -94.364445,
+  "font": "rye",
+  "visual": "tavern",
+  "brand": {
+    "mode": "dark",
+    "bg": "#1a120c",
+    "a1": "#d4a017",
+    "a2": "#f3e6c8"
+  },
+  "cuisine": "Bar & patio",
+  "eyebrow": "Bar & patio · Marshall",
+  "h1": "A patio and a *downstairs* room.",
+  "lead": "Legends Bar & Patio is also listed as Legends Social Club, at 303 N Columbus St in Marshall. The page describes a double-decker night club, music downstairs and an outdoor patio. The phone is (903) 938-2066.",
+  "badges": [
+    "303 N Columbus St",
+    "Outdoor patio",
+    "(903) 938-2066"
+  ],
+  "menu_title": "A bar first.",
+  "menu_intro": "A food menu was not found. One listing calls it a restaurant night club. Dishes are not invented.",
+  "menu": [
+    {
+      "title": "Ask about today's specials",
+      "text": "No plate list was public."
+    },
+    {
+      "title": "Night club and patio",
+      "text": "Their listing text describes music downstairs and outdoor patio seating."
+    },
+    {
+      "title": "Call the bar",
+      "text": "(903) 938-2066."
+    }
+  ],
+  "drinks_title": "The bar.",
+  "drinks_intro": "No cocktail list was posted on the pages we used.",
+  "drinks": [
+    {
+      "title": "Ask what's poured",
+      "text": "The listing is a bar. A drink menu was not copied."
+    },
+    {
+      "title": "Music downstairs",
+      "text": "From the business's own listing line, not a schedule of bands."
+    },
+    {
+      "title": "Patio",
+      "text": "Outdoor patio seating is in that same line."
+    }
+  ],
+  "about": [
+    "Two public names share this phone and this address: Legends Bar & Patio, and Legends Social Club. This page uses Legends Bar & Patio and says so.",
+    "The published description is a double-decker night club with the music downstairs and patio seating outside."
+  ],
+  "atmosphere_title": "Columbus Street, Marshall.",
+  "gallery": [
+    {
+      "title": "Downstairs",
+      "text": "Music scene downstairs, in their listing text."
+    },
+    {
+      "title": "The patio",
+      "text": "Outdoor patio seating is part of that description."
+    },
+    {
+      "title": "Closed Tuesday and Sunday",
+      "text": "Three listings agree on those two dark days."
+    }
+  ],
+  "why": [
+    {
+      "title": "Two names, one door",
+      "text": "Bar & Patio and Social Club, same phone, 303 N Columbus."
+    },
+    {
+      "title": "A patio is in the name and the description",
+      "text": "Outdoor seating is their own line, not a guess."
+    },
+    {
+      "title": "Evening hours",
+      "text": "The agreeing grid starts at 4 p.m."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (903) 938-2066 and ask who is playing, if anyone."
+    },
+    {
+      "title": "Come by",
+      "text": "303 N Columbus St, Marshall."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "4 PM – 12 AM"
+    ],
+    [
+      "Tuesday",
+      "Closed"
+    ],
+    [
+      "Wednesday",
+      "4 PM – 12 AM"
+    ],
+    [
+      "Thursday",
+      "4 PM – 12 AM"
+    ],
+    [
+      "Friday",
+      "4 PM – 2 AM"
+    ],
+    [
+      "Saturday",
+      "4 PM – 2 AM"
+    ],
+    [
+      "Sunday",
+      "Closed"
+    ]
+  ],
+  "hours_note": "Restaurantji, Zmenu and a local listing agree. An older page shows Thursday 11 a.m.–2 p.m. and skips Tuesday and Sunday. A one-line description also says weekdays open for lunch, which fights the 4 p.m. open. The table uses the 4 p.m. grid. Call about lunch.",
+  "contact_text": "Call to ask about a table or a night. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Legends Social Club name, address, phone, hours: https://www.restaurantji.com/tx/marshall/legends-social-club-/",
+    "Hours cross-check: https://www.zmenu.com/legends-social-club-marshall-online-menu/",
+    "Legends Bar & Patio name, double-decker, music downstairs, outdoor patio: https://www.restaurants10.com/US/Marshall/271496306766970/Legends-Bar-%26-Patio"
+  ],
+  "conflicts": [
+    "Thursday lunch and a 'open weekdays for lunch' line conflict with the 4 p.m. open. Lunch is not shown as a fact.",
+    "No drink prices or a band calendar."
+  ]
+}

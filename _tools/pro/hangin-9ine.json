@@ -1,0 +1,125 @@
+{
+  "slug": "hangin-9ine",
+  "layout": "restaurant",
+  "name": "Hangin' 9ine - Micheladas & Tacos",
+  "logo": "Hangin' 9ine",
+  "city": "Galveston",
+  "st": "TX",
+  "phone": "(409) 354-0412",
+  "address": "213 23rd St, Galveston, TX 77550",
+  "lat": 29.306813,
+  "lon": -94.794362,
+  "font": "bebas",
+  "visual": "michelada",
+  "brand": {
+    "mode": "dark",
+    "bg": "#10110c",
+    "a1": "#d6f54a",
+    "a2": "#ef4444"
+  },
+  "cuisine": "Micheladas & tacos",
+  "eyebrow": "Micheladas & tacos · Galveston",
+  "h1": "Micheladas and tacos on *23rd.*",
+  "lead": "Hangin' 9ine - Micheladas & Tacos is the name on the permit and on a public shop page at 213 23rd St in Galveston. A wine-and-malt permit was issued September 22, 2026. A menu and hours were not posted on the pages we checked.",
+  "badges": [
+    "213 23rd St",
+    "Wine and malt permit",
+    "(409) 354-0412"
+  ],
+  "menu_title": "Tacos, by the name.",
+  "menu_intro": "The trade name says tacos. No taco list was public, so this page does not name fillings.",
+  "menu": [
+    {
+      "title": "Tacos",
+      "text": "In the business name. Fillings were not posted. Ask what's on the board."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "No specials page was found."
+    },
+    {
+      "title": "Come in and enjoy",
+      "text": "That is the only line on the public shop page we found."
+    }
+  ],
+  "drinks_title": "Micheladas, and a beer-and-wine permit.",
+  "drinks_intro": "The permit class is wine and malt, which is beer and wine, not a full liquor license. Micheladas are beer drinks. A flavor list was not posted.",
+  "drinks": [
+    {
+      "title": "Micheladas",
+      "text": "In the business name. Flavors and garnishes were not published."
+    },
+    {
+      "title": "Beer and wine",
+      "text": "Wine and Malt Beverage Retailer's Permit BG, issued September 22, 2026, to Hangin' 9ine LLC."
+    },
+    {
+      "title": "Not a liquor list",
+      "text": "This preview does not claim cocktails that need a mixed-beverage permit."
+    }
+  ],
+  "about": [
+    "The shop page and the state permit both put Hangin' 9ine at 213 23rd Street in Galveston, with the phone (409) 354-0412.",
+    "A license date is not an opening day. Call before you go. Hours were not found."
+  ],
+  "atmosphere_title": "23rd Street, Galveston.",
+  "gallery": [
+    {
+      "title": "213 23rd St",
+      "text": "Galveston, TX 77550. The permit and the shop page agree."
+    },
+    {
+      "title": "Micheladas & tacos",
+      "text": "That is the trade name. The recipes are not public yet."
+    },
+    {
+      "title": "Call first",
+      "text": "(409) 354-0412. No hours were posted."
+    }
+  ],
+  "why": [
+    {
+      "title": "The name is the menu clue",
+      "text": "Micheladas and tacos. Nothing more specific was published."
+    },
+    {
+      "title": "Beer and wine on the permit",
+      "text": "BG permit, active, expiring September 21, 2028."
+    },
+    {
+      "title": "A Galveston address",
+      "text": "213 23rd St, not a different street a tracker site guessed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details that showed up in a public listing or the business's own posts."
+    },
+    {
+      "title": "Call",
+      "text": "Call (409) 354-0412 and ask if the window is open."
+    },
+    {
+      "title": "Come by",
+      "text": "213 23rd St, Galveston."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "No public hours were found. The heading stays Location.",
+  "contact_text": "Order by phone. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address and phone: https://toast.app/r/hangin-9ine-micheladas-tacos-213-23rd-st",
+    "Permit BG 200203650, Hangin' 9ine LLC, 213 23rd St, Galveston 77550, issued Sept 22, 2026: https://licensecheck.best/license/tx/200203650",
+    "Same address on a September 2026 new-license list: https://asktexasbarsales.com/new-licenses/2026-09"
+  ],
+  "conflicts": [
+    "A openings tracker shows a different street and a different legal name behind a paywall. It was not used. Address here is the TABC and shop-page address.",
+    "No hours, prices, reviews or a taco menu."
+  ]
+}

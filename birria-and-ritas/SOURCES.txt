@@ -1,0 +1,14 @@
+Birria & Ritas Bar & Grill — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Opening date, address, dish list, aguas frescas, desserts, children's menu, website: https://communityimpact.com/tomball-magnolia/dining/birria-ritas-bar-grill-now-open-in-pinehurst/
+- Phone, hours, email not used, reservation link not used: place listing for Birria & ritas bar & grill, 32360 TX-249 Ste 140.
+- Hours cross-check: https://www.zmenu.com/birria-and-ritas-bar-and-grill-pinehurst-77362-online-menu/
+
+Conflicts / left off the page:
+- A DoorDash price for three birria tacos was not printed.
+- A public email on the place listing is not shown on this page.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

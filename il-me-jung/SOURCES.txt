@@ -1,0 +1,15 @@
+Il Me Jung — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Trade name Il Me Jung, address, phone, hours, dish names (dwaeji bulgogi, gejang, spicy squid, pancakes, soon tofu, sashimi, LA galbi, japchae, fried mandu): https://www.restaurantji.com/tx/houston/il-me-jung-korean-restaurant-/
+- Full bar, and a different daily 11 a.m.–10 p.m. hour line: https://maps.apple.com/place?place-id=IE0CB07F1AD0091FC
+- Dokdo as a second name at the same phone and address: https://sagemenu.com/houston/dokdo-restaurant-houston/
+
+Conflicts / left off the page:
+- Hours differ across Apple Maps (11–10 daily) and Restaurant Guru (10–10 daily). Table uses the Restaurantji grid and says so.
+- Sage Menu prices look old (reviews on that page are from 2023) and were not printed as current prices.
+- Live octopus is discussed in older reviews and is not listed as a standing menu item here.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

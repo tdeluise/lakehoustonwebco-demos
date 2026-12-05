@@ -1,0 +1,156 @@
+{
+  "slug": "on-the-patio",
+  "layout": "restaurant",
+  "name": "On the Patio Restaurant & Sportsbar",
+  "logo": "On the Patio",
+  "city": "Springtown",
+  "st": "TX",
+  "phone": "(817) 220-7182",
+  "address": "301 Martin Ave, Springtown, TX 76082",
+  "lat": 32.963637,
+  "lon": -97.68069,
+  "font": "barlow",
+  "visual": "lights",
+  "brand": {
+    "mode": "dark",
+    "bg": "#1a120e",
+    "a1": "#fb923c",
+    "a2": "#38bdf8"
+  },
+  "cuisine": "Restaurant & sports bar",
+  "eyebrow": "Restaurant & sports bar · Springtown",
+  "h1": "A patio and the *game* in Springtown.",
+  "lead": "On the Patio Restaurant & Sportsbar is at 301 Martin Ave in Springtown. The chamber lists it as a restaurant and sports bar, and a mixed-beverage permit is active for the address. A food menu was not found.",
+  "badges": [
+    "301 Martin Ave",
+    "Sports bar",
+    "(817) 220-7182"
+  ],
+  "menu_title": "Ask the kitchen.",
+  "menu_intro": "No plate list was on the chamber page or the permit. This preview does not invent burgers or wings.",
+  "menu": [
+    {
+      "title": "Restaurant",
+      "text": "The Springtown chamber category is restaurant and sports bar."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "No specials were posted on the pages we checked."
+    },
+    {
+      "title": "American, on one listing",
+      "text": "A menu directory labels the kitchen American. It does not print dishes."
+    }
+  ],
+  "drinks_title": "A full bar permit.",
+  "drinks_intro": "The permit is a mixed-beverage permit, which allows on-premises alcohol sales. It is not a cocktail list.",
+  "drinks": [
+    {
+      "title": "Mixed-beverage permit",
+      "text": "Active permit MB, held by On the Patio 3 LLC, at 301 Martin Ave."
+    },
+    {
+      "title": "Sports bar",
+      "text": "In the business name and the chamber listing."
+    },
+    {
+      "title": "Call",
+      "text": "(817) 220-7182."
+    }
+  ],
+  "about": [
+    "On the Patio took the Martin Avenue address in Springtown. A chamber listing and the state permit use this name and this phone.",
+    "The string lights on this page are an illustration for the name, not a photo of the patio."
+  ],
+  "atmosphere_title": "Martin Avenue, Springtown.",
+  "gallery": [
+    {
+      "title": "301 Martin Ave",
+      "text": "Springtown, TX 76082."
+    },
+    {
+      "title": "Sports bar",
+      "text": "Restaurant and sports bar, per the chamber."
+    },
+    {
+      "title": "Tuesday off",
+      "text": "Two listings close Tuesday and run 11 a.m.–9 p.m. the other days."
+    }
+  ],
+  "why": [
+    {
+      "title": "Name, phone, address agree",
+      "text": "Chamber, permit and hour listings point at the same place."
+    },
+    {
+      "title": "A sports bar with a permit",
+      "text": "Mixed-beverage permit is active through September 15, 2028."
+    },
+    {
+      "title": "Call for the menu",
+      "text": "Dishes were not public."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (817) 220-7182 and ask what's cooking."
+    },
+    {
+      "title": "Come by",
+      "text": "301 Martin Ave, Springtown."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Tuesday",
+      "Closed"
+    ],
+    [
+      "Wednesday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Thursday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Friday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Saturday",
+      "11 AM – 9 PM"
+    ],
+    [
+      "Sunday",
+      "11 AM – 9 PM"
+    ]
+  ],
+  "hours_note": "Zmenu (updated November 13, 2026) and a second listing agree on this grid. Apple Maps shows a single line of 10 a.m.–9 p.m. without naming Tuesday. Call if you are coming Tuesday or at opening.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, restaurant and sports bar: http://springtownchamber.chambermaster.com/list/member/on-the-patio-4552",
+    "Hours: https://www.zmenu.com/on-the-patio-sports-bar-and-restaurant-springtown-76082-online-menu/",
+    "Mixed-beverage permit, On the Patio 3 LLC, 301 Martin Ave: https://licensecheck.best/license/tx/200203084",
+    "Apple Maps hours line: https://maps.apple.com/place?place-id=IDAEEC19CA889D3A3"
+  ],
+  "conflicts": [
+    "Apple Maps opening time is 10 a.m., not 11 a.m. Noted under the table.",
+    "The chamber page also prints a different phone that belongs to the chamber contact block. The restaurant phone used here is (817) 220-7182.",
+    "No menu items found."
+  ]
+}

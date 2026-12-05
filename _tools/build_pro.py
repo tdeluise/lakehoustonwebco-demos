@@ -5,6 +5,10 @@ an interactive section that fits the trade, about, area, process, quote form),
 modelled on nice-laser-cleaning/. Facts come only from the business's own public
 pages; generic copy describes the trade, never invents reviews, prices or awards.
 
+A record with "layout": "restaurant" uses restaurant_layout.py instead: hero,
+menu highlights, drinks, atmosphere, events when public, hours when public,
+map, call button, and a reserve/order form that does not submit.
+
 Usage: python3 _tools/build_pro.py <output_root> [slug ...]   (no slugs = build all)
 Data:  _tools/pro/<slug>.json, one business per file.
 """
@@ -1033,12 +1037,20 @@ def load(slugs):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
+    from restaurant_layout import page_restaurant, sources_restaurant
     for b in load(sys.argv[2:]):
+        if b.get("handbuilt"):
+            print("left handbuilt", b.get("slug", b.get("name", "?")))
+            continue
         b.setdefault("slug", slugify(b["name"] + "-" + b["city"]))
         d = os.path.join(root, b["slug"])
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(b))
-        open(os.path.join(d, "SOURCES.txt"), "w", encoding="utf-8").write(sources(b))
+        if b.get("layout") == "restaurant":
+            html_page, src = page_restaurant(b), sources_restaurant(b)
+        else:
+            html_page, src = page(b), sources(b)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(html_page)
+        open(os.path.join(d, "SOURCES.txt"), "w", encoding="utf-8").write(src)
         print("built", b["slug"])
 
 
