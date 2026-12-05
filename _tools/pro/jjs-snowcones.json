@@ -1,0 +1,235 @@
+{
+  "slug": "jjs-snowcones",
+  "name": "JJ's Snowcones",
+  "short": "JJ's",
+  "ind": "snow",
+  "city": "Bryan",
+  "font": "lilita",
+  "scene": "cones",
+  "gallery": "cones",
+  "module": "menu",
+  "logo": [
+    "JJ's",
+    "Snowcones"
+  ],
+  "brand": {
+    "a1": "#e23d4a",
+    "a2": "#12a8c4",
+    "mode": "light",
+    "bg": "#f3fbfe"
+  },
+  "phone": "(979) 596-7669",
+  "email": "jjssnowconesbcs@gmail.com",
+  "fb": "https://www.facebook.com/JJsSnowconesTX",
+  "eyebrow": "Bryan, TX · Shaved ice",
+  "h1": "Shaved ice on *Villa Maria.*",
+  "lead": "JJ's Snowcones is a shaved-ice stand at 1123 E Villa Maria Rd in Bryan. Destination Bryan lists sno-ball, Hawaii-style snow cones, catering, outdoor seating, and a dog-friendly stop. Google shows 4.6 stars from 414 reviews.",
+  "meta": "Shaved ice and catering at 1123 E Villa Maria Rd in Bryan. Outdoor seating. Dog friendly.",
+  "badges": [
+    "Bryan",
+    "4.6★ · 414 reviews",
+    "Art Trail"
+  ],
+  "where": "1123 E Villa Maria Rd",
+  "area": "Bryan, TX · ZIP 77802 on the map pin",
+  "hours": "Mon–Sat 12–8 · Sun 1–5",
+  "svc_eyebrow": "At the window",
+  "svc_title": "What JJ's is known for.",
+  "svc_text": "Taken from Destination Bryan, the Aggieland Art Trail, and the public Google listing. No prices were published on those pages.",
+  "services": [
+    [
+      "Hawaiian shaved ice",
+      "Destination Bryan: sno-ball, Hawaii-style snow cones.",
+      "food"
+    ],
+    [
+      "Catering",
+      "Destination Bryan says they offer catering.",
+      "cal"
+    ],
+    [
+      "Outdoor seating",
+      "The same listing marks outdoor seating and dog friendly.",
+      "pin"
+    ],
+    [
+      "Aggieland Art Trail",
+      "A stop on the Art Trail. Murals by Dillion Lute (Roscoe the Artist) were updated in spring 2023.",
+      "star"
+    ]
+  ],
+  "menu_title": "How a cup comes together",
+  "menu_text": "A printed flavor board with prices was not on the pages we checked. These are the categories those pages describe.",
+  "menu": [
+    [
+      "More than 50 flavors",
+      "The Aggieland Art Trail says JJ's has served more than 50 unique flavors."
+    ],
+    [
+      "Samples",
+      "Summaries of the public Google listing say samples are offered to help with a choice."
+    ],
+    [
+      "Splashes and toppings",
+      "Those review summaries mention extra flavor splashes and toppings such as candy and ice cream."
+    ],
+    [
+      "Catering",
+      "Ask about a party. Catering is listed by Destination Bryan."
+    ]
+  ],
+  "about_title": "A longtime Bryan stand",
+  "about": [
+    "Destination Bryan and the Aggieland Art Trail both list JJ's Snowcones. The Art Trail says the stand has been serving Bryan–College Station since 1983, and that it is open seasonally.",
+    "Around BCS, in a food-truck guide dated March 11, 2026, called JJ's a longtime favorite for icy sweet treats.",
+    "Google lists the Facebook page as the website. This demo is not that page, and it is not an official JJ's site."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.6 on Google",
+      "414 reviews"
+    ],
+    [
+      "cal",
+      "Since 1983",
+      "Aggieland Art Trail"
+    ]
+  ],
+  "why_title": "Why people know the stand",
+  "why": [
+    [
+      "Since 1983",
+      "The Aggieland Art Trail dates the stand to 1983."
+    ],
+    [
+      "On the Art Trail",
+      "Destination Bryan points visitors to the Art Trail passport, and the Trail lists JJ's."
+    ],
+    [
+      "Dog friendly",
+      "Destination Bryan's details include dog friendly and outdoor seating."
+    ],
+    [
+      "A big review count",
+      "4.6 stars from 414 Google reviews. This page does not quote individual reviews."
+    ]
+  ],
+  "gallery_title": "Cups, drawn for the demo.",
+  "gallery_text": "SVG illustrations of shaved ice. Not photos of JJ's, and not a flavor menu.",
+  "gallery_caps": [
+    "Three cups|Illustration only.",
+    "One cup|Not a photo of the stand.",
+    "Citrus, drawn|Flavor names are not invented here."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "1123 E Villa Maria Rd, Bryan, TX 77802",
+    "intro": "A fixed stand, not a roaming truck.",
+    "hours": {
+      "Monday": "12:00 PM – 8:00 PM",
+      "Tuesday": "12:00 PM – 8:00 PM",
+      "Wednesday": "12:00 PM – 8:00 PM",
+      "Thursday": "12:00 PM – 8:00 PM",
+      "Friday": "12:00 PM – 8:00 PM",
+      "Saturday": "12:00 PM – 8:00 PM",
+      "Sunday": "1:00 PM – 5:00 PM"
+    },
+    "hours_note": "Hours as listed by Destination Bryan. The Art Trail says the stand is open seasonally, so a winter week can differ. Destination Bryan prints ZIP 77801; the street address geocodes as 77802, which is the ZIP on this pin. The Art Trail page still shows 1112 Briarcrest Dr. Call or check Facebook before a long trip.",
+    "lat": 30.6496553,
+    "lon": -96.3479781,
+    "map_title": "Map of JJ's Snowcones at 1123 E Villa Maria Rd, Bryan",
+    "map_note": "Pin for 1123 E Villa Maria Rd. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "Good to know",
+  "chips_h2": "Bryan, on East Villa Maria.",
+  "chips": [
+    "Outdoor seating",
+    "Dog friendly",
+    "Catering",
+    "Aggieland Art Trail",
+    "Seasonal hours"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Window service. Catering if you call ahead.",
+  "steps": [
+    [
+      "Check the day",
+      "Monday–Saturday noon to 8, Sunday 1 to 5, as Destination Bryan lists it. Seasonal."
+    ],
+    [
+      "Go to Villa Maria",
+      "1123 E Villa Maria Rd, Bryan."
+    ],
+    [
+      "Pick a flavor",
+      "The Art Trail says there are more than 50. Review summaries mention samples."
+    ],
+    [
+      "Call for catering",
+      "(979) 596-7669, or the email on this page."
+    ]
+  ],
+  "cta": "Call the stand",
+  "cta2": "See the menu",
+  "contact_title": "Call JJ's.",
+  "contact_text": "Call, email, or Facebook. The form on this demo stays on this page and is not delivered.",
+  "form_hint": "Catering date, about how many people, or a question about hours",
+  "today_title": "Facebook, plus directory listings",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists facebook.com/JJsSnowconesTX as the website."
+    ],
+    [
+      false,
+      "No website of its own",
+      "Destination Bryan has no domain for the stand."
+    ],
+    [
+      true,
+      "Hours on a directory",
+      "Destination Bryan publishes a weekly schedule and the Art Trail says seasonal."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Hours and the stand on one page",
+      "Schedule, address, and a map."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 596-7669 at the top of the page."
+    ],
+    [
+      true,
+      "Catering, without a Facebook login",
+      "A note form for events. This demo does not send it."
+    ],
+    [
+      true,
+      "Flavors described, not invented",
+      "Only what the Art Trail and the Google listing summaries say."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. The public website field points at Facebook.",
+  "domain_example": "jjsnowcones.com",
+  "src_short": "Destination Bryan, the Aggieland Art Trail, Around BCS, and the public Google listing",
+  "sources": [
+    "Address, phone, hours, sno-ball / Hawaii shaved ice, catering, outdoor seating, dog friendly: https://www.destinationbryan.com/directory/jjs-snowcones/ (viewed Nov 29, 2026). That page prints ZIP 77801.",
+    "Since 1983, more than 50 flavors, murals by Dillion Lute (Roscoe the Artist) updated spring 2023, open seasonally, phone, Facebook, and a Briarcrest address that conflicts with Villa Maria: https://aggielandarttrail.com/jjs-snowcones/",
+    "Longtime favorite for icy sweet treats: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).",
+    "Facebook: https://www.facebook.com/JJsSnowconesTX",
+    "4.6 from 414 reviews, flavor samples, splashes, candy and ice cream toppings: public Google listing, as compiled in the verified fact sheet for this demo. Individual review text is not quoted.",
+    "Map pin: OpenStreetMap Nominatim match for 1123 E Villa Maria Rd, Bryan, TX 77802 (30.6496553, -96.3479781)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

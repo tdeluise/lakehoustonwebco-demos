@@ -1,0 +1,236 @@
+{
+  "slug": "better-beef-smashburgers",
+  "name": "Better Beef Smashburgers",
+  "short": "Better Beef",
+  "ind": "food",
+  "city": "College Station",
+  "font": "bowlby",
+  "scene": "smash",
+  "gallery": "smash",
+  "module": "menu",
+  "logo": [
+    "BEEF",
+    "Smash"
+  ],
+  "brand": {
+    "a1": "#e23b2f",
+    "a2": "#f0b429",
+    "mode": "dark",
+    "bg": "#1a120e"
+  },
+  "phone": "(979) 422-1567",
+  "email": "betterbeefsmashburgers@gmail.com",
+  "fb": "https://facebook.com/101494685026077",
+  "eyebrow": "College Station · Smashburger truck",
+  "h1": "Smashburgers on *Highway 6.*",
+  "lead": "Better Beef Smashburgers is a food truck at 4115 Texas 6 Frontage Rd in College Station, the address The Ranch Harley-Davidson publishes. KBTX, October 21, 2024, reported smashburgers, cheesesteaks, and hand-cut fries. Google shows 5.0 from 3 reviews. Thursday–Saturday, 11:00 AM–3:00 PM.",
+  "meta": "Smashburger food truck at 4115 Texas 6 Frontage Rd, College Station. Thu–Sat 11 to 3.",
+  "badges": [
+    "Thu–Sat",
+    "5.0★ · 3 reviews",
+    "Highway 6"
+  ],
+  "where": "4115 Texas 6 Frontage Rd",
+  "area": "Outside The Ranch Harley-Davidson",
+  "hours": "Thu–Sat 11–3 · otherwise closed",
+  "svc_eyebrow": "The board KBTX named",
+  "svc_title": "Three things, plus catering.",
+  "svc_text": "From KBTX (October 21, 2024), Around BCS (March 2026), and the Google category. No prices.",
+  "services": [
+    [
+      "Smashburgers",
+      "KBTX. Around BCS describes them as crispy-edged and cooked fresh to order.",
+      "food"
+    ],
+    [
+      "Cheesesteaks",
+      "KBTX, same October 2024 story.",
+      "food"
+    ],
+    [
+      "Hand-cut fries",
+      "KBTX, same story.",
+      "food"
+    ],
+    [
+      "Catering",
+      "Also listed as a caterer on Google.",
+      "cal"
+    ]
+  ],
+  "menu_title": "Named in the KBTX story",
+  "menu_text": "A longer board with prices was not copied here. Three Google reviews is a thin rating, shown as 5.0 from 3.",
+  "menu": [
+    [
+      "Smashburgers",
+      "The truck's namesake. Around BCS, March 2026, still lists them."
+    ],
+    [
+      "Cheesesteaks",
+      "Named by KBTX alongside the burgers."
+    ],
+    [
+      "Hand-cut fries",
+      "Named by KBTX."
+    ],
+    [
+      "Catering",
+      "Google lists the business as a caterer too. Ask them. No catering menu was published."
+    ]
+  ],
+  "about_title": "A truck at the Harley-Davidson",
+  "about": [
+    "KBTX reported on October 21, 2024 that Evan Morrison Jr. launched Better Beef Smashburgers in College Station. The story called him a teen entrepreneur then, and said the trailer was serving smashburgers, cheesesteaks, and hand-cut fries outside The Ranch Harley-Davidson.",
+    "The Ranch Harley-Davidson's own site lists 4115 Texas 6 Frontage Road, College Station, Texas 77845, the same address as the truck's Google listing. Hours now on Google: Thursday–Saturday 11:00 AM–3:00 PM, closed the other days.",
+    "KBTX and KXXV also described Saturday-night pop-ups at Four Downs Sports Bar in fall 2024. Those nights are not on the current Google hours. Check Facebook before you go for a pop-up. There are only 3 Google reviews."
+  ],
+  "facts": [
+    [
+      "star",
+      "5.0 on Google",
+      "Only 3 reviews"
+    ],
+    [
+      "pin",
+      "Highway 6 frontage",
+      "Ranch Harley-Davidson address"
+    ]
+  ],
+  "why_title": "The story, with the date on it",
+  "why": [
+    [
+      "Evan Morrison Jr.",
+      "KBTX named him as the person who launched the truck, in a story dated October 21, 2024."
+    ],
+    [
+      "Three items, in print",
+      "Smashburgers, cheesesteaks, hand-cut fries."
+    ],
+    [
+      "Same address as the dealership",
+      "4115 Texas 6 Frontage Road, on the Harley-Davidson site and the truck listing."
+    ],
+    [
+      "A thin rating",
+      "5.0 from 3 Google reviews. Three is not a crowd."
+    ]
+  ],
+  "gallery_title": "A burger, illustrated.",
+  "gallery_text": "Drawn for the demo. Not a photo of their food, and not their logo.",
+  "gallery_caps": [
+    "A smashburger, drawn|Not their photo.",
+    "The truck, drawn|At a night curb. Illustration.",
+    "Sesame, drawn|Not a menu photo."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "4115 Texas 6 Frontage Rd, College Station, TX 77845",
+    "intro": "The Ranch Harley-Davidson publishes this address. KBTX described the trailer outside the dealership.",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "Closed",
+      "Wednesday": "Closed",
+      "Thursday": "11:00 AM – 3:00 PM",
+      "Friday": "11:00 AM – 3:00 PM",
+      "Saturday": "11:00 AM – 3:00 PM",
+      "Sunday": "Closed"
+    },
+    "hours_note": "Google hours. Fall 2024 news also described Saturday nights at Four Downs Sports Bar. That pop-up is not on the current Google schedule. Check Facebook.",
+    "lat": 30.5742986,
+    "lon": -96.274669,
+    "map_title": "Map of 4115 Texas 6 Frontage Rd, College Station",
+    "map_note": "Pin is the OpenStreetMap Harley-Davidson point on South Highway 6, the dealership whose site lists this street address. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "The lunch window",
+  "chips_h2": "Thursday, Friday, and Saturday, late morning.",
+  "chips": [
+    "Smashburgers",
+    "Cheesesteaks",
+    "Hand-cut fries",
+    "Catering listed",
+    "Closed Sun–Wed"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Lunch, three days a week.",
+  "steps": [
+    [
+      "Go Thu–Sat",
+      "11:00 AM–3:00 PM. Closed Sunday through Wednesday on the Google listing."
+    ],
+    [
+      "Find the frontage road",
+      "4115 Texas 6 Frontage Rd, at The Ranch Harley-Davidson."
+    ],
+    [
+      "Order at the window",
+      "Smashburgers, cheesesteaks, hand-cut fries."
+    ],
+    [
+      "Ask about a pop-up",
+      "Saturday nights at Four Downs were reported in 2024. Confirm on Facebook."
+    ]
+  ],
+  "cta": "Call the truck",
+  "cta2": "See the board",
+  "contact_title": "Call Better Beef.",
+  "contact_text": "Call (979) 422-1567 or email betterbeefsmashburgers@gmail.com. The form on this demo is not delivered.",
+  "form_hint": "Lunch for how many, or a catering question",
+  "today_title": "Facebook, news, and a dealership address",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists Facebook only."
+    ],
+    [
+      false,
+      "No website of its own",
+      "News and delivery listings are not a site they own."
+    ],
+    [
+      true,
+      "A fixed address",
+      "4115 Texas 6 Frontage Rd, shared with the Harley-Davidson."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "The three items KBTX named",
+      "No extra burger names."
+    ],
+    [
+      true,
+      "Hours, three days",
+      "And the 2024 pop-up called out as old news."
+    ],
+    [
+      true,
+      "A map of that address",
+      "The frontage road."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 422-1567."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. Facebook is the listed website. KBTX and the dealership site supply the rest.",
+  "domain_example": "betterbeef.com",
+  "src_short": "KBTX, The Ranch Harley-Davidson, Around BCS, and the Google listing",
+  "sources": [
+    "Evan Morrison Jr., smashburgers, cheesesteaks, hand-cut fries, trailer outside The Ranch Harley-Davidson, Thursday–Saturday 11 a.m.–3 p.m., and Saturday-night pop-ups at Four Downs as of that story: https://www.kbtx.com/2024/10/21/teen-entrepreneur-launches-smashburger-food-truck-college-station/",
+    "Same launch, Saturday 8 p.m.–midnight at Four Downs in that report: https://www.kxxv.com/news/local-news/in-your-neighborhood/16-year-old-entrepreneur-launches-better-beef-smashburger-food-truck-in-college-station",
+    "Dealership address 4115 Texas 6 Frontage Road, College Station, Texas 77845: https://theranchhd.com/",
+    "Crispy-edged smashburgers cooked fresh to order: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).",
+    "Phone, email, Facebook, 5.0 from 3 reviews, current Google hours (Thu–Sat 11–3 only), caterer category: verified fact sheet.",
+    "Facebook: https://facebook.com/101494685026077",
+    "Map pin: OpenStreetMap Harley-Davidson on South Highway 6, College Station (30.5742986, -96.2746690), matching the dealership that publishes this street address."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

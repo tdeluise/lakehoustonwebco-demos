@@ -1,0 +1,241 @@
+{
+  "slug": "beef-and-reef",
+  "name": "The Beef and Reef Food Truck",
+  "short": "Beef and Reef",
+  "ind": "food",
+  "city": "College Station",
+  "font": "bebas",
+  "scene": "reef",
+  "gallery": "reef",
+  "module": "menu",
+  "logo": [
+    "REEF",
+    "Late night"
+  ],
+  "brand": {
+    "a1": "#e0a83a",
+    "a2": "#1aa6a6",
+    "mode": "dark",
+    "bg": "#101816"
+  },
+  "phone": "(979) 777-0641",
+  "email": "kevin40brito@gmail.com",
+  "fb": "https://facebook.com/1011653045644839",
+  "ig": "thebeefandreef2",
+  "ig_url": "https://www.instagram.com/thebeefandreef2/",
+  "order_url": "https://order.toasttab.com/online/beefandreef-truck-1-917-turtle-dove-trail",
+  "order_label": "Order on Toast",
+  "order_note": "Their ordering page, not a full website",
+  "order_icon": "food",
+  "eyebrow": "College Station · Late-night truck",
+  "h1": "Surf and turf, *after dark.*",
+  "lead": "The Beef and Reef is a late-night food truck at 303 University Dr in College Station. Around BCS describes surf-and-turf street food with seafood and beef. Google shows 4.4 stars from 54 reviews. A Toast page takes online orders.",
+  "meta": "Late-night seafood and beef truck at 303 University Dr, College Station.",
+  "badges": [
+    "University Dr",
+    "4.4★ · 54 reviews",
+    "Opens at 6 PM"
+  ],
+  "where": "303 University Dr",
+  "area": "College Station, near campus",
+  "hours": "Tue–Thu & Sat–Sun 6 PM–2 AM · Fri until midnight",
+  "svc_eyebrow": "The truck",
+  "svc_title": "What the public pages actually say.",
+  "svc_text": "A full item board with prices was not on the pages checked in November 2026. The Toast link is their ordering page.",
+  "services": [
+    [
+      "Seafood and beef",
+      "Around BCS, March 11, 2026: surf-and-turf street food with seafood and beef favorites.",
+      "food"
+    ],
+    [
+      "Late night",
+      "Google hours: closed Monday, open from 6:00 PM, several nights until 2:00 AM.",
+      "clock"
+    ],
+    [
+      "University Drive",
+      "Listed at 303 University Dr, College Station, TX 77840.",
+      "pin"
+    ],
+    [
+      "Toast ordering",
+      "Online ordering is a Toast page. That page is not a website.",
+      "truck"
+    ]
+  ],
+  "menu_title": "On the public record",
+  "menu_text": "No dish list with prices was copied onto this demo. If Toast shows a board, that page is the one that takes the order.",
+  "menu": [
+    [
+      "Seafood favorites",
+      "Around BCS groups the truck with surf-and-turf street food."
+    ],
+    [
+      "Beef favorites",
+      "The same guide names beef alongside the seafood."
+    ],
+    [
+      "Order on Toast",
+      "The Toast tab is the online order link associated with the truck."
+    ],
+    [
+      "After 6",
+      "Service starts at 6:00 PM on the days they are open."
+    ]
+  ],
+  "about_title": "A campus-edge late night",
+  "about": [
+    "The truck is listed at 303 University Dr in College Station, with hours that start at 6:00 PM and, several nights, run until 2:00 AM. Friday on that listing ends at midnight. Monday is closed.",
+    "Around BCS describes the food as surf-and-turf street food. This page does not add taco or quesadilla names that were not in that guide.",
+    "Google lists Instagram as the website, plus the Toast order page. Neither one is a site the truck owns."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.4 on Google",
+      "54 reviews"
+    ],
+    [
+      "clock",
+      "Opens 6:00 PM",
+      "Closed Monday"
+    ]
+  ],
+  "why_title": "Why it's on this page",
+  "why": [
+    [
+      "Late, near campus",
+      "303 University Dr, open from 6:00 PM."
+    ],
+    [
+      "Surf and turf",
+      "That is the Around BCS description, not a guessed menu."
+    ],
+    [
+      "54 Google reviews",
+      "4.4 stars. Quotes are not invented here."
+    ],
+    [
+      "Two links, no website",
+      "Instagram for photos. Toast for an order."
+    ]
+  ],
+  "gallery_title": "A night truck, illustrated.",
+  "gallery_text": "SVG trucks in teal and gold. Not photos of The Beef and Reef.",
+  "gallery_caps": [
+    "Night service|Illustration.",
+    "Beef and reef|Words from the name, not a dish list.",
+    "A cup, drawn|Not a photo of a drink."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "303 University Dr, College Station, TX 77840",
+    "intro": "A listed street address, so this page shows the pin instead of sending you to social for today's stop.",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "6:00 PM – 2:00 AM",
+      "Wednesday": "6:00 PM – 2:00 AM",
+      "Thursday": "6:00 PM – 2:00 AM",
+      "Friday": "6:00 PM – 12:00 AM",
+      "Saturday": "6:00 PM – 2:00 AM",
+      "Sunday": "6:00 PM – 2:00 AM"
+    },
+    "hours_note": "Hours from the Google listing in the verified fact sheet. Confirm on Instagram if you are driving from out of town.",
+    "lat": 30.6172636,
+    "lon": -96.3467642,
+    "map_title": "Map of The Beef and Reef at 303 University Dr, College Station",
+    "map_note": "Pin for 303 University Dr. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "The shift",
+  "chips_h2": "Evenings on University Drive.",
+  "chips": [
+    "Closed Monday",
+    "Opens 6:00 PM",
+    "Friday until midnight",
+    "Other open nights until 2:00 AM",
+    "Toast ordering"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Show up after 6, or use Toast.",
+  "steps": [
+    [
+      "Check the night",
+      "Closed Monday. Friday ends at midnight. Other open nights go to 2:00 AM."
+    ],
+    [
+      "Go to University Dr",
+      "303 University Dr, College Station."
+    ],
+    [
+      "Order at the truck",
+      "Seafood and beef, per Around BCS. Ask them for the board."
+    ],
+    [
+      "Or open Toast",
+      "The order link is on this page. It is their Toast tab, not a full site."
+    ]
+  ],
+  "cta": "Call the truck",
+  "cta2": "See what's listed",
+  "contact_title": "Call or order.",
+  "contact_text": "Call (979) 777-0641. The note form on this demo is not delivered.",
+  "form_hint": "A question about tonight, or a catering ask",
+  "today_title": "Instagram and a Toast tab",
+  "today_items": [
+    [
+      true,
+      "Instagram",
+      "Google lists instagram.com/thebeefandreef2 as the website."
+    ],
+    [
+      false,
+      "No website of its own",
+      "The other link is an order.toasttab.com page."
+    ],
+    [
+      true,
+      "A street address",
+      "303 University Dr is the listed stop."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Hours that run past midnight",
+      "Laid out by day."
+    ],
+    [
+      true,
+      "A map of University Dr",
+      "The listed pin."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 777-0641."
+    ],
+    [
+      true,
+      "The Toast link, labeled as ordering",
+      "Not presented as their website."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. The public website fields are Instagram and a Toast order page.",
+  "domain_example": "beefandreef.com",
+  "src_short": "Around BCS, the Google listing, Instagram, and the Toast order page",
+  "sources": [
+    "Surf-and-turf street food with seafood and beef favorites: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).",
+    "Address 303 University Dr, College Station, TX 77840; phone (979) 777-0641; email; hours; 4.4 from 54 reviews; Instagram listed as the website: verified fact sheet (Google / Exa place 9vfkm4v4dhj).",
+    "Instagram: https://www.instagram.com/thebeefandreef2/",
+    "Facebook: https://facebook.com/1011653045644839",
+    "Toast ordering page (an ordering page, not a website). The link is printed as a button only; a street name inside that URL is not shown as a truck location: https://order.toasttab.com/online/beefandreef-truck-1-917-turtle-dove-trail",
+    "Map pin: Nominatim for 303 University Dr, College Station, TX 77840 (30.6172636, -96.3467642)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}
