@@ -1,0 +1,110 @@
+{
+ "slug": "fully-maid-cleaning-humble",
+ "name": "Fully Maid Cleaning Service",
+ "short": "Fully Maid Cleaning Service",
+ "ind": "clean",
+ "city": "Humble",
+ "st": "TX",
+ "phone": "(281) 942-0525",
+ "where": "Humble, TX",
+ "area": "Humble and the Lake Houston area",
+ "logo": [
+  "FULLY",
+  "Maid Cleaning Service"
+ ],
+ "eyebrow": "Humble, TX \u00b7 House Cleaning",
+ "h1": "Humble house cleaning, *done right.*",
+ "lead": "Fully Maid Cleaning Service offers house cleaning in Humble and the Lake Houston area.",
+ "badges": [
+  "Humble, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical house cleaning. Fully Maid Cleaning Service would confirm the real list and prices.",
+ "services": [
+  [
+   "House Cleaning",
+   "Regular weekly or biweekly visits.",
+   "drop"
+  ],
+  [
+   "Deep Cleaning",
+   "Top-to-bottom detail work.",
+   "drop"
+  ],
+  [
+   "Move In/Out",
+   "Empty-home cleans.",
+   "drop"
+  ],
+  [
+   "Recurring Plans",
+   "Set it and forget it.",
+   "drop"
+  ]
+ ],
+ "about": [
+  "Fully Maid Cleaning Service provides house cleaning in Humble, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Fully Maid Cleaning Service",
+ "facts": [
+  [
+   "phone",
+   "(281) 942-0525",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "fullymaid.com"
+  ],
+  [
+   false,
+   "Same testimonial repeated 6 times",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "A link goes to a staging site",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Fully Maid Cleaning Service's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://fullymaid.com/"
+ ],
+ "cta2": "Get a Quote"
+}

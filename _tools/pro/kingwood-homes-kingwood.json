@@ -1,0 +1,110 @@
+{
+ "slug": "kingwood-homes-kingwood",
+ "name": "Kingwood Homes",
+ "short": "Kingwood Homes",
+ "ind": "handyman",
+ "city": "Kingwood",
+ "st": "TX",
+ "phone": "(281) 713-0660",
+ "where": "Kingwood, TX",
+ "area": "Kingwood and the Lake Houston area",
+ "logo": [
+  "KINGWOOD",
+  "Homes"
+ ],
+ "eyebrow": "Kingwood, TX \u00b7 Handyman Services",
+ "h1": "Kingwood handyman services, *done right.*",
+ "lead": "Kingwood Homes offers handyman services in Kingwood and the Lake Houston area.",
+ "badges": [
+  "Kingwood, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical handyman services. Kingwood Homes would confirm the real list and prices.",
+ "services": [
+  [
+   "Repairs",
+   "Drywall, doors, trim and fixtures.",
+   "wrench"
+  ],
+  [
+   "Installs",
+   "Fans, shelves, TVs and hardware.",
+   "wrench"
+  ],
+  [
+   "Painting",
+   "Touch-ups and small rooms.",
+   "drop"
+  ],
+  [
+   "Odd Jobs",
+   "The to-do list, handled.",
+   "wrench"
+  ]
+ ],
+ "about": [
+  "Kingwood Homes provides handyman services in Kingwood, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Kingwood Homes",
+ "facts": [
+  [
+   "phone",
+   "(281) 713-0660",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "kingwoodhomes.us"
+  ],
+  [
+   false,
+   "Copyright 2017",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "Footer name doesn't match the brand",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Kingwood Homes's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://kingwoodhomes.us/"
+ ],
+ "cta2": "Get a Quote"
+}
