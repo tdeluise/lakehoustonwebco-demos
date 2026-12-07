@@ -1,0 +1,110 @@
+{
+ "slug": "mammoth-cleaning-kingwood",
+ "name": "Mammoth Cleaning Services",
+ "short": "Mammoth Cleaning Services",
+ "ind": "clean",
+ "city": "Kingwood",
+ "st": "TX",
+ "phone": "(281) 441-6243",
+ "where": "Kingwood, TX",
+ "area": "Kingwood and the Lake Houston area",
+ "logo": [
+  "MAMMOTH",
+  "Cleaning Services"
+ ],
+ "eyebrow": "Kingwood, TX \u00b7 House Cleaning",
+ "h1": "Kingwood house cleaning, *done right.*",
+ "lead": "Mammoth Cleaning Services offers house cleaning in Kingwood and the Lake Houston area.",
+ "badges": [
+  "Kingwood, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical house cleaning. Mammoth Cleaning Services would confirm the real list and prices.",
+ "services": [
+  [
+   "House Cleaning",
+   "Regular weekly or biweekly visits.",
+   "drop"
+  ],
+  [
+   "Deep Cleaning",
+   "Top-to-bottom detail work.",
+   "drop"
+  ],
+  [
+   "Move In/Out",
+   "Empty-home cleans.",
+   "drop"
+  ],
+  [
+   "Recurring Plans",
+   "Set it and forget it.",
+   "drop"
+  ]
+ ],
+ "about": [
+  "Mammoth Cleaning Services provides house cleaning in Kingwood, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Mammoth Cleaning Services",
+ "facts": [
+  [
+   "phone",
+   "(281) 441-6243",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "mammothcleaning.com"
+  ],
+  [
+   false,
+   "Copyright 2018",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "Stat counters show 0",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Mammoth Cleaning Services's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://mammothcleaning.com/"
+ ],
+ "cta2": "Get a Quote"
+}

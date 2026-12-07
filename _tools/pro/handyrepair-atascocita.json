@@ -1,0 +1,110 @@
+{
+ "slug": "handyrepair-atascocita",
+ "name": "HandyRepair, LLC",
+ "short": "HandyRepair, LLC",
+ "ind": "handyman",
+ "city": "Atascocita",
+ "st": "TX",
+ "phone": "(281) 705-9773",
+ "where": "Atascocita, TX",
+ "area": "Atascocita and the Lake Houston area",
+ "logo": [
+  "HANDYREPAIR",
+  "LLC"
+ ],
+ "eyebrow": "Atascocita, TX \u00b7 Handyman Services",
+ "h1": "Atascocita handyman services, *done right.*",
+ "lead": "HandyRepair, LLC offers handyman services in Atascocita and the Lake Houston area.",
+ "badges": [
+  "Atascocita, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical handyman services. HandyRepair, LLC would confirm the real list and prices.",
+ "services": [
+  [
+   "Repairs",
+   "Drywall, doors, trim and fixtures.",
+   "wrench"
+  ],
+  [
+   "Installs",
+   "Fans, shelves, TVs and hardware.",
+   "wrench"
+  ],
+  [
+   "Painting",
+   "Touch-ups and small rooms.",
+   "drop"
+  ],
+  [
+   "Odd Jobs",
+   "The to-do list, handled.",
+   "wrench"
+  ]
+ ],
+ "about": [
+  "HandyRepair, LLC provides handyman services in Atascocita, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About HandyRepair, LLC",
+ "facts": [
+  [
+   "phone",
+   "(281) 705-9773",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "handyrepairllc.com"
+  ],
+  [
+   false,
+   "Footer still says 2022",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "An email link points to a template placeholder",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "HandyRepair, LLC's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://handyrepairllc.com/"
+ ],
+ "cta2": "Get a Quote"
+}

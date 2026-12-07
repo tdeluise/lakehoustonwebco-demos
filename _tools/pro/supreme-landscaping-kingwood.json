@@ -1,0 +1,110 @@
+{
+ "slug": "supreme-landscaping-kingwood",
+ "name": "Supreme Landscaping",
+ "short": "Supreme Landscaping",
+ "ind": "landscape",
+ "city": "Kingwood",
+ "st": "TX",
+ "phone": "(281) 352-8478",
+ "where": "Kingwood, TX",
+ "area": "Kingwood and the Lake Houston area",
+ "logo": [
+  "SUPREME",
+  "Landscaping"
+ ],
+ "eyebrow": "Kingwood, TX \u00b7 Landscaping",
+ "h1": "Kingwood landscaping, *done right.*",
+ "lead": "Supreme Landscaping offers landscaping in Kingwood and the Lake Houston area.",
+ "badges": [
+  "Kingwood, TX",
+  "Call or text"
+ ],
+ "svc_title": "What we do.",
+ "svc_text": "Typical landscaping. Supreme Landscaping would confirm the real list and prices.",
+ "services": [
+  [
+   "Landscape Design",
+   "Beds, plants and borders.",
+   "leaf"
+  ],
+  [
+   "Sprinklers",
+   "Install and repair.",
+   "drop"
+  ],
+  [
+   "Lawn Care",
+   "Mowing, edging and cleanup.",
+   "leaf"
+  ],
+  [
+   "Maintenance",
+   "Ongoing yard care.",
+   "leaf"
+  ]
+ ],
+ "about": [
+  "Supreme Landscaping provides landscaping in Kingwood, Texas, and the surrounding Lake Houston area."
+ ],
+ "about_title": "About Supreme Landscaping",
+ "facts": [
+  [
+   "phone",
+   "(281) 352-8478",
+   "Call for a quote"
+  ]
+ ],
+ "presence": "deadsite",
+ "today_title": "Current website",
+ "today_items": [
+  [
+   true,
+   "A website",
+   "supremelandscapingtx.com"
+  ],
+  [
+   false,
+   "Stat counters read '0 K+'",
+   "Something customers notice when comparing options"
+  ],
+  [
+   false,
+   "No hours listed",
+   "Something customers notice when comparing options"
+  ]
+ ],
+ "site_items": [
+  [
+   true,
+   "Clean, mobile-first design",
+   "Looks right on any phone"
+  ],
+  [
+   true,
+   "Your Google reviews up front",
+   "Pulled from your listing"
+  ],
+  [
+   true,
+   "Services, area and hours in one place",
+   "Nothing missing or left blank"
+  ],
+  [
+   true,
+   "Tap to call, tap for directions",
+   "Big buttons right at the top"
+  ]
+ ],
+ "vs_rows": [],
+ "vs_left": "Current site",
+ "vs_left_sm": "Today",
+ "vs_right": "With this website",
+ "presence_note": "Same domain, new site. Nothing changes for your customers except a better first impression.",
+ "src_short": "Supreme Landscaping's public listings",
+ "viewed": "Nov 28, 2026",
+ "sources": [
+  "Name and phone: Google listing, Nov 28, 2026",
+  "Current website: http://supremelandscapingtx.com/"
+ ],
+ "cta2": "Get a Quote"
+}
