@@ -1,0 +1,209 @@
+{
+  "slug": "black-diamond-mobile-detailing",
+  "name": "Black Diamond Mobile Detailing",
+  "short": "Black Diamond",
+  "ind": "detail",
+  "city": "College Station",
+  "font": "cinzel",
+  "scene": "diamond",
+  "gallery": "diamond",
+  "module": "ba",
+  "logo": [
+    "DIAMOND",
+    "Mobile"
+  ],
+  "brand": {
+    "a1": "#e6e6ea",
+    "a2": "#7ec8f0",
+    "mode": "dark",
+    "bg": "#0c0d10"
+  },
+  "phone": "(979) 436-4051",
+  "fb": "https://www.facebook.com/blackdiamondmobiledetailing16/",
+  "eyebrow": "College Station · Mobile detailing",
+  "h1": "Detailing that comes *to the car.*",
+  "lead": "Black Diamond Mobile Detailing is a mobile auto detailer in College Station. BBB lists owner Colton Johnson, a sole proprietorship started August 26, 2016. Google shows 5.0 from 14 reviews. The Google address is a listing address, not a shop you drive the car to.",
+  "meta": "Mobile auto detailing in College Station. They come to the vehicle. Call (979) 436-4051.",
+  "badges": [
+    "Mobile",
+    "5.0★ · 14 reviews",
+    "Since 2016"
+  ],
+  "where": "Comes to you",
+  "area": "Listing address: 400 Holleman Dr E",
+  "hours": "Mon–Sat 9–6 · Sunday closed",
+  "svc_eyebrow": "The work",
+  "svc_title": "What is on the record.",
+  "svc_text": "BBB's category is Auto Detailing. Package names, coatings, and prices were not published on the pages checked, so they are not listed.",
+  "services": [
+    [
+      "Mobile auto detailing",
+      "BBB category: Auto Detailing. The business comes to the vehicle.",
+      "car"
+    ],
+    [
+      "College Station",
+      "The Google listing address is 400 Holleman Dr E. That is not a lobby to walk into.",
+      "pin"
+    ],
+    [
+      "Weekday and Saturday hours",
+      "Monday–Saturday 9:00 AM–6:00 PM. Sunday closed.",
+      "clock"
+    ]
+  ],
+  "ba_title": "A dull panel, then a brighter one.",
+  "ba_text": "An illustration of the idea of detailing. Not a photo of a Black Diamond job.",
+  "about_title": "A mobile detailer, on the record",
+  "about": [
+    "BBB's College Station profile lists Black Diamond Mobile Detailing under owner Colton Johnson, a sole proprietorship. Business start date on that profile: August 26, 2016. BBB file opened July 6, 2021.",
+    "The profile used for this demo showed a rating of A+, not accredited, and no complaints in the prior three years. Check BBB before you treat that as current.",
+    "Google lists the Facebook page as the website. Hours are Monday–Saturday 9:00 AM–6:00 PM, Sunday closed. 5.0 from 14 Google reviews."
+  ],
+  "facts": [
+    [
+      "star",
+      "5.0 on Google",
+      "14 reviews"
+    ],
+    [
+      "cal",
+      "Started 2016",
+      "BBB: August 26, 2016"
+    ]
+  ],
+  "why_title": "What we could verify",
+  "why": [
+    [
+      "Colton Johnson",
+      "BBB names him as owner of the sole proprietorship."
+    ],
+    [
+      "Since August 2016",
+      "That is the business start date on the BBB profile."
+    ],
+    [
+      "A+ and not accredited",
+      "BBB rating A+. Not a BBB accredited business. No complaints in the three years before that check."
+    ],
+    [
+      "They come to you",
+      "Mobile detailing. The Holleman Drive pin is the Google listing address."
+    ]
+  ],
+  "gallery_title": "A car, illustrated.",
+  "gallery_text": "SVG cars. Not photos of anyone's vehicle, and not a before-and-after of a real job.",
+  "gallery_caps": [
+    "A side profile|Illustration.",
+    "The same idea|Not a customer car.",
+    "No package list|Prices were not published."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "400 Holleman Dr E, College Station, TX 77840",
+    "intro": "Mobile service. This is the address on the Google listing, not a shop counter.",
+    "hours": {
+      "Monday": "9:00 AM – 6:00 PM",
+      "Tuesday": "9:00 AM – 6:00 PM",
+      "Wednesday": "9:00 AM – 6:00 PM",
+      "Thursday": "9:00 AM – 6:00 PM",
+      "Friday": "9:00 AM – 6:00 PM",
+      "Saturday": "9:00 AM – 6:00 PM",
+      "Sunday": "Closed"
+    },
+    "hours_note": "They come to the vehicle. Do not treat the pin as a storefront.",
+    "lat": 30.6172323,
+    "lon": -96.3095357,
+    "map_title": "Map of the Google listing address for Black Diamond Mobile Detailing",
+    "map_note": "Pin is the Google listing at 400 Holleman Dr E, not a shop to visit. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "Service area note",
+  "chips_h2": "College Station, at your location.",
+  "chips": [
+    "Mobile",
+    "Auto detailing",
+    "Monday–Saturday",
+    "Sunday closed",
+    "Call to book"
+  ],
+  "steps_eyebrow": "How to book",
+  "steps_nav": "Book",
+  "steps_title": "Tell them the vehicle and where it sits.",
+  "steps": [
+    [
+      "Call or send a note",
+      "(979) 436-4051. Say the vehicle and the address where it is parked."
+    ],
+    [
+      "They quote it",
+      "No prices were published, so this page does not guess one."
+    ],
+    [
+      "They come to you",
+      "Detailing is mobile. You do not drive to a bay."
+    ],
+    [
+      "Hours",
+      "Monday–Saturday 9:00 AM–6:00 PM. Sunday closed."
+    ]
+  ],
+  "cta": "Call to book",
+  "cta2": "See the hours",
+  "contact_title": "Book a mobile detail.",
+  "contact_text": "Call (979) 436-4051. No public email was in the source file. The form on this demo is not delivered.",
+  "form_hint": "Vehicle, where it is parked, and what you want done",
+  "today_title": "Facebook and a BBB profile",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists the Facebook page as the website."
+    ],
+    [
+      false,
+      "No website of its own",
+      "BBB lists Facebook and does not list a domain."
+    ],
+    [
+      true,
+      "A BBB profile",
+      "Owner, start date, and rating are on the public profile."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Mobile, stated clearly",
+      "The pin is a listing address."
+    ],
+    [
+      true,
+      "Hours and tap to call",
+      "(979) 436-4051."
+    ],
+    [
+      true,
+      "No invented packages",
+      "Only auto detailing, as categorized."
+    ],
+    [
+      true,
+      "The BBB facts, dated",
+      "So a rating is not treated as a slogan."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. The website field is the Facebook page.",
+  "domain_example": "blackdiamonddetail.com",
+  "src_short": "BBB and the Google listing",
+  "sources": [
+    "Owner Colton Johnson, sole proprietorship, business started August 26, 2016, BBB file opened July 6, 2021, rating A+, not accredited, no complaints in the prior 3 years at the time of that check, category Auto Detailing: https://www.bbb.org/us/tx/college-station/profile/auto-detailing/black-diamond-mobile-detailing-0825-1000196550",
+    "Phone (979) 436-4051, hours, 5.0 from 14 reviews, listing address 400 Holleman Dr E, Facebook as the website: verified fact sheet.",
+    "Facebook: https://www.facebook.com/blackdiamondmobiledetailing16/",
+    "Map pin: Nominatim for 400 Holleman Dr E, College Station, TX 77840 (30.6172323, -96.3095357). The pin is the listing address only."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

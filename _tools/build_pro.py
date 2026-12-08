@@ -17,6 +17,8 @@ import re
 import sys
 import unicodedata
 
+from scenes import EXTRA_CSS, extra_nav, extras_html, scene_hero
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "pro")
 
@@ -70,6 +72,13 @@ FONTS = {
     "fraunces": ("'Fraunces', Georgia, serif", "family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700", 700),
     "grotesk": ("'Space Grotesk', Inter, sans-serif", "family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600;700", 700),
     "barlow": ("'Barlow Condensed', 'Arial Narrow', sans-serif", "family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700", 800),
+    "lilita": ("'Lilita One', 'Arial Black', sans-serif", "family=Lilita+One&family=Inter:wght@400;500;600;700", 400),
+    "fredoka": ("'Fredoka', 'Arial Rounded MT Bold', sans-serif", "family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700", 600),
+    "libre": ("'Libre Baskerville', Georgia, serif", "family=Libre+Baskerville:wght@700&family=Inter:wght@400;500;600;700", 700),
+    "syne": ("'Syne', Inter, sans-serif", "family=Syne:wght@700;800&family=Inter:wght@400;500;600;700", 800),
+    "yeseva": ("'Yeseva One', Georgia, serif", "family=Yeseva+One&family=Inter:wght@400;500;600;700", 400),
+    "bowlby": ("'Bowlby One', 'Arial Black', sans-serif", "family=Bowlby+One&family=Inter:wght@400;500;600;700", 400),
+    "alfa": ("'Alfa Slab One', Georgia, serif", "family=Alfa+Slab+One&family=Inter:wght@400;500;600;700", 400),
 }
 
 # ---------------------------------------------------------------- icons (24x24 stroke paths)
@@ -355,6 +364,27 @@ IND = {
                 module="builder", hero="icon", hero_icon="dog", cta="Book a Groom", chips_title="We groom",
                 steps=[("Reach Out", "Tell us your pet's breed and size."), ("Book a Time", "Pick a day that works."),
                        ("Pamper Time", "Bath, cut and finishing touches."), ("Fresh & Happy", "A clean pup, ready for cuddles.")]),
+    "snow": dict(label="Snow Cones", pals=["day-sky", "day-coral", "day-mint"], fonts=["lilita", "fredoka", "outfit"],
+                 module="menu", hero="icon", hero_icon="food", cta="Call the Stand", chips_title="Good to know",
+                 steps=[("Come by", "Check the hours, then head to the stand."), ("Pick a flavor", "Ask for a sample if you want help choosing."),
+                        ("Take it outside", "There is outdoor seating."), ("Catering", "Ask about a party or event.")]),
+    "soda": dict(label="Drink Trailer", pals=["day-coral", "day-mint", "day-sky"], fonts=["fredoka", "outfit", "righteous"],
+                 module="menu", hero="icon", hero_icon="coffee", cta="Call the Trailer", chips_title="On the menu",
+                 steps=[("Find the trailer", "It parks in a regular spot."), ("Order at the window", "Coffee, dirty sodas, and more."),
+                        ("Make it yours", "Drinks are customizable."), ("Follow along", "Seasonal drinks show up on social.")]),
+    "coffee": dict(label="Coffee Truck", pals=["day-coral", "night-orange", "day-navy"], fonts=["fraunces", "syne", "libre"],
+                   module="menu", hero="icon", hero_icon="coffee", cta="Find the Truck", chips_title="Good to know",
+                   steps=[("Check today's stop", "The truck posts where it is."), ("Order at the window", "Espresso and the drinks they have posted."),
+                          ("Pay how they ask", "See the note on the page for what they have said they take."), ("Follow for the next stop", "Social is how regulars keep up.")]),
+    "vintage": dict(label="Vintage Shop", pals=["day-coral", "day-navy", "night-orange"], fonts=["libre", "fraunces", "playfair"],
+                    module="builder", hero="icon", hero_icon="star", cta="Call the Shop", chips_title="In the shop",
+                    builder_title="What are you hunting?", builder_text="Tap a category. It goes into your note so the shop can tell you if it is on the floor.",
+                    steps=[("Call or send a note", "Ask if they have the kind of piece you want."), ("Come during open hours", "Closed days are listed below."),
+                           ("Walk the booths", "More than one vendor shares the floor."), ("Take it home", "New pieces show up as booths restock.")]),
+    "taco": dict(label="Taqueria", pals=["night-red", "night-orange", "day-coral"], fonts=["anton", "alfa", "bebas"],
+                 module="menu", hero="icon", hero_icon="food", cta="Call the Truck", chips_title="Good to know",
+                 steps=[("Check the hours", "Several of these trucks open late, or early for breakfast."), ("Go to the address", "The listed stop is on this page."),
+                        ("Order at the window", "Only items described on their public pages are listed here."), ("Pay the way they ask", "If a page says cash only, bring cash.")]),
     "bar": dict(label="Bar", pals=["night-orange", "night-red", "night-blue"], fonts=["bebas", "fraunces", "anton"],
                 module="menu", hero="icon", hero_icon="drop", cta="Get Directions", chips_title="Come in for",
                 steps=[("Stop By", "Doors open in the evening."), ("Grab a Drink", "Pull up a seat at the bar."),
@@ -517,6 +547,9 @@ MODULES = {"book": mod_book, "ba": mod_ba, "load": mod_load, "rooms": mod_rooms,
 
 
 def hero_visual(b, ind):
+    custom = scene_hero(b)
+    if custom:
+        return custom
     if ind.get("hero") == "sweep":
         pre = b.get("ba", ind.get("ba", "concrete"))
         before, after, _, _ = BA[pre]
@@ -904,20 +937,34 @@ def page(b):
         rows.append(f'<a class="ci-row" href="{e(b["fb"])}" target="_blank" rel="noopener"><span class="ico">{svg("fb")}</span><span>Facebook<small>Message us or see recent work</small></span></a>')
     if b.get("ig"):
         rows.append(f'<a class="ci-row" href="https://www.instagram.com/{e(b["ig"])}/" target="_blank" rel="noopener"><span class="ico">{svg("ig")}</span><span>@{e(b["ig"])}<small>Follow on Instagram</small></span></a>')
-    if b.get("address"):
+    if b.get("order_url"):
+        rows.append(f'<a class="ci-row" href="{e(b["order_url"])}" target="_blank" rel="noopener"><span class="ico">{svg(b.get("order_icon", "food"))}</span><span>{e(b.get("order_label", "Order online"))}<small>{e(b.get("order_note", "Opens their ordering page"))}</small></span></a>')
+    if b.get("address") and not b.get("place"):
         from urllib.parse import quote_plus
         maps = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(b["name"] + " " + b["address"])
         rows.append(f'<a class="ci-row" href="{e(maps)}" target="_blank" rel="noopener"><span class="ico">{svg("pin")}</span><span>{e(b["address"])}<small>Get directions</small></span></a>')
+    elif b.get("place") and b["place"].get("address"):
+        rows.append(f'<a class="ci-row" href="#visit"><span class="ico">{svg("pin")}</span><span>{e(b["place"]["address"])}<small>Map and hours</small></span></a>')
     else:
         rows.append(f'<div class="ci-row"><span class="ico">{svg("pin")}</span><span>{e(b.get("where", b["city"] + ", " + b["st"]))}<small>{e(b.get("area", ""))}</small></span></div>')
     opts = "".join(f"<option>{e(s[0])}</option>" for s in b["services"]) + "<option>Something else</option>"
     src_name = b.get("src_short", "the business's public Facebook page")
     social = b.get("fb") or (f'https://www.instagram.com/{b["ig"]}/' if b.get("ig") else "")
-    nav_links = [("online", "Online Today"), ("services", "Services"), (mod_id, mod_label), ("about", "About"), ("process", "How It Works"), ("contact", "Contact")]
+    nav_links = [("online", "Online Today"), ("services", "Services"), (mod_id, mod_label), ("about", "About")]
+    nav_links += extra_nav(b)
+    nav_links += [("process", b.get("steps_nav", "How It Works")), ("contact", "Contact")]
     nav = "".join(f'<a href="#{i}">{t}</a>' for i, t in nav_links)
     desc = b.get("meta", b["lead"])[:155]
     callbar = f'<a class="callbar" href="tel:{tel(phone)}">Call {e(phone)}</a>' if phone else f'<a class="callbar" href="#contact">{e(cta)}</a>'
-    ph_placeholder = phone or "(555) 555-0100"
+    if b.get("primary_href"):
+        primary_href = b["primary_href"]
+        primary_txt = b.get("primary_txt", primary_txt)
+    if b.get("callbar_href"):
+        callbar = f'<a class="callbar" href="{e(b["callbar_href"])}" target="_blank" rel="noopener">{e(b.get("callbar_txt", cta))}</a>'
+    ph_placeholder = b.get("phone_placeholder", phone or "(555) 555-0100")
+    extra_blocks = extras_html(b)
+    extra_css = ("\n" + EXTRA_CSS) if extra_blocks else ""
+    extra_insert = (extra_blocks + "\n") if extra_blocks else ""
 
     return f'''<!doctype html>
 <html lang="en">
@@ -934,7 +981,7 @@ def page(b):
 :root{{--bg:{bg};--bg2:{bg2};--card:{card};--line:{line};--text:{text};--muted:{muted};--a1:{a1};--a2:{a2};--on:{on};
 --navbg:{navbg};--glow1:{glow1};--glow2:{glow2};--tint:{tint};--disp:{font[0]};--dw:{font[2]};color-scheme:{mode}}}
 .ba,.sweep-card{{--before:{tex[0]};--after:{tex[1]}}}
-{CSS}
+{CSS}{extra_css}
 </style>
 </head>
 <body>
@@ -973,10 +1020,10 @@ def page(b):
     <div class="facts reveal">{facts_html}</div>
   </div>
 </section>
-{f"""<section id="area" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow">{e(b.get("chips_title", ind["chips_title"]))}</span><h2>{e(b.get("chips_h2", "Big jobs, small jobs, and everything in between."))}</h2></div><div class="chips reveal">{chips}</div></div></section>""" if chips else ""}
+{extra_insert}{f"""<section id="area" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow">{e(b.get("chips_title", ind["chips_title"]))}</span><h2>{e(b.get("chips_h2", "Big jobs, small jobs, and everything in between."))}</h2></div><div class="chips reveal">{chips}</div></div></section>""" if chips else ""}
 <section id="process">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">How It Works</span><h2>{e(b.get("steps_title", "Simple from first message to finished job."))}</h2></div>
+    <div class="sec-head reveal"><span class="eyebrow">{e(b.get("steps_eyebrow", "How It Works"))}</span><h2>{e(b.get("steps_title", "Simple from first message to finished job."))}</h2></div>
     <div class="steps">{steps}</div>
   </div>
 </section>
@@ -1003,7 +1050,7 @@ def page(b):
   <div class="wrap">
     <a href="#top" class="logo"><span class="logo-mark" style="font-size:1.25rem">{e(logo[0])}</span></a>
     <span>Demo site prepared by Lake Houston Web Co. Not an official site. Facts from {e(src_name)} as of {e(b.get("viewed", "Nov 2026"))}.</span>
-    {f'<a href="{e(social)}" target="_blank" rel="noopener">Facebook ↗</a>' if b.get("fb") else (f'<a href="{e(social)}" target="_blank" rel="noopener">Instagram ↗</a>' if social else "")}
+    {"".join(f'<a href="{e(href)}" target="_blank" rel="noopener">{label}</a>' for href, label in ((b.get("fb"), "Facebook"), (b.get("ig_url") or (f"https://www.instagram.com/{b['ig']}/" if b.get("ig") else ""), "Instagram")) if href) if (b.get("ig_url") and b.get("fb")) else (f'<a href="{e(social)}" target="_blank" rel="noopener">Facebook ↗</a>' if b.get("fb") else (f'<a href="{e(social)}" target="_blank" rel="noopener">Instagram ↗</a>' if social else ""))}
   </div>
 </footer>
 {callbar}
@@ -1017,8 +1064,14 @@ def sources(b):
     lines = [f'Facts used on this demo come from {b.get("src_short", "the business public Facebook page")}, viewed {b.get("viewed", "Nov 2026")}:']
     for s in b.get("sources", []):
         lines.append("- " + s)
-    lines += ["", "Before/after and hero images are CSS illustrations, not photos of this business's work.",
-              "No reviews, prices, awards or years in business were invented."]
+    if b.get("place", {}).get("lat") is not None:
+        lines.append("- Map tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright")
+    if b.get("scene") or b.get("gallery") or b.get("place"):
+        lines += ["", "Hero and gallery art is SVG illustration, not photos of this business.",
+                  "No reviews, prices, or awards were invented. A year is included only when a cited page states it."]
+    else:
+        lines += ["", "Before/after and hero images are CSS illustrations, not photos of this business's work.",
+                  "No reviews, prices, awards or years in business were invented."]
     return "\n".join(lines) + "\n"
 
 
