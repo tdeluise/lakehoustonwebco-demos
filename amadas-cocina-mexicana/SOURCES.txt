@@ -1,0 +1,15 @@
+Amada's Cocina Mexicana — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Name, address, phone, hours, gorditas, barbacoa, chicharrón, menudo and caldo de res, flour tortillas: https://www.restaurantji.com/tx/palestine/amada-s-cocina-mexicana-/
+- Hours cross-check: https://www.zmenu.com/amada-s-cocina-mexicana-palestine-online-menu/
+- Breakfast tacos, specials by weekday, Jarritos, coffee: https://amadas-cocina-mexicana.selbymenu.com/menu
+- Facebook: https://www.facebook.com/AmadasCocinaMexicana
+
+Conflicts / left off the page:
+- Sirved hours run to 4 p.m. Tuesday–Saturday: https://www.sirved.com/restaurant/palestine-texas-usa/amadas-cocina-mexicana/952773/menus — noted under the table, not used as the grid.
+- Transcribed prices were not printed.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

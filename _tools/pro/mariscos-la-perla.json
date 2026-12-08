@@ -1,0 +1,182 @@
+{
+  "slug": "mariscos-la-perla",
+  "layout": "restaurant",
+  "name": "Mariscos La Perla",
+  "logo": "La Perla",
+  "city": "Dallas",
+  "st": "TX",
+  "phone": "(214) 924-4843",
+  "address": "2817 W Davis St, Dallas, TX 75211",
+  "lat": 32.7496187,
+  "lon": -96.8673799,
+  "fb": "https://www.facebook.com/laperla.restaurants.5",
+  "ig": "https://www.instagram.com/mariscoslaperla2817/",
+  "font": "dmserif",
+  "visual": "shell",
+  "brand": {
+    "mode": "dark",
+    "bg": "#071416",
+    "a1": "#1aa6b8",
+    "a2": "#f27d52"
+  },
+  "cuisine": "Mexican seafood",
+  "eyebrow": "Mexican seafood · Oak Cliff",
+  "h1": "Mariscos on *West Davis.*",
+  "lead": "Mariscos La Perla is a seafood restaurant at 2817 W Davis St in Dallas. Public menu text names ceviche, aguachile, camarones and a molcajete for two.",
+  "badges": [
+    "2817 W Davis St",
+    "Closed Tuesday",
+    "(214) 924-4843"
+  ],
+  "menu_title": "From a published menu.",
+  "menu_intro": "Names and short descriptions come from a public menu page. Dollar amounts on that page were scrambled with unrelated labels, so prices are not shown.",
+  "menu": [
+    {
+      "title": "Camarones a la Perla",
+      "text": "Sliced shrimp with jalapeño and cheese, wrapped in bacon and fried. Listed as six pieces."
+    },
+    {
+      "title": "Camarones zarandeados",
+      "text": "Spicy grilled shrimp. Listed as six pieces."
+    },
+    {
+      "title": "Shrimp aguachile",
+      "text": "Lime, cucumber, red onion and jalapeño sauce."
+    },
+    {
+      "title": "Fish ceviche",
+      "text": "On the cold seafood list, with shrimp ceviche."
+    },
+    {
+      "title": "Vuelve a la vida",
+      "text": "Shrimp, octopus and oyster."
+    },
+    {
+      "title": "Molcajete La Perla",
+      "text": "For two: chicken, beef fajita, shrimp, breaded fish, chorizo tacos, flautas, cactus, diabla sauce and potatoes."
+    },
+    {
+      "title": "Mojarra",
+      "text": "Whole fish, on the seafood plates."
+    },
+    {
+      "title": "Diabla shrimp",
+      "text": "Listed as nine pieces, with ranchero shrimp and breaded shrimp."
+    },
+    {
+      "title": "Caldo de mariscos",
+      "text": "A seafood soup is on the caldo list, with fish and shrimp caldos."
+    }
+  ],
+  "menu_note": "Breakfast plates (huevos rancheros, chilaquiles, chorizo and egg) are on the same menu. Ask about today's specials.",
+  "drinks_title": "With the mariscos.",
+  "drinks_intro": "A cocktail or michelada list was not in the menu text we used.",
+  "drinks": [
+    {
+      "title": "Ask what's cold",
+      "text": "No drink menu was confirmed for this page."
+    },
+    {
+      "title": "Ceviche and aguachile",
+      "text": "The cold seafood is the published center of the menu."
+    },
+    {
+      "title": "Call the kitchen",
+      "text": "(214) 924-4843."
+    }
+  ],
+  "about": [
+    "Mariscos La Perla is listed as a seafood restaurant on West Davis Street in Oak Cliff. Apple Maps' place description says family owned and serving since 2006.",
+    "The shell on this page is an illustration, not a photo of the dining room."
+  ],
+  "atmosphere_title": "A mariscos room on Davis.",
+  "gallery": [
+    {
+      "title": "West Davis",
+      "text": "2817 W Davis St is the address on most listings."
+    },
+    {
+      "title": "Cold and grilled",
+      "text": "Ceviche and aguachile sit next to grilled and fried shrimp."
+    },
+    {
+      "title": "Closed Tuesday",
+      "text": "Hours agree: closed Tuesday, later on Friday and Saturday."
+    }
+  ],
+  "why": [
+    {
+      "title": "Seafood first",
+      "text": "The public menu is built around shrimp, fish, ceviche and caldos."
+    },
+    {
+      "title": "A Tuesday off",
+      "text": "Listed closed Tuesday. Other days open at 10 a.m."
+    },
+    {
+      "title": "Since 2006",
+      "text": "That line is the place description on Apple Maps, not a claim we added."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details that showed up in a public listing or the business's own posts."
+    },
+    {
+      "title": "Call",
+      "text": "Call (214) 924-4843. The door number disagrees by a few digits — ask which door."
+    },
+    {
+      "title": "Come by",
+      "text": "West Davis St, Dallas 75211. See the note under the hours."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "10 AM – 8 PM"
+    ],
+    [
+      "Tuesday",
+      "Closed"
+    ],
+    [
+      "Wednesday",
+      "10 AM – 8 PM"
+    ],
+    [
+      "Thursday",
+      "10 AM – 8 PM"
+    ],
+    [
+      "Friday",
+      "10 AM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "10 AM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "10 AM – 8 PM"
+    ]
+  ],
+  "hours_note": "Hours match across two listings. The street number does not: most sources say 2817 W Davis St, and Apple Maps says 2821. Call before you hunt for the door.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address 2817 W Davis, phone, hours, seafood restaurant: https://texas.twupro.com/dallas/mariscos-la-perla/ and https://restaurantjump.com/mariscos-la-perla-75211/",
+    "Menu item names and descriptions: https://www.zingmyorder.com/restaurants/mariscos-la-perla-2817-w-davis-st-dallas-tx-75211-usa",
+    "Family owned since 2006, and the 2821 address: https://maps.apple.com/place?place-id=ID3A2B785612D8730",
+    "Facebook https://www.facebook.com/laperla.restaurants.5 and Instagram https://www.instagram.com/mariscoslaperla2817/"
+  ],
+  "conflicts": [
+    "Street number 2817 vs 2821. Page uses 2817 and says so.",
+    "Menu prices on the Zing page were attached to a repeated 'Macaroni and Cheese' label and were not used."
+  ]
+}

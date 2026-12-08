@@ -1,0 +1,14 @@
+Fibonacci Room — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address Suite A, bar classification, Instagram: Houston Architecture forum post citing a sales-tax permit and https://www.instagram.com/fibonacci.room/ (forum thread https://houstonarchitecture.com/topic/15809-westheimer-montrose-center-at-1417-westheimer-rd/page/2/)
+- Mixed-beverage permit MB, holder Fibonacci Room LLC, 1417 Westheimer Rd, Houston 77006, issued Oct 5, 2026, expires Oct 4, 2028: https://licensecheck.best/license/tx/200209450 (TABC open data)
+- Same address and permit story: https://newzino.com/story/houston-fibonacci-room-1417-westheimer-rd-opening
+
+Conflicts / left off the page:
+- Untappd lists an unverified pin at 1425 Westheimer Rd and categories Cocktail Bar, Coffee Shop, Lounge, with no menu: https://untappd.com/v/fibonacci-room/14372274 — this page uses the TABC address, 1417 Suite A, and does not claim a coffee shop.
+- No hours, phone, prices, reviews or owner names are shown.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

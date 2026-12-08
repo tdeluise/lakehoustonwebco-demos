@@ -1,0 +1,16 @@
+On the Patio Restaurant & Sportsbar — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, restaurant and sports bar: http://springtownchamber.chambermaster.com/list/member/on-the-patio-4552
+- Hours: https://www.zmenu.com/on-the-patio-sports-bar-and-restaurant-springtown-76082-online-menu/
+- Mixed-beverage permit, On the Patio 3 LLC, 301 Martin Ave: https://licensecheck.best/license/tx/200203084
+- Apple Maps hours line: https://maps.apple.com/place?place-id=IDAEEC19CA889D3A3
+
+Conflicts / left off the page:
+- Apple Maps opening time is 10 a.m., not 11 a.m. Noted under the table.
+- The chamber page also prints a different phone that belongs to the chamber contact block. The restaurant phone used here is (817) 220-7182.
+- No menu items found.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.
