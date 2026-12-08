@@ -1,0 +1,56 @@
+{
+  "slug": "hermanos-marquez",
+  "name": "Hermanos Marquez Mexican Restaurant",
+  "short": "Hermanos Marquez",
+  "city": "Bryan",
+  "phone": "(979) 779-8625",
+  "address": "1315 S College Ave, Bryan, TX 77801",
+  "eyebrow": "South College Avenue · breakfast at 7",
+  "headline": "Breakfast tacos, the way *you build them.*",
+  "lead": "Hermanos Marquez is a family-owned Bryan restaurant that used to be Mi Pueblito. It is busiest at breakfast. Tripadvisor shows 4.8.",
+  "opener": "I built a page for Hermanos Marquez, the South College place that used to be Mi Pueblito, with the breakfast tacos and the hours from Destination Bryan.",
+  "theme": {
+    "bg": "#fbf6f1",
+    "ink": "#2c1812",
+    "muted": "#6e564c",
+    "accent": "#9a3412",
+    "accent2": "#b45309",
+    "card": "#fffdfb",
+    "line": "#eadfd4",
+    "display": "Literata",
+    "body": "Outfit",
+    "fonts": "Literata:opsz,wght@7..72,600;7..72,700&family=Outfit:wght@400;600;700"
+  },
+  "hours": [
+    {"day": "Monday", "open": 420, "close": 1260},
+    {"day": "Tuesday", "open": 420, "close": 1260},
+    {"day": "Wednesday", "open": 420, "close": 1260},
+    {"day": "Thursday", "open": 420, "close": 1260},
+    {"day": "Friday", "open": 420, "close": 1260},
+    {"day": "Saturday", "open": 420, "close": 1260},
+    {"day": "Sunday", "open": 420, "close": 900}
+  ],
+  "hours_note": "Hours as listed by Destination Bryan. Sunday is 7:00 AM to 3:00 PM. The other days are 7:00 AM to 9:00 PM.",
+  "rating": {"value": "4.8", "count": "", "where": "Tripadvisor"},
+  "about": [
+    "Hermanos Marquez is a longtime Bryan favorite with a new name. It used to be Mi Pueblito.",
+    "It's a family-owned spot for Tex-Mex, and it's busiest at breakfast, when you can build your breakfast tacos however you like."
+  ],
+  "feature": {
+    "kicker": "Breakfast",
+    "title": "Text in a breakfast order.",
+    "note": "Item names come from local guides. Prices are not listed. Nothing is sent until you send the text.",
+    "options": ["Build-your-own breakfast taco", "Potato", "Migas", "Tex-Mex lunch and dinner"]
+  },
+  "reviews": [],
+  "review_note": "4.8 on Tripadvisor. No review count was shown with that rating, and the research file has no review quotes, so none are shown.",
+  "sources": [
+    "Hours; formerly Mi Pueblito: https://www.destinationbryan.com/directory/mi-pueblito-mexican-restaurant",
+    "Breakfast tacos: potato, migas, build-your-own: https://www.destinationbryan.com/blog/breakfast-tacos/",
+    "Phone (979) 779-8625 and address: https://www.destinationbryan.com/blog/best-places-for-breakfast",
+    "Family-owned: https://startpage.mapquest.com/us/texas/hermanos-marquez-mexican-restaurant-448026091",
+    "4.8 on Tripadvisor: https://www.tripadvisor.com.au/Restaurants-g55543-Bryan_Texas.html",
+    "Warm salsa is mentioned in a local TexAgs forum thread in the research file. It is not quoted here.",
+    "From _tools/sites/hermanos-marquez-bryan.json."
+  ]
+}

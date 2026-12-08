@@ -313,7 +313,7 @@ def page(b):
 <style>
 :root {{ --bg:{t["bg"]}; --surface:{t["surface"]}; --ink:{t["ink"]}; --muted:{t["muted"]}; --accent:{t["accent"]}; --accent2:{t["accent2"]}; --band:{t["band"]}; --band-ink:{t["band_ink"]}; --display:{t["display"]}; --body:{t["body"]}; }}
 * {{ box-sizing: border-box; }}
-html {{ scroll-behavior: smooth; }}
+html {{ scroll-behavior: smooth; overflow-wrap: anywhere; }}
 body {{ margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 var(--body); }}
 a {{ color: var(--accent); }}
 h1,h2,h3 {{ font-family: var(--display); line-height:1.05; margin:0 0 .5rem; text-wrap: balance; }}
