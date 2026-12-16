@@ -52,6 +52,7 @@ ul.inc li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start
 ul.inc svg{margin-top:2px}
 .cta{display:grid;gap:10px}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 20px;border-radius:14px;font-weight:800;font-size:18px;text-decoration:none;border:2px solid transparent;text-align:center}
+.btn[hidden]{display:none}
 .btn-sun{background:var(--sun);color:var(--ink)}
 .btn-sun:hover{background:var(--sun-deep)}
 .btn-ink{background:var(--ink);color:#fff}
@@ -121,6 +122,7 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
           <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1f7a4d"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live within 48 hours of your yes</span></li>
         </ul>
         <div class="cta">
+          <a class="btn btn-sun" id="buyCustom" href="/" hidden>Start my free month</a>
           <a class="btn btn-sun" id="smsBtn" href="sms:+19793550557">
             <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
             Text Todd: "I want it"</a>
@@ -137,7 +139,10 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
         <p class="small">A simpler one-page site built from your Google listing: hours, call and directions buttons, reviews.</p>
         <div class="price"><b>$29</b><span>/ month</span></div>
         <p class="terms">Cancel anytime</p>
-        <a class="btn btn-line" id="smsStarter" href="sms:+19793550557">Ask about Starter</a>
+        <div class="cta">
+          <a class="btn btn-ink" id="buyStarter" href="/" hidden>Get Starter: $29/month</a>
+          <a class="btn btn-line" id="smsStarter" href="sms:+19793550557">Ask about Starter</a>
+        </div>
         <p class="small" style="margin-top:14px">Rather pay once than monthly? Ask Todd about owning the site outright.</p>
       </article>
     </div>
@@ -199,6 +204,15 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
     document.getElementById("smsDock").href = sms;
     document.getElementById("smsStarter").href = "sms:" + TODD + "?&body=" + encodeURIComponent("Hi Todd, tell me about the $29 Starter plan for " + name + " (" + url + ").");
     document.getElementById("mailBtn").href = "mailto:todd@lakehoustonwebco.com?subject=" + encodeURIComponent("Website for " + name) + "&body=" + encodeURIComponent(body);
+  }
+  // Secure Square checkout (checkout-api /buy). Custom: $0 today, first month free, then $59/month.
+  // Shown only when the page knows which website (?b=<slug>); otherwise owners text or call Todd.
+  if (slug) {
+    var BUY = "https://lhwc-checkout.lakehoustonwebco.workers.dev/buy?slug=" + encodeURIComponent(slug);
+    var bc = document.getElementById("buyCustom"), bs = document.getElementById("buyStarter");
+    bc.href = BUY + "&plan=custom"; bc.hidden = false;
+    bs.href = BUY; bs.hidden = false;
+    var sb = document.getElementById("smsBtn"); sb.className = "btn btn-line";
   }
   if (!slug) { apply("Your business"); return; }
   apply(pretty(slug));
