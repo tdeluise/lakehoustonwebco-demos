@@ -1,0 +1,16 @@
+Margie's Bar & Grill — showpiece prepared by Lake Houston Web Co.
+Every fact on the page is listed here. Nothing was added from outside this file.
+Prices are omitted because none of these sources give a current price.
+
+- Address, phone (979) 822-8422, weekly hours, Facebook page, opened 1924 as the Opersteny Saloon, paper-wrapper story, original grill, Texas Time Travel feature: https://www.destinationbryan.com/directory/margies
+- North end of Main Street; Opersteny family opened it in 1924: https://www.destinationbryan.com/blog/11-restaurants-bars-with-the-tastiest-burgers/
+- Menu item names and burger builds: https://places.singleplatform.com/margies-bar-and-grill/menu
+- Review quotes from Brandon D. and David S. (Yelp) and an unnamed Foursquare reviewer: https://www.mapquest.com/us/texas/margies-bar-grill-9566652
+- Phone also on Restaurant Guru: https://restaurantguru.com/Margies-Bar-and-Grill-College-Station
+- Hours note: call to confirm before game days and holidays. From _tools/sites/margies-bar-and-grill-bryan.json.
+- Prices are not shown. The research file says third-party menus may be out of date.
+- Not used: a Minnesota phone number on SinglePlatform, and margiesbcs.com, which the research file says is a domain-for-sale page.
+
+Quoted from public reviews. First names only. A star count is left off: one research file says 4.7 from 540 Google reviews and another says 591, so this page does not pick a number.
+
+Hours from Destination Bryan's listing. Call to confirm before game days and holidays.

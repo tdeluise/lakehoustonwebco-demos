@@ -1,0 +1,25 @@
+name = "lhwc-checkout"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+SQUARE_API = "https://connect.squareup.com"   # PRODUCTION (real cards). Sandbox: https://connect.squareupsandbox.com
+SQUARE_LOCATION_ID = "LY60VBJJGYEGS"           # production "Lake Houston web co"
+SQUARE_PLAN_VARIATION_ID = "2XASNTPP5OUD3SYK7ZHF3YDN"  # production "Website $29/month"
+# SQUARE_PLAN_VARIATION_CUSTOM is the Custom plan variation id: $1 first month, then $59/month
+# ("Website Custom ($1 first month)", printed by square-setup.mjs).
+# Do not commit it. Set it on the Worker once the plan exists in Square:
+#   npx wrangler secret put SQUARE_PLAN_VARIATION_CUSTOM
+# Until that is set, /buy?slug=<slug>&plan=custom redirects to /claim/ and does not charge $29.
+WEBHOOK_URL = "https://lhwc-checkout.lakehoustonwebco.workers.dev/square-webhook"
+SITE_BASE = "https://lakehoustonwebco.com/"
+GITHUB_REPO = "tdeluise/lakehoustonwebco-demos"
+LIVE_BRANCH = "gh-pages"
+SOURCE_BRANCH = "main"
+EDITOR_URL = "https://lakehoustonwebco.com/editor/"
+ALLOWED_ORIGINS = "https://lakehoustonwebco.com,https://www.lakehoustonwebco.com"
+
+# No KV needed: the site is stored on the Square order itself (see worker.js).
+
+# Secrets, never committed. Set each once with `npx wrangler secret put <NAME>`:
+#   SQUARE_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, GITHUB_TOKEN

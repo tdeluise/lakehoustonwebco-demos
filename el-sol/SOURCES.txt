@@ -1,0 +1,13 @@
+Taqueria El Sol De Mexico — showpiece prepared by Lake Houston Web Co.
+Every fact on the page is listed here. Nothing was added from outside this file.
+Prices are omitted because none of these sources give a current price.
+
+- Address 725 E Villa Maria Rd Suite 100, daily 8 AM–10 PM: https://destinationbryan.com/blog/top-mexican-restaurants
+- Phone (979) 775-0600 and menu item names: https://places.singleplatform.com/taqueria-el-sol-de-mexico-1/menu
+- Enchiladas, fajitas, tripas tacos (reviews): https://wanderlog.com/place/details/11772893/taqueria-el-sol-de-mexico
+- Tejas Center at 725 E Villa Maria Rd: https://salons.greatclips.com/us/tx/bryan/725-e-villa-maria-rd
+- From _tools/sites/taqueria-el-sol-de-mexico-bryan.json. A different business, El Sol De Mexico at 705 N Texas Ave, is not this page.
+
+No star rating is shown. The research file says no reliable rating was found for the Villa Maria location.
+
+Hours as listed in Destination Bryan's guide. Every day, 8:00 AM to 10:00 PM.

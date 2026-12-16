@@ -1,0 +1,53 @@
+{
+  "slug": "el-sol",
+  "name": "Taqueria El Sol De Mexico",
+  "short": "El Sol",
+  "city": "Bryan",
+  "phone": "(979) 775-0600",
+  "address": "725 E Villa Maria Rd, Suite 100, Bryan, TX 77802",
+  "eyebrow": "Tejas Center · East Villa Maria",
+  "headline": "Breakfast tacos through *dinner plates.*",
+  "lead": "Taqueria El Sol De Mexico serves homestyle Mexican food from Suite 100 of the Tejas Center on East Villa Maria Road. It is open every day from 8:00 AM to 10:00 PM.",
+  "opener": "I built a page for El Sol in the Tejas Center on Villa Maria, with the menu names from the public menu and the 8-to-10 hours. lakehoustonwebco.com/el-sol.",
+  "theme": {
+    "bg": "#fff8e8",
+    "ink": "#1d2410",
+    "muted": "#5c6248",
+    "accent": "#c45512",
+    "accent2": "#2f6b3a",
+    "card": "#fffdf8",
+    "line": "#ead9b0",
+    "display": "Fraunces",
+    "body": "Outfit",
+    "fonts": "Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;600;700"
+  },
+  "hours": [
+    {"day": "Monday", "open": 480, "close": 1320},
+    {"day": "Tuesday", "open": 480, "close": 1320},
+    {"day": "Wednesday", "open": 480, "close": 1320},
+    {"day": "Thursday", "open": 480, "close": 1320},
+    {"day": "Friday", "open": 480, "close": 1320},
+    {"day": "Saturday", "open": 480, "close": 1320},
+    {"day": "Sunday", "open": 480, "close": 1320}
+  ],
+  "hours_note": "Hours as listed in Destination Bryan's guide. Every day, 8:00 AM to 10:00 PM.",
+  "about": [
+    "Taqueria El Sol De Mexico serves homestyle Mexican food from Suite 100 of the Tejas Center on East Villa Maria Road.",
+    "In reviews, people mention the enchiladas, fajitas and tripas tacos."
+  ],
+  "feature": {
+    "kicker": "From the menu",
+    "title": "Text the counter what you want.",
+    "note": "Item names come from a public menu listing and reviews. Prices are left off because third-party menus may be out of date. Nothing is sent until you send the text.",
+    "options": ["Bacon and egg taco", "Ham and egg taco", "Breakfast plates", "Tripas tacos", "Enchiladas", "Fajitas", "Beef soup"]
+  },
+  "reviews": [],
+  "review_note": "No star rating is shown. The research file says no reliable rating was found for the Villa Maria location.",
+  "sources": [
+    "Address 725 E Villa Maria Rd Suite 100, daily 8 AM–10 PM: https://destinationbryan.com/blog/top-mexican-restaurants",
+    "Phone (979) 775-0600 and menu item names: https://places.singleplatform.com/taqueria-el-sol-de-mexico-1/menu",
+    "Enchiladas, fajitas, tripas tacos (reviews): https://wanderlog.com/place/details/11772893/taqueria-el-sol-de-mexico",
+    "Tejas Center at 725 E Villa Maria Rd: https://salons.greatclips.com/us/tx/bryan/725-e-villa-maria-rd",
+    "From _tools/sites/taqueria-el-sol-de-mexico-bryan.json. A different business, El Sol De Mexico at 705 N Texas Ave, is not this page."
+  ]
+}

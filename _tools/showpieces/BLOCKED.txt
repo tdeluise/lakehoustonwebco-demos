@@ -1,0 +1,13 @@
+Showpieces not published, Dec 1, 2026.
+
+La Familia Taqueria (College Station) is one of the first six Bryan–College Station
+leads, and it is not live. The repo has conflicting addresses and a conflicting phone:
+
+- _tools/sites/la-familia-taqueria-college-station.json: 4152 State Hwy 6 S, College Station, TX 77845.
+  Hours Mon–Sat 6:00 AM–2:00 PM, Sunday closed. Phone (979) 690-5867.
+  Its own conflicts note says Visit College Station lists 4125 Hwy 6 S and (979) 822-9192.
+- _tools/pro/la-familia-taqueria-college-station.json: 650 William D. Fitch Pkwy Ste 100.
+  Same phone (979) 690-5867. No hours string.
+
+Publishing one address would state a fact the research itself disagrees about.
+No page was built. Prices were also not confirmed in that file.
