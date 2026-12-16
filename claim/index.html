@@ -112,7 +112,7 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
         <h2 id="custom-h">Custom website</h2>
         <p class="small">The hand-designed site you just saw, made yours.</p>
         <div class="price"><b>$59</b><span>/ month</span></div>
-        <p class="terms">$0 to start · First month free · Cancel anytime</p>
+        <p class="terms">$1 first month, then $59/mo · Cancel anytime</p>
         <ul class="inc">
           <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1f7a4d"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your own .com, registered in <strong>your</strong> name</span></li>
           <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1f7a4d"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Hosting, security (https) and speed, all handled</span></li>
@@ -122,7 +122,7 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
           <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1f7a4d"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live within 48 hours of your yes</span></li>
         </ul>
         <div class="cta">
-          <a class="btn btn-sun" id="buyCustom" href="/" hidden>Start my free month</a>
+          <a class="btn btn-sun" id="buyCustom" href="/" hidden>Start for $1</a>
           <a class="btn btn-sun" id="smsBtn" href="sms:+19793550557">
             <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
             Text Todd: "I want it"</a>
@@ -153,7 +153,7 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
         <div class="step"><h3>Say yes</h3><p>Text or call Todd. Two minutes.</p></div>
         <div class="step"><h3>Make it yours</h3><p>Send any photos, prices or wording you'd like changed. Todd does the work.</p></div>
         <div class="step"><h3>Your .com</h3><p>Todd registers your domain in your name and connects it.</p></div>
-        <div class="step"><h3>Live in 48 hours</h3><p>Pay by card or Apple Pay through a secure Square link. First month on Todd.</p></div>
+        <div class="step"><h3>Live in 48 hours</h3><p>Pay by card or Apple Pay through a secure Square link. The first month is $1.</p></div>
       </div>
     </section>
 
@@ -205,7 +205,7 @@ footer{padding:40px 0 120px;color:var(--ink-soft);font-size:14.5px;text-align:ce
     document.getElementById("smsStarter").href = "sms:" + TODD + "?&body=" + encodeURIComponent("Hi Todd, tell me about the $29 Starter plan for " + name + " (" + url + ").");
     document.getElementById("mailBtn").href = "mailto:todd@lakehoustonwebco.com?subject=" + encodeURIComponent("Website for " + name) + "&body=" + encodeURIComponent(body);
   }
-  // Secure Square checkout (checkout-api /buy). Custom: $0 today, first month free, then $59/month.
+  // Secure Square checkout (checkout-api /buy). Custom: $1 today for the first month, then $59/month.
   // Shown only when the page knows which website (?b=<slug>); otherwise owners text or call Todd.
   if (slug) {
     var BUY = "https://lhwc-checkout.lakehoustonwebco.workers.dev/buy?slug=" + encodeURIComponent(slug);
