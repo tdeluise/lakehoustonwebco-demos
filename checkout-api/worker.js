@@ -3,8 +3,9 @@
 // "Make it mine" on a demo  ──►  GET /buy?slug=<slug>
 //     Creates a Square payment link for the $29/month Starter plan.
 //     GET /buy?slug=<slug>&plan=custom uses the $59/month Custom plan
-//     (SQUARE_PLAN_VARIATION_CUSTOM), whose first month is free: the order's
-//     line item is $0 so checkout shows $0 due today. If that id is not set,
+//     (SQUARE_PLAN_VARIATION_CUSTOM): $1 for the first month, then $59/month.
+//     The order's line item is $1 so checkout shows $1 due today and Square
+//     saves the customer's card (a $0 first month showed no card fields). If that id is not set,
 //     /buy?plan=custom redirects to /claim/ and does not charge the $29 plan.
 //     The order id is stored on the Square order and the return link.
 //
@@ -13,9 +14,8 @@
 //                                   remembers subscription -> slug, returns site + editor link
 // Square webhooks  ──►  POST /square-webhook   (signature checked)
 //     payment.updated (COMPLETED)           -> launch (in case the owner closed the tab)
-//     subscription.created/updated ACTIVE  -> launch too. A free first month may
-//                                            produce no payment at all, so this
-//                                            is what launches a Custom signup.
+//     subscription.created/updated ACTIVE  -> launch too (backup for a paid
+//                                            signup whose payment event was missed).
 //     subscription.updated (CANCELED, etc.) -> unlaunch: the page goes back to an unlisted demo
 //
 // "Launch" edits the live page on the gh-pages branch (GitHub Pages publishes it in ~1 minute):
@@ -116,10 +116,7 @@ async function route(request, env) {
     const { order } = await sq.get(`orders/${orderId}`);
     const slug = (await kv.get(`order:${orderId}`)) || slugFromOrder(order);
     if (!slug) throw httpError(404, "This payment isn't linked to a website. Text Todd at (979) 355-0557.");
-    // A Custom signup starts with a free month, so nothing is charged today and the
-    // order may never look "paid". It counts as started once Square has tied the
-    // order to a customer who has a live subscription.
-    if (!isPaid(order) && !(await freeMonthStarted(sq, order))) {
+    if (!isPaid(order)) {
       throw httpError(402, "Payment isn't finished yet. Refresh in a minute.");
     }
     const site = await launch(gh, env, slug);
@@ -152,7 +149,7 @@ async function route(request, env) {
       if (!slug) return json({ ignored: "unknown subscription" });
       await kv.put(`sub:${s.id}`, slug);
       if (s.status === "ACTIVE") {
-        // Covers a free first month, where Square may take no payment today.
+        // Backup launch, in case the payment event was missed.
         const r = await launch(gh, env, slug);
         return json({ ok: true, slug, changed: r.changed, status: s.status });
       }
@@ -181,15 +178,6 @@ async function slugForCustomer(sq, env, customerId) {
 export function slugFromOrder(order) {
   const s = order && ((order.metadata && order.metadata.slug) || order.reference_id);
   return s && SLUG_RE.test(s) ? s : null;
-}
-
-// Custom plan orders are $0 today (first month free). Square marks the checkout
-// done by attaching the customer and creating the subscription.
-export async function freeMonthStarted(sq, order) {
-  if (!order || order.metadata?.plan !== "Custom" || !order.customer_id) return false;
-  if (order.state === "CANCELED") return false;
-  const r = await sq.post("subscriptions/search", { query: { filter: { customer_ids: [order.customer_id] } } });
-  return (r.subscriptions || []).some((x) => ["ACTIVE", "PENDING"].includes(x.status));
 }
 
 export function isPaid(order) {
@@ -354,17 +342,17 @@ const liveBranch = (env) => env.LIVE_BRANCH || "gh-pages";
 const sourceBranch = (env) => env.SOURCE_BRANCH || "main";
 const siteBase = (env) => env.SITE_BASE || "https://lakehoustonwebco.com/";
 
-// Starter is $29/mo (SQUARE_PLAN_VARIATION_ID). Custom is $59/mo after a free
-// first month (SQUARE_PLAN_VARIATION_CUSTOM), so its checkout amount is $0. A missing custom id is a claim-page fallback,
+// Starter is $29/mo (SQUARE_PLAN_VARIATION_ID). Custom is $1 for the first month,
+// then $59/mo (SQUARE_PLAN_VARIATION_CUSTOM), so its checkout amount is $1. A missing custom id is a claim-page fallback,
 // not a $29 charge.
 export function choosePlan(planParam, env) {
   if (String(planParam || "").toLowerCase() === "custom") {
     const id = String(env.SQUARE_PLAN_VARIATION_CUSTOM || "").trim();
     if (!id) return { fallback: true };
-    // Due today is $0: the Custom variation starts with a free first month, then
+    // Due today is $1: the Custom variation charges $1 for the first month, then
     // $59/month. The checkout price must equal the plan's first phase, or Square
-    // treats it as a price override and would charge today.
-    return { id, amount: 0, name: "Custom" };
+    // treats it as a price override.
+    return { id, amount: 100, name: "Custom" };
   }
   return { id: env.SQUARE_PLAN_VARIATION_ID, amount: 2900, name: "Starter" };
 }

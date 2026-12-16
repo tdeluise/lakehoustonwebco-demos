@@ -6,16 +6,14 @@ Payments go through **Square**: a $29/month subscription plan, paid on Square's 
 ## How it works
 1. The demo's "Make it mine" button opens `…/buy?slug=<slug>`. The Worker creates a Square
    payment link for the $29/month Starter plan and sends the owner to Square.
-   `…/buy?slug=<slug>&plan=custom` uses the Custom plan instead: **first month free, then
-   $59/month**. Its checkout order is $0, so Square shows $0 due today. See **Plans** below.
+   `…/buy?slug=<slug>&plan=custom` uses the Custom plan instead: **$1 for the first month, then
+   $59/month**. Its checkout order is $1, so Square shows $1 due today and saves the card. See **Plans** below.
 2. After paying, Square sends the owner to `lakehoustonwebco.com/welcome/?orderId=…`. The page
    asks `/welcome`, which checks the order with Square and launches the site.
 3. Square webhooks back this up: `payment.updated` (completed) launches the site even if the
    owner closed the tab, and `subscription.updated` with status CANCELED puts it back to a demo.
-   A Custom signup pays $0 for the first month, so there may be no completed payment. For that
-   case `subscription.created` / `subscription.updated` with status ACTIVE also launches the
-   site, and `/welcome` launches a Custom order once Square has attached the customer and that
-   customer has an ACTIVE or PENDING subscription.
+   As a backup, `subscription.created` / `subscription.updated` with status ACTIVE also launches
+   the site.
 
 "Launch" edits the live page on **gh-pages** (that branch is what GitHub Pages publishes):
 removes noindex and the `/keep.js` bar, and swaps the demo credit for "Website by Lake Houston
@@ -26,9 +24,9 @@ Web Co". Checked on all 4,835 live demos. If the site also has a JSON spec on ma
 1. **Square access token:** developer.squareup.com → Applications → your app → Production →
    Access token. Use the sandbox token first if you want to test with fake cards.
 2. `SQUARE_TOKEN=… node square-setup.mjs` creates the $29/month plan and the Custom plan
-   (variation "Website Custom (first month free)": 1 monthly period at $0, then $59/month),
-   and prints the IDs. It reuses a Custom variation only if it really starts with the free
-   month; an older variation that bills $59 on day one is skipped and left alone. Put the $29 id in `wrangler.toml` as
+   (variation "Website Custom ($1 first month)": 1 monthly period at $1, then $59/month),
+   and prints the IDs. It reuses a Custom variation only if it really starts with the $1
+   month; older variations (free first month, or $59 on day one) are skipped and left alone. Put the $29 id in `wrangler.toml` as
    `SQUARE_PLAN_VARIATION_ID`. Do **not** commit the $59 id. Set it on the Worker:
 
    ```
@@ -49,15 +47,14 @@ Web Co". Checked on all 4,835 live demos. If the site also has a JSON spec on ma
 | URL | Charge | Variation env var |
 | --- | --- | --- |
 | `/buy?slug=<slug>` | $29/month Starter | `SQUARE_PLAN_VARIATION_ID` |
-| `/buy?slug=<slug>&plan=custom` | $0 today, then $59/month after the free first month (Custom) | `SQUARE_PLAN_VARIATION_CUSTOM` |
+| `/buy?slug=<slug>&plan=custom` | $1 today for the first month, then $59/month (Custom) | `SQUARE_PLAN_VARIATION_CUSTOM` |
 
-The Custom checkout sends a $0 line item because Square requires the checkout price to match the
-plan's first phase; a $59 line item would act as a price override and charge $59 today.
+The Custom checkout sends a $1 line item because Square requires the checkout price to match the
+plan's first phase; a $59 line item would act as a price override.
 
-**Check in sandbox before going live:** in 2024 Square staff said on the developer forum that a
-subscription checkout whose first phase is free does not collect a card, and the customer is
-instead emailed an invoice when billing starts. If that is still true, Custom customers would not
-have a card on file for the first $59 charge.
+A free first month was tried first and dropped: in production, Square’s checkout for the free
+first phase showed no card fields (only name, email and phone), so no card would be saved for
+the $59 charges. The unused "Website Custom (first month free)" variation is left in Square.
 
 `SQUARE_PLAN_VARIATION_CUSTOM` is the Square **plan variation id** for the Custom plan
 (not the plan id, and not a price). It is an environment variable or Worker secret. It is
