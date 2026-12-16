@@ -33,22 +33,54 @@ if (!variation) {
 }
 console.log(`Plan: Website  SQUARE_PLAN_VARIATION_ID=${variation.id}`);
 
-// Separate $59/month Custom plan. Reuses a plan named "Website Custom" if it already exists.
+// Separate $59/month Custom plan, whose FIRST MONTH IS FREE (matches /claim/: "$0 down,
+// first month free"). Phase 1: 1 monthly period at $0. Phase 2: $59/month, ongoing.
+// Reuses a plan named "Website Custom" if it already exists, but only reuses a variation
+// that actually has the free first month. An older variation that bills $59 on day one
+// ("Website $59/month") is never reused; a new "Website Custom (first month free)"
+// variation is created next to it instead. Phases can't be edited after creation, which
+// is why this is a separate variation.
+const CUSTOM_VAR_NAME = "Website Custom (first month free)";
+const hasFreeFirstMonth = (v) => {
+  const ph = [...((v.subscription_plan_variation_data && v.subscription_plan_variation_data.phases) || [])]
+    .sort((a, b) => a.ordinal - b.ordinal);
+  if (ph.length !== 2) return false;
+  const [first, second] = ph;
+  const price = (p) => p.pricing && p.pricing.type === "STATIC" && p.pricing.price ? Number(p.pricing.price.amount) : null;
+  return first.cadence === "MONTHLY" && Number(first.periods) === 1 && price(first) === 0
+    && second.cadence === "MONTHLY" && !second.periods && price(second) === 5900;
+};
 let custom = (found.objects || []).find((o) => o.subscription_plan_data && o.subscription_plan_data.name === "Website Custom");
-let customVar = custom && (found.related_objects || []).find((o) => o.type === "SUBSCRIPTION_PLAN_VARIATION"
-  && o.subscription_plan_variation_data.subscription_plan_id === custom.id);
 if (!custom) {
   const r = await call("POST", "catalog/object", { idempotency_key: crypto.randomUUID(),
     object: { type: "SUBSCRIPTION_PLAN", id: "#custom", subscription_plan_data: { name: "Website Custom", all_items: true } } });
   custom = r.catalog_object;
 }
+// All variations in the catalog, filtered below to this plan, so an older
+// "$59 on day one" variation is seen and skipped rather than reused.
+const varObjects = [];
+for (let cursor; ;) {
+  const page = await call("POST", "catalog/search", { object_types: ["SUBSCRIPTION_PLAN_VARIATION"], ...(cursor ? { cursor } : {}) });
+  varObjects.push(...(page.objects || []));
+  cursor = page.cursor;
+  if (!cursor) break;
+}
+const customVars = varObjects.filter((o) => !o.is_deleted
+  && o.subscription_plan_variation_data && o.subscription_plan_variation_data.subscription_plan_id === custom.id);
+let customVar = customVars.find(hasFreeFirstMonth);
+for (const v of customVars.filter((v) => !hasFreeFirstMonth(v))) {
+  console.log(`Note: ignoring "${v.subscription_plan_variation_data.name}" (${v.id}); it does not start with a free month.`);
+}
 if (!customVar) {
   const r = await call("POST", "catalog/object", { idempotency_key: crypto.randomUUID(), object: {
     type: "SUBSCRIPTION_PLAN_VARIATION", id: "#customvar",
-    subscription_plan_variation_data: { name: "Website $59/month", subscription_plan_id: custom.id,
-      phases: [{ cadence: "MONTHLY", ordinal: 0, pricing: { type: "STATIC", price: { amount: 5900, currency: "USD" } } }] } } });
+    subscription_plan_variation_data: { name: CUSTOM_VAR_NAME, subscription_plan_id: custom.id,
+      phases: [
+        { cadence: "MONTHLY", ordinal: 0, periods: 1, pricing: { type: "STATIC", price: { amount: 0, currency: "USD" } } },
+        { cadence: "MONTHLY", ordinal: 1, pricing: { type: "STATIC", price: { amount: 5900, currency: "USD" } } },
+      ] } } });
   customVar = r.catalog_object;
 }
-console.log(`Plan: Website Custom  SQUARE_PLAN_VARIATION_CUSTOM=${customVar.id}`);
+console.log(`Plan: Website Custom (first month free, then $59/month)  SQUARE_PLAN_VARIATION_CUSTOM=${customVar.id}`);
 console.log("Set that id on the Worker with: npx wrangler secret put SQUARE_PLAN_VARIATION_CUSTOM");
 console.log("Do not commit the id.");

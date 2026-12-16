@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import worker, { launchedHtml, demoHtml, businessName, verifySquareSignature, isPaid, choosePlan } from "./worker.js";
+import worker, { launchedHtml, demoHtml, businessName, verifySquareSignature, isPaid, choosePlan, freeMonthStarted } from "./worker.js";
 
 const SIG_KEY = "sigkey", HOOK_URL = "https://checkout.example/square-webhook";
 const DEMO = `<!doctype html><html><head>
@@ -66,7 +66,7 @@ test("choosePlan: starter by default, custom only with an id", () => {
   assert.deepEqual(choosePlan("", { SQUARE_PLAN_VARIATION_ID: "PLANVAR" }), { id: "PLANVAR", amount: 2900, name: "Starter" });
   assert.deepEqual(choosePlan("starter", { SQUARE_PLAN_VARIATION_ID: "PLANVAR", SQUARE_PLAN_VARIATION_CUSTOM: "CUST" }), { id: "PLANVAR", amount: 2900, name: "Starter" });
   assert.deepEqual(choosePlan("custom", { SQUARE_PLAN_VARIATION_CUSTOM: "  " }), { fallback: true });
-  assert.deepEqual(choosePlan("Custom", { SQUARE_PLAN_VARIATION_CUSTOM: "CUSTVAR" }), { id: "CUSTVAR", amount: 5900, name: "Custom" });
+  assert.deepEqual(choosePlan("Custom", { SQUARE_PLAN_VARIATION_CUSTOM: "CUSTVAR" }), { id: "CUSTVAR", amount: 0, name: "Custom" });
 });
 
 test("/buy?plan=custom without SQUARE_PLAN_VARIATION_CUSTOM redirects to /claim/ and does not charge", async () => {
@@ -77,7 +77,7 @@ test("/buy?plan=custom without SQUARE_PLAN_VARIATION_CUSTOM redirects to /claim/
   assert.equal(sq.posts.length, 0);
 });
 
-test("/buy?plan=custom uses the $59 variation when it is configured", async () => {
+test("/buy?plan=custom uses the Custom variation with $0 due today (free first month)", async () => {
   const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO }), sq = fakeSquare();
   const e = env(gh, fakeKv(), sq);
   e.SQUARE_PLAN_VARIATION_CUSTOM = "CUSTVAR";
@@ -86,7 +86,7 @@ test("/buy?plan=custom uses the $59 variation when it is configured", async () =
   assert.equal(r.headers.get("location"), "https://square.link/u/abc");
   const body = sq.posts[0].b;
   assert.equal(body.checkout_options.subscription_plan_id, "CUSTVAR");
-  assert.equal(body.order.line_items[0].base_price_money.amount, 5900);
+  assert.equal(body.order.line_items[0].base_price_money.amount, 0);
   assert.equal(body.order.metadata.plan, "Custom");
   const upd = sq.posts.find((x) => x.put);
   assert.equal(upd.b.payment_link.checkout_options.subscription_plan_id, "CUSTVAR");
@@ -173,4 +173,55 @@ test("payments for other things (no slug anywhere) are ignored", async () => {
   const r = await hook(env(gh, fakeKv(), sq), { type: "payment.updated", data: { object: { payment: { status: "COMPLETED", order_id: "ORDER888888" } } } });
   assert.equal((await r.json()).ignored, "not a website order");
   assert.equal(gh.writes.length, 0);
+});
+
+const CUSTOM_ORDER = { state: "OPEN", customer_id: "CUSTC", metadata: { slug: "tacos-bryan", plan: "Custom" } };
+
+test("webhook: subscription ACTIVE launches (free first month has no payment); cancel still unlaunches", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const sq = fakeSquare({ orders: { ORDERC00001: { ...CUSTOM_ORDER } } });
+  const e = env(gh, fakeKv(), sq);
+  let r = await hook(e, { type: "subscription.created", data: { object: { subscription: { id: "SUBC", customer_id: "CUSTC", status: "ACTIVE" } } } });
+  assert.equal((await r.json()).changed, true);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("lhwc:launched"));
+  r = await hook(e, { type: "subscription.updated", data: { object: { subscription: { id: "SUBC", customer_id: "CUSTC", status: "CANCELED" } } } });
+  assert.equal((await r.json()).unlaunched, true);
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("noindex"));
+});
+
+test("webhook: subscription PENDING or unknown customer launches nothing", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const sq = fakeSquare({ orders: { ORDERC00001: { ...CUSTOM_ORDER } } });
+  let r = await hook(env(gh, fakeKv(), sq), { type: "subscription.created", data: { object: { subscription: { id: "SUBP", customer_id: "CUSTC", status: "PENDING" } } } });
+  assert.equal((await r.json()).status, "PENDING");
+  // (the fake returns every order for any customer, so use a Square with no orders here)
+  r = await hook(env(gh, fakeKv(), fakeSquare()), { type: "subscription.created", data: { object: { subscription: { id: "SUBX", customer_id: "NOBODY", status: "ACTIVE" } } } });
+  assert.equal((await r.json()).ignored, "unknown subscription");
+  assert.equal(gh.writes.length, 0);
+});
+
+test("welcome: Custom order with $0 paid launches once the customer has a live subscription", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const kv = fakeKv(); kv.m.set("order:ORDERC00001", "tacos-bryan");
+  const sq = fakeSquare({ orders: { ORDERC00001: { ...CUSTOM_ORDER } }, subs: [{ id: "SUBC", status: "ACTIVE" }] });
+  const r = await worker.fetch(new Request("https://x/welcome?orderId=ORDERC00001"), env(gh, kv, sq));
+  assert.equal(r.status, 200, await r.clone().text());
+  assert.ok(gh.files["gh-pages:tacos-bryan/index.html"].includes("lhwc:launched"));
+});
+
+test("welcome: Custom order nobody checked out (no customer / no subscription) does not launch", async () => {
+  const gh = fakeGh({ "gh-pages:tacos-bryan/index.html": DEMO });
+  const kv = fakeKv(); kv.m.set("order:ORDERC00002", "tacos-bryan"); kv.m.set("order:ORDERC00003", "tacos-bryan");
+  let sq = fakeSquare({ orders: { ORDERC00002: { state: "DRAFT", metadata: { slug: "tacos-bryan", plan: "Custom" } } }, subs: [{ id: "S", status: "ACTIVE" }] });
+  assert.equal((await worker.fetch(new Request("https://x/welcome?orderId=ORDERC00002"), env(gh, kv, sq))).status, 402);
+  sq = fakeSquare({ orders: { ORDERC00003: { ...CUSTOM_ORDER } }, subs: [] });
+  assert.equal((await worker.fetch(new Request("https://x/welcome?orderId=ORDERC00003"), env(gh, kv, sq))).status, 402);
+  assert.equal(gh.writes.length, 0);
+});
+
+test("welcome: unpaid Starter order is still refused even if the customer has a subscription", async () => {
+  const kv = fakeKv(); kv.m.set("order:ORDERS00001", "tacos-bryan");
+  const sq = fakeSquare({ orders: { ORDERS00001: { state: "OPEN", customer_id: "CUSTS", metadata: { slug: "tacos-bryan", plan: "Starter" } } }, subs: [{ id: "S", status: "ACTIVE" }] });
+  const r = await worker.fetch(new Request("https://x/welcome?orderId=ORDERS00001"), env(fakeGh({}), kv, sq));
+  assert.equal(r.status, 402);
 });
