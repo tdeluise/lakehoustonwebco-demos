@@ -3,9 +3,9 @@ main = "worker.js"
 compatibility_date = "2026-11-01"
 
 [vars]
-SQUARE_API = "https://connect.squareupsandbox.com"   # SANDBOX (fake cards). Live: https://connect.squareup.com
-SQUARE_LOCATION_ID = "LSC11DP8QY2NH"           # sandbox "Default Test Account"; re-run square-setup.mjs for live
-SQUARE_PLAN_VARIATION_ID = "O72VYDFIB7LAI5MOYOQZJDKF"  # sandbox "Website $29/month"; re-run for live
+SQUARE_API = "https://connect.squareup.com"   # PRODUCTION (real cards). Sandbox: https://connect.squareupsandbox.com
+SQUARE_LOCATION_ID = "LY60VBJJGYEGS"           # production "Lake Houston web co"
+SQUARE_PLAN_VARIATION_ID = "2XASNTPP5OUD3SYK7ZHF3YDN"  # production "Website $29/month"
 # SQUARE_PLAN_VARIATION_CUSTOM is the Custom plan variation id: first month free, then $59/month
 # ("Website Custom (first month free)", printed by square-setup.mjs).
 # Do not commit it. Set it on the Worker once the plan exists in Square:
