@@ -1,0 +1,15 @@
+Micheladas — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, hours to 2 a.m., Sunday 9 a.m.: https://www.zmenu.com/micheladas-dallas-online-menu/ and https://maps.roadtrippers.com/us/dallas-tx/food-drink/micheladas-dallas
+- Offerings (beer, cocktails, wine, hard liquor, small plates, late-night food, live music, sports, reservations): https://www.zmenu.com/micheladas-dallas-online-menu/
+- Michelada description: https://www.mapquest.com/us/texas/micheladas-restaurant-377289304
+- Friday–Saturday until 5 a.m. on a conflicting listing: https://www.menupix.com/dallas/restaurants/31006282/Micheladas-Dallas-TX
+
+Conflicts / left off the page:
+- Weekend close 2 a.m. vs 5 a.m. Table uses 2 a.m. and notes the other listing.
+- No prices. A review mentioning micheladas with shrimp was not turned into a menu item.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

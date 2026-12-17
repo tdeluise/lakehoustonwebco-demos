@@ -1,0 +1,180 @@
+{
+  "slug": "la-palma-mexicana",
+  "layout": "restaurant",
+  "name": "La Palma Mexicana",
+  "logo": "La Palma",
+  "city": "Conroe",
+  "st": "TX",
+  "phone": "(936) 494-2515",
+  "address": "1400 N Frazier St, Conroe, TX 77301",
+  "lat": 30.322481,
+  "lon": -95.464499,
+  "fb": "https://www.facebook.com/La-Palma-Mexicana-2-694490823978545",
+  "font": "fraunces",
+  "visual": "palma",
+  "brand": {
+    "mode": "light",
+    "bg": "#fbf3e6",
+    "a1": "#c2410c",
+    "a2": "#0f766e"
+  },
+  "cuisine": "Mexican",
+  "eyebrow": "Mexican · Conroe · Frazier Street",
+  "h1": "Morning plates and *evening* antojitos.",
+  "lead": "La Palma Mexicana is a Mexican restaurant at 1400 N Frazier St in Conroe. Public listings show breakfast through the evening, with birria, menudo, fajita tacos and plates from the comal.",
+  "badges": [
+    "1400 N Frazier St",
+    "Breakfast and dinner",
+    "(936) 494-2515"
+  ],
+  "menu_title": "Names from public menus.",
+  "menu_intro": "Dish names below show up on a delivery menu and on a restaurant listing. Prices are left off so a delivery markup is not presented as the menu price.",
+  "menu": [
+    {
+      "title": "Chilaquiles verdes o rojos",
+      "text": "Fried tortilla pieces with green or red sauce, on the breakfast menu."
+    },
+    {
+      "title": "Migas con huevo",
+      "text": "Eggs scrambled with crispy tortilla, green or red sauce."
+    },
+    {
+      "title": "Huevos rancheros",
+      "text": "Eggs with ranchero sauce, listed at breakfast."
+    },
+    {
+      "title": "Huevos con chorizo",
+      "text": "Eggs scrambled with Mexican sausage."
+    },
+    {
+      "title": "Beef fajita taco",
+      "text": "Named on the taco list and in listing favorites."
+    },
+    {
+      "title": "Birria tacos",
+      "text": "Birria tacos with consomé appear on the delivery menu."
+    },
+    {
+      "title": "Carne guisada",
+      "text": "Named among customer favorites on a restaurant listing, with barbacoa."
+    },
+    {
+      "title": "Menudo",
+      "text": "Menudo with flour tortillas is named on the same listing."
+    },
+    {
+      "title": "Gorditas",
+      "text": "Gorditas are named alongside the fajita tacos."
+    }
+  ],
+  "menu_note": "Ask about today's specials. Guacamole, queso and taquitos dorados de papa are also on the delivery menu.",
+  "drinks_title": "With the meal.",
+  "drinks_intro": "A separate drink menu was not copied here. Ask what is poured.",
+  "drinks": [
+    {
+      "title": "Ask what's cold",
+      "text": "No beer or cocktail list was confirmed for this page."
+    },
+    {
+      "title": "Aguas and sodas",
+      "text": "Not itemized in the sources we used. Ask at the counter."
+    },
+    {
+      "title": "Call to order",
+      "text": "Dial (936) 494-2515 for a plate to go or a table."
+    }
+  ],
+  "about": [
+    "The room is a Mexican restaurant on North Frazier Street, open from breakfast into the evening on the hours several listings share.",
+    "A listing describes a salsa bar and homemade plates. This page does not quote reviews or print a star rating."
+  ],
+  "atmosphere_title": "A Conroe Mexican kitchen.",
+  "gallery": [
+    {
+      "title": "Frazier Street",
+      "text": "1400 N Frazier St, Conroe, TX 77301."
+    },
+    {
+      "title": "Breakfast starts early",
+      "text": "Listings open the day at 7 a.m., 8 a.m. on Sunday."
+    },
+    {
+      "title": "Birria and menudo",
+      "text": "Both names appear on public menus and favorite lists."
+    }
+  ],
+  "why": [
+    {
+      "title": "All day, most days",
+      "text": "Monday–Thursday 7 a.m.–9 p.m., Friday–Saturday until 10 p.m., Sunday 8 a.m.–9 p.m."
+    },
+    {
+      "title": "Breakfast and the taco list",
+      "text": "Chilaquiles, migas, fajita and birria are all named publicly."
+    },
+    {
+      "title": "One phone",
+      "text": "(936) 494-2515 matches the number on the listings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "The highlights on this page are the items and details we could verify in public listings."
+    },
+    {
+      "title": "Call ahead",
+      "text": "Call (936) 494-2515 to ask about a table or an order."
+    },
+    {
+      "title": "Come by",
+      "text": "1400 N Frazier St, Conroe."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Specials, pours and the full menu can change. Ask when you get there."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "7 AM – 9 PM"
+    ],
+    [
+      "Tuesday",
+      "7 AM – 9 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM – 9 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM – 9 PM"
+    ],
+    [
+      "Friday",
+      "7 AM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "8 AM – 9 PM"
+    ]
+  ],
+  "hours_note": "Hours match Restaurantji, Apple Maps and a place listing checked Nov 29, 2026. A delivery page splits breakfast until 11 a.m. Call if you are arriving near the edge of a shift.",
+  "contact_text": "Reserve or order by phone. The form on this preview does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, hours, Mexican restaurant: https://www.restaurantji.com/tx/conroe/la-palma-mexicana-2-/ and https://maps.apple.com/place?place-id=I5A67B93325F16AE9",
+    "Breakfast and taco names (huevos rancheros, chilaquiles, migas, birria tacos, beef fajita, guacamole, queso): https://postmates.com/store/la-palma-mexicana/uTojCcqxUiKNJ30ivJVykA",
+    "Menudo, barbacoa, carne guisada, gorditas, birria: https://www.restaurantji.com/tx/conroe/la-palma-mexicana-2-/",
+    "Facebook: https://www.facebook.com/La-Palma-Mexicana-2-694490823978545"
+  ],
+  "conflicts": [
+    "Delivery-menu dollar amounts were not printed; they can include app pricing."
+  ]
+}

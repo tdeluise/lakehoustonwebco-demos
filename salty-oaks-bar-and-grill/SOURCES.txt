@@ -1,0 +1,16 @@
+Salty Oaks Bar & Grill — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, one hours grid: https://www.restaurantji.com/tx/bay-city/salty-oaks-bar-/
+- Same hours: https://texas.twupro.com/bay-city/salty-oaks-bar/
+- Conflicting hours: https://usarestaurants.info/explore/united-states/texas/matagorda-county/bay-city/salty-oaks-bar-grill-979-429-3114.htm
+- Permit MB, Salty Oaks Bar & Grill LLC: https://licensecheck.best/license/tx/200207214
+
+Conflicts / left off the page:
+- Hours conflict, so no table is shown.
+- A site named salty-oaks.com appears on a bar directory and was not verified, so it is not linked.
+- Pizza is only a favorites tag and is not listed as a menu item.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

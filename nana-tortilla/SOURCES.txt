@@ -1,0 +1,15 @@
+Nana Tortilla — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, 6 a.m.–3:30 p.m. line, opening-soon flag: https://maps.apple.com/place?place-id=IA445CBF1F021C83D
+- Same hours on a place listing for 4334 Thousand Oaks Dr.
+- Breakfast taco names: https://www.ubereats.com/store/nana-tortilla-mexican-restaurant-4334-thousand-oaks-dr-san-antonio-tx/VGPrSFDfQcaIn_lvcHE6kw
+- Menudo, caldo de res, fajita and carne asada plates: https://www.zingmyorder.com/restaurants/nana-tortilla-4334-thousand-oaks-dr-san-antonio-tx-78217-usa
+
+Conflicts / left off the page:
+- Hours conflict (maps 6–3:30 vs delivery apps open into the evening, and an opening-soon flag). Grid omitted.
+- App prices were not printed.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

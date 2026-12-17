@@ -1,0 +1,124 @@
+{
+  "slug": "chef-nene",
+  "layout": "restaurant",
+  "name": "Chef Nene",
+  "logo": "Chef Nene",
+  "city": "Houston",
+  "st": "TX",
+  "phone": "(832) 535-9240",
+  "address": "15015 Westheimer Rd, Suite C, Houston, TX 77082",
+  "lat": 29.7342012,
+  "lon": -95.6521048,
+  "font": "syne",
+  "visual": "stew",
+  "brand": {
+    "mode": "dark",
+    "bg": "#0c1612",
+    "a1": "#e8a838",
+    "a2": "#f6e7c1"
+  },
+  "cuisine": "African kitchen",
+  "eyebrow": "African kitchen · Westheimer",
+  "h1": "A West African kitchen on *Westheimer.*",
+  "lead": "Chef Nene is listed as an African restaurant, also tagged seafood, at 15015 Westheimer Rd, Suite C, in Houston. The ordering page we tried did not load, so dish names are not copied onto this preview.",
+  "badges": [
+    "Suite C, Westheimer",
+    "African restaurant",
+    "(832) 535-9240"
+  ],
+  "menu_title": "Ask what's in the pot.",
+  "menu_intro": "Listings point at a Clover ordering menu. That page returned an error when this preview was built, so plates are not invented from it.",
+  "menu": [
+    {
+      "title": "African plates",
+      "text": "The place category is an African restaurant."
+    },
+    {
+      "title": "Seafood",
+      "text": "The same listing also categorizes the kitchen as seafood."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "Call and ask what is on. A review mention of specific dishes is not treated as the menu."
+    }
+  ],
+  "drinks_title": "Ask what to drink.",
+  "drinks_intro": "No drink list was confirmed.",
+  "drinks": [
+    {
+      "title": "Ask the kitchen",
+      "text": "No cocktail, beer or zobo list was copied, because the menu page did not load."
+    },
+    {
+      "title": "Dine-in and takeout",
+      "text": "A listing marks dine-in, takeout and delivery."
+    },
+    {
+      "title": "Call",
+      "text": "(832) 535-9240."
+    }
+  ],
+  "about": [
+    "Chef Nene is at Suite C on Westheimer in the Eldridge / West Oaks area of Houston. The listing identifies the business as Black-owned.",
+    "Hours on public pages do not match, so the weekly grid is left off."
+  ],
+  "atmosphere_title": "Suite C on Westheimer.",
+  "gallery": [
+    {
+      "title": "15015 Westheimer",
+      "text": "Suite C, Houston, TX 77082."
+    },
+    {
+      "title": "African and seafood",
+      "text": "Those are the published categories, not a plate list."
+    },
+    {
+      "title": "Call for the board",
+      "text": "The online menu link did not open when this page was made."
+    }
+  ],
+  "why": [
+    {
+      "title": "A named kitchen",
+      "text": "Chef Nene, at a published suite on Westheimer."
+    },
+    {
+      "title": "Black-owned, per the listing",
+      "text": "That attribute is on the public place listing, set as from the business."
+    },
+    {
+      "title": "One phone",
+      "text": "(832) 535-9240."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details that showed up in a public listing or the business's own posts."
+    },
+    {
+      "title": "Call",
+      "text": "Call (832) 535-9240. Ask the hours, because listings disagree."
+    },
+    {
+      "title": "Come by",
+      "text": "15015 Westheimer Rd, Suite C, Houston."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "One listing shows Monday–Saturday 11 a.m.–9 p.m., closed Sunday. A delivery listing shows 11 a.m.–7 p.m. every day. Another source shows Tuesday starting at midnight, which looks like a bad parse. Call to confirm.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, African and seafood categories, hours 11 a.m.–9 p.m. Mon–Sat, closed Sunday, Clover menu URL: place listing summarized at https://www.africanmeza.com/restaurant/chef-nene-houston",
+    "Dine-in, takeout, delivery, Black-owned attribute, conflicting Tuesday hours: https://dinepages.us/restaurants/texas/houston/chef-nene-houston",
+    "Delivery hours 11 a.m.–7 p.m.: https://postmates.com/store/chef-nene/HelUzdOhSmCFfAwrlJ-yjw"
+  ],
+  "conflicts": [
+    "Hours disagree (11–9 closed Sunday vs 11–7 daily). Grid omitted.",
+    "Clover menu https://chef-nene-houston.cloveronline.com/menu/all returned an error. Dishes named only inside a review were not copied onto the page."
+  ]
+}

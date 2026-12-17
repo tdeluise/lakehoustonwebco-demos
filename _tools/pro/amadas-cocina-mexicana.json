@@ -1,0 +1,178 @@
+{
+  "slug": "amadas-cocina-mexicana",
+  "layout": "restaurant",
+  "name": "Amada's Cocina Mexicana",
+  "logo": "Amada's",
+  "city": "Palestine",
+  "st": "TX",
+  "phone": "(903) 480-0983",
+  "address": "500 N Mallard St, Palestine, TX 75801",
+  "lat": 31.764552,
+  "lon": -95.627221,
+  "fb": "https://www.facebook.com/AmadasCocinaMexicana",
+  "font": "literata",
+  "visual": "comal",
+  "brand": {
+    "mode": "light",
+    "bg": "#fbf6ef",
+    "a1": "#9f1239",
+    "a2": "#a16207"
+  },
+  "cuisine": "Mexican cocina",
+  "eyebrow": "Mexican cocina · Palestine",
+  "h1": "Gorditas and breakfast *until midafternoon.*",
+  "lead": "Amada's Cocina Mexicana is a Mexican restaurant at 500 N Mallard St in Palestine. Listings show it closed Monday and open from 7 a.m. to 3 p.m. the other days, with gorditas, barbacoa and weekend caldos.",
+  "badges": [
+    "500 N Mallard St",
+    "Closed Monday",
+    "(903) 480-0983"
+  ],
+  "menu_title": "What the listings name.",
+  "menu_intro": "Dish names come from a restaurant listing and a menu transcription. Prices on the transcription were not copied, because we did not see the menu board ourselves.",
+  "menu": [
+    {
+      "title": "Gorditas",
+      "text": "Gorditas with barbacoa and nopalitos are named in the listing. Fillings also include pastor, chicken, lengua, chicharrón and picadillo."
+    },
+    {
+      "title": "Barbacoa tacos",
+      "text": "Named as a standout on the restaurant listing."
+    },
+    {
+      "title": "Chicharrón gordita",
+      "text": "Named alongside the barbacoa tacos."
+    },
+    {
+      "title": "Chorizo and egg",
+      "text": "A breakfast plate on the transcribed menu, with bacon and egg, potato and egg, and sausage and egg tacos."
+    },
+    {
+      "title": "Huevos rancheros",
+      "text": "On the breakfast plates, with chilaquiles and migas."
+    },
+    {
+      "title": "Menudo",
+      "text": "Listed as a Friday–Sunday special, with caldo de res."
+    },
+    {
+      "title": "Caldo de res",
+      "text": "Weekend soup on the same specials list."
+    },
+    {
+      "title": "Flour tortillas",
+      "text": "The listing describes freshly made flour tortillas."
+    }
+  ],
+  "menu_note": "Ask about today's specials. A transcribed specials list also names mole on Tuesday, chile rellenos on Wednesday and caldo de camarón on Thursday.",
+  "drinks_title": "Jarritos and coffee.",
+  "drinks_intro": "The transcribed drink list is short. No bar menu was found.",
+  "drinks": [
+    {
+      "title": "Jarritos and Mexican sodas",
+      "text": "Both names are on the transcribed drink list, with canned drinks and bottled water."
+    },
+    {
+      "title": "Coffee",
+      "text": "Listed with the drinks."
+    },
+    {
+      "title": "No cocktail list found",
+      "text": "This preview does not invent a bar."
+    }
+  ],
+  "about": [
+    "Amada's is a small Mexican restaurant on North Mallard Street in Palestine. The public spelling on listings is Amada's Cocina Mexicana.",
+    "The day ends in the afternoon. It is a breakfast-and-lunch kitchen, not a late bar."
+  ],
+  "atmosphere_title": "A daytime cocina.",
+  "gallery": [
+    {
+      "title": "Mallard Street",
+      "text": "500 N Mallard St, Palestine, TX 75801."
+    },
+    {
+      "title": "Closed Monday",
+      "text": "Open Tuesday through Sunday in the listings that agree."
+    },
+    {
+      "title": "Weekend caldos",
+      "text": "Menudo and caldo de res are named for Friday through Sunday."
+    }
+  ],
+  "why": [
+    {
+      "title": "Gorditas and tacos",
+      "text": "Barbacoa, pastor, chicharrón, nopales and picadillo are named fillings."
+    },
+    {
+      "title": "Morning through midafternoon",
+      "text": "7 a.m. to 3 p.m. on the listings that agree. Closed Monday."
+    },
+    {
+      "title": "Call the cocina",
+      "text": "(903) 480-0983."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details that showed up in a public listing or the business's own posts."
+    },
+    {
+      "title": "Call",
+      "text": "Call (903) 480-0983. One listing shows a later close some days."
+    },
+    {
+      "title": "Come by",
+      "text": "500 N Mallard St, Palestine."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "Closed"
+    ],
+    [
+      "Tuesday",
+      "7 AM – 3 PM"
+    ],
+    [
+      "Wednesday",
+      "7 AM – 3 PM"
+    ],
+    [
+      "Thursday",
+      "7 AM – 3 PM"
+    ],
+    [
+      "Friday",
+      "7 AM – 3 PM"
+    ],
+    [
+      "Saturday",
+      "7 AM – 3 PM"
+    ],
+    [
+      "Sunday",
+      "7 AM – 3 PM"
+    ]
+  ],
+  "hours_note": "Restaurantji, Zmenu and a place listing agree on 7 a.m.–3 p.m., closed Monday. Sirved shows 4 p.m. Tuesday–Saturday and 3 p.m. Sunday. Call if you are coming after 3.",
+  "contact_text": "Order by phone. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Name, address, phone, hours, gorditas, barbacoa, chicharrón, menudo and caldo de res, flour tortillas: https://www.restaurantji.com/tx/palestine/amada-s-cocina-mexicana-/",
+    "Hours cross-check: https://www.zmenu.com/amada-s-cocina-mexicana-palestine-online-menu/",
+    "Breakfast tacos, specials by weekday, Jarritos, coffee: https://amadas-cocina-mexicana.selbymenu.com/menu",
+    "Facebook: https://www.facebook.com/AmadasCocinaMexicana"
+  ],
+  "conflicts": [
+    "Sirved hours run to 4 p.m. Tuesday–Saturday: https://www.sirved.com/restaurant/palestine-texas-usa/amadas-cocina-mexicana/952773/menus — noted under the table, not used as the grid.",
+    "Transcribed prices were not printed."
+  ]
+}

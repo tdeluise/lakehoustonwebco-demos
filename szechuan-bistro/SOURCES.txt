@@ -1,0 +1,15 @@
+Szechuan Bistro — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, hours, cold-appetizer names and prices: https://szechuanbistro.kwickmenu.com/
+- Phone, address, Chinese / Szechuan category: https://www.restaurantji.com/tx/sugar-land/szechuan-bistro-/
+- More hot plates (pork and beef) on a delivery menu: https://www.ubereats.com/store/szechuan-bistro-19828-southwest-fwy/KQc8Y2yLU8qe3Yi2P0YWYA
+
+Conflicts / left off the page:
+- Saturday open and Friday close differ between the ordering page and Restaurantji. Ordering page used.
+- Map pin is approximate; rooftop geocode missed the street number.
+- The ordering site shows a logo image. It is not used on this page.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

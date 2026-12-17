@@ -1,0 +1,176 @@
+{
+  "slug": "il-me-jung",
+  "layout": "restaurant",
+  "name": "Il Me Jung",
+  "logo": "Il Me Jung",
+  "city": "Houston",
+  "st": "TX",
+  "phone": "(713) 827-8808",
+  "address": "10017 Long Point Rd, Houston, TX 77055",
+  "lat": 29.7941679,
+  "lon": -95.5409951,
+  "font": "playfair",
+  "visual": "grill",
+  "brand": {
+    "mode": "dark",
+    "bg": "#161412",
+    "a1": "#c2410c",
+    "a2": "#e7d7c1"
+  },
+  "cuisine": "Korean",
+  "eyebrow": "Korean · Long Point · Spring Branch",
+  "h1": "Korean barbecue on *Long Point.*",
+  "lead": "The public name on this phone number is Il Me Jung, a Korean restaurant at 10017 Long Point Rd in Houston. Some older pages call the same address Dokdo. Menu names below are the ones public listings print as dishes.",
+  "badges": [
+    "10017 Long Point Rd",
+    "Korean",
+    "(713) 827-8808"
+  ],
+  "menu_title": "Dishes the listings name.",
+  "menu_intro": "These are menu titles on public pages, not a claim that every item is on tonight's board.",
+  "menu": [
+    {
+      "title": "Dwaeji bulgogi",
+      "text": "Marinated pork in a spicy sauce, named on a restaurant listing."
+    },
+    {
+      "title": "Gejang",
+      "text": "Soy-sauce marinated crab, named on the same listing."
+    },
+    {
+      "title": "Spicy squid stir fry",
+      "text": "Named with the pork and the crab."
+    },
+    {
+      "title": "Seafood pancake",
+      "text": "Named alongside a kimchi pancake."
+    },
+    {
+      "title": "Soon tofu",
+      "text": "Seafood tofu stew is also described in the listing write-up."
+    },
+    {
+      "title": "Sashimi",
+      "text": "Listed under the Korean name for raw fish on that menu section."
+    },
+    {
+      "title": "LA galbi and japchae",
+      "text": "Both are named in the listing's description of the menu, with fried mandu."
+    },
+    {
+      "title": "Chicken bokkeum",
+      "text": "A separate menu page for this address prices a chicken stir fry and a shrimp stir fry. Treat the prices as old until you call."
+    }
+  ],
+  "menu_note": "Ask about today's specials. An older menu page also lists dumplings and barbecue short rib. Hours and prices on that page are years old.",
+  "drinks_title": "Soju, if you ask.",
+  "drinks_intro": "A current drink list was not copied. Listings mention a full bar.",
+  "drinks": [
+    {
+      "title": "Full bar",
+      "text": "Apple Maps marks a full bar at this address."
+    },
+    {
+      "title": "Ask for soju",
+      "text": "Soju is mentioned in older write-ups. It is not printed here as a priced list."
+    },
+    {
+      "title": "Call the restaurant",
+      "text": "(713) 827-8808."
+    }
+  ],
+  "about": [
+    "Il Me Jung is the name on Restaurantji, Apple Maps and the place record for (713) 827-8808. Dokdo is a second public name on older menu and review pages for the same address and phone.",
+    "The room is on Long Point in Spring Branch. Listings describe Korean barbecue, stews and seafood."
+  ],
+  "atmosphere_title": "A Korean room on Long Point.",
+  "gallery": [
+    {
+      "title": "Long Point",
+      "text": "10017 Long Point Rd, Houston, TX 77055."
+    },
+    {
+      "title": "Two public names",
+      "text": "Il Me Jung on current listings. Dokdo on older pages for this phone."
+    },
+    {
+      "title": "Barbecue and stew",
+      "text": "Bulgogi, galbi, soon tofu and banchan are what the listings describe."
+    }
+  ],
+  "why": [
+    {
+      "title": "The name on the phone",
+      "text": "Il Me Jung is the trade name current listings use."
+    },
+    {
+      "title": "Korean barbecue and seafood",
+      "text": "Galbi, bulgogi, gejang, pancakes and soon tofu are the published dish names."
+    },
+    {
+      "title": "Call before you go",
+      "text": "Hours differ by a half hour to an hour depending on the listing."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (713) 827-8808 and ask what is in the case today."
+    },
+    {
+      "title": "Come by",
+      "text": "10017 Long Point Rd, Houston."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Tuesday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Wednesday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Thursday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Friday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Saturday",
+      "10:30 AM – 10:30 PM"
+    ],
+    [
+      "Sunday",
+      "10:30 AM – 10 PM"
+    ]
+  ],
+  "hours_note": "This grid matches Restaurantji and a place listing. Apple Maps shows 11 a.m.–10 p.m. every day. Another page shows 10 a.m.–10 p.m. Call to confirm.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Trade name Il Me Jung, address, phone, hours, dish names (dwaeji bulgogi, gejang, spicy squid, pancakes, soon tofu, sashimi, LA galbi, japchae, fried mandu): https://www.restaurantji.com/tx/houston/il-me-jung-korean-restaurant-/",
+    "Full bar, and a different daily 11 a.m.–10 p.m. hour line: https://maps.apple.com/place?place-id=IE0CB07F1AD0091FC",
+    "Dokdo as a second name at the same phone and address: https://sagemenu.com/houston/dokdo-restaurant-houston/"
+  ],
+  "conflicts": [
+    "Hours differ across Apple Maps (11–10 daily) and Restaurant Guru (10–10 daily). Table uses the Restaurantji grid and says so.",
+    "Sage Menu prices look old (reviews on that page are from 2023) and were not printed as current prices.",
+    "Live octopus is discussed in older reviews and is not listed as a standing menu item here."
+  ]
+}

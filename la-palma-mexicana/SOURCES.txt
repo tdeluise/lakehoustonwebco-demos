@@ -1,0 +1,14 @@
+La Palma Mexicana — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, hours, Mexican restaurant: https://www.restaurantji.com/tx/conroe/la-palma-mexicana-2-/ and https://maps.apple.com/place?place-id=I5A67B93325F16AE9
+- Breakfast and taco names (huevos rancheros, chilaquiles, migas, birria tacos, beef fajita, guacamole, queso): https://postmates.com/store/la-palma-mexicana/uTojCcqxUiKNJ30ivJVykA
+- Menudo, barbacoa, carne guisada, gorditas, birria: https://www.restaurantji.com/tx/conroe/la-palma-mexicana-2-/
+- Facebook: https://www.facebook.com/La-Palma-Mexicana-2-694490823978545
+
+Conflicts / left off the page:
+- Delivery-menu dollar amounts were not printed; they can include app pricing.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

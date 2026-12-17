@@ -1,0 +1,6 @@
+{
+  "slug": "section-3301",
+  "name": "Section 3301 Bar & Eats",
+  "handbuilt": true,
+  "note": "Custom page lives in section-3301/index.html. The builder skips this record so a rebuild does not replace it."
+}

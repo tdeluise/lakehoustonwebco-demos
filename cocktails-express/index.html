@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cocktails Express — Conroe</title>
+<meta name="description" content="Cocktails Express at 4206 N Frazier St in Conroe pours frozen drinks to go. The public description names hundreds of flavors, plus margaritas, mudslides an">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a0b14;--bg2:#311220;--card:#3f1627;--line:#5f1f38;--text:#f7ecea;--muted:#c1999c;--a1:#ff4d8d;--a2:#d6f54a;--on:#ffffff;--glow1:#ff4d8d55;--glow2:#d6f54a44;--disp:'Righteous', sans-serif;--dw:400;color-scheme:dark}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--disp);font-weight:var(--dw);line-height:1.05;letter-spacing:-.02em}
+.eyebrow{display:inline-block;color:var(--a2);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;font-family:Inter,system-ui,sans-serif;transition:transform .2s}
+.btn-primary{background:var(--a1);color:var(--on);box-shadow:0 10px 28px -14px var(--a1)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--text);background:transparent}
+.demo{background:var(--a1);color:var(--on);text-align:center;font-size:.82rem;padding:8px 16px;font-weight:600}
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+.logo-mark{font-family:var(--disp);font-weight:var(--dw);font-size:1.25rem;letter-spacing:-.02em;white-space:nowrap}
+.nav-links{display:flex;gap:22px;color:var(--muted);font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{padding:10px 16px;font-size:.9rem}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
+.hero{position:relative;padding:84px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 90% 0%,var(--glow1),transparent 60%),radial-gradient(480px 360px at 0% 100%,var(--glow2),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+.hl{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.12rem;color:var(--muted);margin:18px 0 28px;max-width:46ch}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:10px 18px;margin-top:28px;flex-wrap:wrap}
+.badge{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem;font-weight:600}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--a2);box-shadow:0 0 10px var(--a2)}
+.stage{position:relative;aspect-ratio:1;border-radius:28px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
+.stage-bg{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,var(--glow1),transparent 55%),radial-gradient(circle at 80% 80%,var(--glow2),transparent 50%),linear-gradient(160deg,var(--bg2),var(--bg))}
+.stage svg{position:relative;width:100%;height:100%;padding:8%}
+.stage-kicker{position:absolute;left:16px;bottom:16px;padding:8px 12px;border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);border:1px solid var(--line);font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+section,header.hero{scroll-margin-top:84px}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:36px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4vw,3.1rem)}
+.sec-head p,.sec-head div p{color:var(--muted);margin-top:12px;font-size:1.05rem}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;border-top:4px solid var(--a1)}
+.card.altc{border-top-color:var(--a2)}
+.card h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.15rem;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.card p{color:var(--muted);font-size:.96rem}
+.price{color:var(--a1);white-space:nowrap;font-variant-numeric:tabular-nums}
+.gallery{display:grid;grid-template-columns:1.3fr .7fr;grid-template-rows:1fr 1fr;gap:14px}
+.plate{position:relative;min-height:180px;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.plate.tall{grid-row:span 2;min-height:380px}
+.plate .wash{position:absolute;inset:0}
+.p0 .wash{background:radial-gradient(circle at 20% 20%,var(--glow1),transparent 50%),linear-gradient(160deg,var(--a1),var(--bg))}
+.p1 .wash{background:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,var(--a2) 35%,transparent) 12px 14px),linear-gradient(var(--bg2),var(--a2))}
+.p2 .wash{background:radial-gradient(circle at 70% 30%,var(--a2),transparent 40%),radial-gradient(circle at 30% 80%,var(--a1),transparent 42%),var(--card)}
+.cap{position:absolute;left:14px;right:14px;bottom:14px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
+.cap b{display:block}
+.cap span{color:var(--muted);font-size:.88rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--disp);font-size:2rem;color:transparent;-webkit-text-stroke:1.5px var(--a1);display:block;margin-bottom:8px}
+.step h3{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.92rem}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.addr{font-size:1.15rem;font-weight:700}
+.hours{width:100%;border-collapse:collapse;margin-top:14px}
+.hours th,.hours td{text-align:left;padding:8px 4px;border-bottom:1px dashed var(--line)}
+.hours th{font-weight:650;width:42%}
+.map{border:0;width:100%;height:320px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.fine{color:var(--muted);font-size:.88rem;margin-top:10px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:14px}
+label.f{display:grid;gap:6px;font-size:.84rem;font-weight:650;color:var(--muted)}
+input,select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--a1);border-color:transparent}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.thanks{display:none;text-align:center;padding:24px 8px}
+.ci{display:flex;gap:12px;align-items:center;margin:12px 0;font-weight:650}
+.ci small{display:block;color:var(--muted);font-weight:500}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.callbar{display:none}
+.reveal{opacity:0;transform:translateY(16px);animation:rise .7s ease forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--a1);outline-offset:3px}
+@media(max-width:900px){
+  .hero-grid,.visit-grid,.contact-grid,.gallery{grid-template-columns:1fr}
+  .stage{order:-1;aspect-ratio:16/10;max-height:300px}
+  .plate.tall{grid-row:auto;min-height:220px}
+  .cards,.steps{grid-template-columns:1fr 1fr}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 20px;border-top:1px solid var(--line)}
+  .burger{display:block}
+  .nav-cta{display:none}
+}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  section{padding:64px 0}
+  .hero{padding:56px 0 48px}
+  .cards,.steps,.row2{grid-template-columns:1fr}
+  .callbar.show{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:18px;background:color-mix(in srgb,var(--bg) 92%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px)}
+  .callbar a{flex:1}
+  footer{padding-bottom:92px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+<div class="demo">Website concept preview — prepared for Cocktails Express</div>
+<nav>
+  <div class="wrap">
+    <a class="logo-mark" href="#top">Cocktails Express</a>
+    <div class="nav-links" id="navLinks"><a href="#menu">Menu</a><a href="#drinks">Drinks</a><a href="#atmosphere">Atmosphere</a><a href="#visit">Hours</a><a href="#reserve">Reserve</a></div>
+    <a class="btn btn-primary nav-cta" href="tel:+19364996534">Reserve / order</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">&#9776;</button>
+  </div>
+</nav>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Frozen drinks to go · Conroe</span>
+      <h1>Daiquiris at the <span class="hl">window.</span></h1>
+      <p class="lead">Cocktails Express at 4206 N Frazier St in Conroe pours frozen drinks to go. The public description names hundreds of flavors, plus margaritas, mudslides and a drive-through.</p>
+      <div class="hero-ctas"><a class="btn btn-primary" href="tel:+19364996534">Call (936) 499-6534</a><a class="btn btn-ghost" href="tel:+19364996534">Reserve / order</a></div>
+      <div class="badges"><span class="badge"><i></i>Drive-through</span><span class="badge"><i></i>4206 N Frazier St</span><span class="badge"><i></i>(936) 499-6534</span></div>
+    </div>
+    <div class="stage" aria-hidden="true"><div class="stage-bg"></div><svg viewBox="0 0 400 400"><path d="M145 150h110l-14 150a20 20 0 0 1-20 16h-42a20 20 0 0 1-20-16z" fill="var(--a1)"/>
+      <ellipse cx="200" cy="150" rx="62" ry="22" fill="var(--a2)"/>
+      <path d="M168 118c8-28 56-28 64 0" fill="none" stroke="var(--a2)" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="250" cy="168" r="16" fill="none" stroke="var(--a2)" stroke-width="6"/></svg><span class="stage-kicker">Drive-thru daiquiris</span></div>
+  </div>
+</header>
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Menu</span><h2>What they say they pour.</h2><p>This is a drink stand more than a dining room. Food plates were not part of the sources used here.</p></div>
+    <div class="cards"><article class="card reveal"><h3>Frozen daiquiris</h3><p>The Yelp description says frozen daiquiris to go.</p></article><article class="card reveal"><h3>Margaritas</h3><p>Named in that same description, with strawberry daiquiris.</p></article><article class="card reveal"><h3>Mudslides</h3><p>Named alongside Long Island tea and strawberry daiquiris.</p></article><article class="card reveal"><h3>Dirty sodas</h3><p>Their October 2026 posts tell people to order dirty sodas.</p></article><article class="card reveal"><h3>Iced lattes</h3><p>Named in an October 4, 2026 post with daiquiris and dirty sodas.</p></article><article class="card reveal"><h3>Jello and pudding shots</h3><p>A restaurant listing&#x27;s favorites and description name jello shots and pudding shots.</p></article></div>
+    <p class="fine">A drink-of-the-week post (Sanderson Sister: razz, cherry, mango) was dated October 14, 2026. It is not shown as a permanent menu item. Ask what the week’s flavor is.</p>
+  </div>
+</section>
+<section id="drinks" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">The bar</span><h2>The window.</h2><p>Regular and large sizes are mentioned in listings. Prices were not copied.</p></div>
+    <div class="cards"><article class="card altc reveal"><h3>Hundreds of flavors</h3><p>The business description says there are hundreds of flavors to choose from.</p></article><article class="card altc reveal"><h3>Drive-through</h3><p>Listed as a drive-thru bar. A small porch with seating is also described.</p></article><article class="card altc reveal"><h3>Two shops</h3><p>Posts mention a Huntsville location as well as this Conroe address. This page is only the Conroe shop.</p></article></div>
+    
+  </div>
+</section>
+<section id="atmosphere">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Atmosphere</span><h2>A drive-through, not a dining room.</h2>
+      <div style="color:var(--muted);margin-top:12px"><p>Cocktails Express sits on North Frazier Street in Conroe. Listings describe a drive-through for frozen adult drinks, with a small porch if you want to stay a minute.</p><p>Their posts also talk about dirty sodas and iced coffee drinks, so the window is not only alcohol.</p></div>
+    </div>
+    <div class="gallery"><figure class="plate tall p0"><div class="wash"></div><figcaption class="cap"><b>To go</b><span>Frozen drinks through the window on N Frazier.</span></figcaption></figure><figure class="plate p1"><div class="wash"></div><figcaption class="cap"><b>A porch</b><span>Listings mention a small porch with seating.</span></figcaption></figure><figure class="plate p2"><div class="wash"></div><figcaption class="cap"><b>Conroe hours</b><span>Afternoons and evenings. Sunday close time differs by listing.</span></figcaption></figure></div>
+    <p class="fine">Illustrations on this page are original graphics for the preview, not photos of the business.</p>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Why come by</span><h2>What we can say for sure.</h2></div>
+    <div class="cards"><article class="card reveal"><h3>Built for to-go cups</h3><p>Drive-through frozen daiquiris are the published description.</p></article><article class="card reveal"><h3>More than one family of drinks</h3><p>Daiquiris, margaritas, mudslides, dirty sodas and iced lattes are all named.</p></article><article class="card reveal"><h3>Call the Conroe window</h3><p>(936) 499-6534.</p></article></div>
+  </div>
+</section>
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">A visit</span><h2>From the page to the table.</h2></div>
+    <div class="steps"><div class="step reveal"><h3>Look it over</h3><p>Highlights here are names and details that showed up in a public listing or the business&#x27;s own posts.</p></div><div class="step reveal"><h3>Call</h3><p>Call (936) 499-6534 and ask for the flavor.</p></div><div class="step reveal"><h3>Come by</h3><p>4206 N Frazier St, Conroe. Drive-through.</p></div><div class="step reveal"><h3>Ask what&#x27;s on</h3><p>Ask about today&#x27;s specials. Menus move.</p></div></div>
+  </div>
+</section>
+<section id="visit" class="alt">
+  <div class="wrap visit-grid">
+    <div>
+      <span class="eyebrow">Find us</span>
+      <h2>Hours and location</h2>
+      <p class="addr">4206 N Frazier St, Conroe, TX 77303</p>
+      <p><a href="tel:+19364996534">(936) 499-6534</a></p>
+      <table class="hours"><tbody><tr><th scope='row'>Monday</th><td>1 PM – 9 PM</td></tr><tr><th scope='row'>Tuesday</th><td>1 PM – 9 PM</td></tr><tr><th scope='row'>Wednesday</th><td>1 PM – 9 PM</td></tr><tr><th scope='row'>Thursday</th><td>1 PM – 9 PM</td></tr><tr><th scope='row'>Friday</th><td>12 PM – 10 PM</td></tr><tr><th scope='row'>Saturday</th><td>12 PM – 10 PM</td></tr><tr><th scope='row'>Sunday</th><td>12 PM – 7 PM</td></tr></tbody></table><p class="fine">Monday–Saturday hours agree across Restaurantji and Yelp. Sunday is 7 p.m. on Restaurantji and 8 p.m. on Yelp. Call if you are coming late on Sunday.</p>
+    </div>
+    <div><iframe class="map" title="Map showing Cocktails Express" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-95.48839%2C30.35720%2C-95.46439%2C30.37320&amp;layer=mapnik&amp;marker=30.36520%2C-95.47639"></iframe><p class="fine"><a href="https://www.openstreetmap.org/?mlat=30.36520&amp;mlon=-95.47639#map=17/30.36520/-95.47639">Open the map</a></p></div>
+  </div>
+</section>
+<section id="reserve">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow">Reserve / order</span>
+      <h2>Call to reserve or order.</h2>
+      <p class="lead">Order by phone. This form does not send a request.</p>
+      <a class="ci" href="tel:+19364996534"><span>(936) 499-6534<small>Call</small></span></a><a class="ci" href="https://www.facebook.com/cocktailsexpress1"><span>Facebook<small>Public page</small></span></a>
+    </div>
+    <form id="reserveForm">
+      <div id="formFields" style="display:grid;gap:14px">
+        <div class="row2"><label class="f">Name<input name="name" required placeholder="Your name" autocomplete="name"></label>
+        <label class="f">Phone<input name="phone" type="tel" placeholder="(936) 499-6534" autocomplete="tel"></label></div>
+        <div class="row2"><label class="f">Party size<select name="party"><option>1</option><option>2</option><option>3–4</option><option>5–8</option><option>9 or more</option><option>Ordering, not a table</option></select></label>
+        <label class="f">Day<input name="day" type="text" placeholder="A day that works"></label></div>
+        <label class="f">Note<textarea name="note" rows="4" placeholder="Ask about today's specials"></textarea></label>
+        <button class="btn btn-primary" type="submit">Note an order</button>
+        <p class="fine">Demo form. Nothing is sent, and no reservation is made.</p>
+      </div>
+      <div class="thanks" id="thanks"><h3>Noted on this page only.</h3><p>Nothing was sent. Call (936) 499-6534 to reserve or order.</p></div>
+    </form>
+  </div>
+</section>
+<footer><div class="wrap"><span>Cocktails Express · Conroe</span><span>Demo site prepared by Lake Houston Web Co. Not an official site.</span></div></footer>
+<div class="callbar"><a class="btn btn-primary" href="tel:+19364996534">Call</a><a class="btn btn-ghost" href="tel:+19364996534">Reserve / order</a></div>
+<script>
+document.getElementById('burger').onclick=function(){document.getElementById('navLinks').classList.toggle('open')};
+document.querySelectorAll('#navLinks a').forEach(function(a){a.onclick=function(){document.getElementById('navLinks').classList.remove('open')}});
+document.getElementById('reserveForm').onsubmit=function(ev){ev.preventDefault();document.getElementById('formFields').style.display='none';document.getElementById('thanks').style.display='block';return false};
+(function(){
+  var bar=document.querySelector('.callbar'), hero=document.querySelector('.hero');
+  if(!bar||!hero) return;
+  function sync(){
+    var narrow=window.matchMedia('(max-width:600px)').matches;
+    var past=hero.getBoundingClientRect().bottom<72;
+    bar.classList.toggle('show', narrow&&past);
+  }
+  addEventListener('scroll', sync, {passive:true});
+  addEventListener('resize', sync);
+  sync();
+})();
+</script>
+</body>
+</html>

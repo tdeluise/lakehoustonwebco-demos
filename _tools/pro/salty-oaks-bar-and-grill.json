@@ -1,0 +1,126 @@
+{
+  "slug": "salty-oaks-bar-and-grill",
+  "layout": "restaurant",
+  "name": "Salty Oaks Bar & Grill",
+  "logo": "Salty Oaks",
+  "city": "Bay City",
+  "st": "TX",
+  "phone": "(979) 429-3114",
+  "address": "22030 FM 457, Bay City, TX 77414",
+  "lat": 28.839171,
+  "lon": -95.6642021,
+  "font": "newsreader",
+  "visual": "oak",
+  "brand": {
+    "mode": "dark",
+    "bg": "#0c1418",
+    "a1": "#2dd4bf",
+    "a2": "#f2d2a2"
+  },
+  "cuisine": "Bar & grill",
+  "eyebrow": "Bar & grill · Bay City",
+  "h1": "A bar and grill on *FM 457.*",
+  "lead": "Salty Oaks Bar & Grill holds a mixed-beverage permit at 22030 FM 457 in Bay City. The phone is (979) 429-3114. Weekly hours on public pages do not agree, so this preview does not print a grid.",
+  "badges": [
+    "22030 FM 457",
+    "Mixed-beverage permit",
+    "(979) 429-3114"
+  ],
+  "menu_title": "Ask the kitchen.",
+  "menu_intro": "A menu was not found. A listing tags pizza among favorites. That is a tag, not a menu, so pizza is not listed as a confirmed plate.",
+  "menu": [
+    {
+      "title": "Bar and grill",
+      "text": "The permit is in the name Salty Oaks Bar & Grill LLC."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "No plate list was confirmed."
+    },
+    {
+      "title": "A bite with the drink",
+      "text": "A public comment mentions food with a drink. It is not treated as the menu."
+    }
+  ],
+  "drinks_title": "A full bar permit.",
+  "drinks_intro": "The permit allows on-premises alcohol sales. A beer, wine or cocktail list was not copied.",
+  "drinks": [
+    {
+      "title": "Mixed-beverage permit",
+      "text": "Active permit at 22030 FM 457 Hwy, held by Salty Oaks Bar & Grill LLC, expiring October 1, 2028."
+    },
+    {
+      "title": "Ask what's cold",
+      "text": "No draft list was public."
+    },
+    {
+      "title": "Call",
+      "text": "(979) 429-3114."
+    }
+  ],
+  "about": [
+    "Salty Oaks is on FM 457 in Bay City. Listings call it a bar, and the state permit uses Bar & Grill.",
+    "The oak leaf on this page is an illustration."
+  ],
+  "atmosphere_title": "FM 457, Bay City.",
+  "gallery": [
+    {
+      "title": "22030 FM 457",
+      "text": "Bay City, TX 77414."
+    },
+    {
+      "title": "Bar and grill",
+      "text": "That is the name on the permit."
+    },
+    {
+      "title": "Call for hours",
+      "text": "Two public grids do not match."
+    }
+  ],
+  "why": [
+    {
+      "title": "Address and phone agree",
+      "text": "22030 FM 457 and (979) 429-3114 show up together."
+    },
+    {
+      "title": "A real permit",
+      "text": "Mixed-beverage permit is active."
+    },
+    {
+      "title": "Hours left off on purpose",
+      "text": "Printing one grid would hide the other."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing, a news story, or a delivery menu."
+    },
+    {
+      "title": "Call",
+      "text": "Call (979) 429-3114 and ask if the doors are open."
+    },
+    {
+      "title": "Come by",
+      "text": "22030 FM 457, Bay City."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "Hours are not printed. Restaurantji shows closed Monday, Tuesday 5–9 p.m., Wednesday–Friday 5 p.m.–midnight, Saturday 5 p.m.–1 a.m., Sunday 3–9 p.m. Another directory shows Tuesday closed and Wednesday opening at 11 a.m. Call.",
+  "contact_text": "Call to ask about a table. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, one hours grid: https://www.restaurantji.com/tx/bay-city/salty-oaks-bar-/",
+    "Same hours: https://texas.twupro.com/bay-city/salty-oaks-bar/",
+    "Conflicting hours: https://usarestaurants.info/explore/united-states/texas/matagorda-county/bay-city/salty-oaks-bar-grill-979-429-3114.htm",
+    "Permit MB, Salty Oaks Bar & Grill LLC: https://licensecheck.best/license/tx/200207214"
+  ],
+  "conflicts": [
+    "Hours conflict, so no table is shown.",
+    "A site named salty-oaks.com appears on a bar directory and was not verified, so it is not linked.",
+    "Pizza is only a favorites tag and is not listed as a menu item."
+  ]
+}

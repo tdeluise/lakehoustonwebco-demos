@@ -1,0 +1,16 @@
+Cocktails Express — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, hours, drive-thru, flavors named in the business description: https://www.yelp.com/biz/cocktail-express-conroe
+- Hours cross-check and pudding shots, porch: https://www.restaurantji.com/tx/conroe/cocktails-express-/
+- Dirty sodas, iced lattes, Huntsville location, drink-of-the-week post: https://www.bars10.com/US/Conroe/834802756533784/Cocktails-Express
+- Facebook: https://www.facebook.com/cocktailsexpress1
+
+Conflicts / left off the page:
+- Sunday close is 7 p.m. on Restaurantji and 8 p.m. on Yelp. The table shows 7 p.m. with a note.
+- bars10 lists Tuesday opening at 1 a.m., which conflicts with every other source and was not used.
+- A wheree.com menu page reads like generated copy and was not used for dish claims.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

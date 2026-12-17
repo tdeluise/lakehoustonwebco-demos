@@ -1,0 +1,171 @@
+{
+  "slug": "cocktails-express",
+  "layout": "restaurant",
+  "name": "Cocktails Express",
+  "logo": "Cocktails Express",
+  "city": "Conroe",
+  "st": "TX",
+  "phone": "(936) 499-6534",
+  "address": "4206 N Frazier St, Conroe, TX 77303",
+  "lat": 30.365197,
+  "lon": -95.4763942,
+  "fb": "https://www.facebook.com/cocktailsexpress1",
+  "font": "righteous",
+  "visual": "daiquiri",
+  "brand": {
+    "mode": "dark",
+    "bg": "#1a0b14",
+    "a1": "#ff4d8d",
+    "a2": "#d6f54a"
+  },
+  "cuisine": "Drive-thru daiquiris",
+  "eyebrow": "Frozen drinks to go · Conroe",
+  "h1": "Daiquiris at the *window.*",
+  "lead": "Cocktails Express at 4206 N Frazier St in Conroe pours frozen drinks to go. The public description names hundreds of flavors, plus margaritas, mudslides and a drive-through.",
+  "badges": [
+    "Drive-through",
+    "4206 N Frazier St",
+    "(936) 499-6534"
+  ],
+  "menu_title": "What they say they pour.",
+  "menu_intro": "This is a drink stand more than a dining room. Food plates were not part of the sources used here.",
+  "menu": [
+    {
+      "title": "Frozen daiquiris",
+      "text": "The Yelp description says frozen daiquiris to go."
+    },
+    {
+      "title": "Margaritas",
+      "text": "Named in that same description, with strawberry daiquiris."
+    },
+    {
+      "title": "Mudslides",
+      "text": "Named alongside Long Island tea and strawberry daiquiris."
+    },
+    {
+      "title": "Dirty sodas",
+      "text": "Their October 2026 posts tell people to order dirty sodas."
+    },
+    {
+      "title": "Iced lattes",
+      "text": "Named in an October 4, 2026 post with daiquiris and dirty sodas."
+    },
+    {
+      "title": "Jello and pudding shots",
+      "text": "A restaurant listing's favorites and description name jello shots and pudding shots."
+    }
+  ],
+  "menu_note": "A drink-of-the-week post (Sanderson Sister: razz, cherry, mango) was dated October 14, 2026. It is not shown as a permanent menu item. Ask what the week’s flavor is.",
+  "drinks_title": "The window.",
+  "drinks_intro": "Regular and large sizes are mentioned in listings. Prices were not copied.",
+  "drinks": [
+    {
+      "title": "Hundreds of flavors",
+      "text": "The business description says there are hundreds of flavors to choose from."
+    },
+    {
+      "title": "Drive-through",
+      "text": "Listed as a drive-thru bar. A small porch with seating is also described."
+    },
+    {
+      "title": "Two shops",
+      "text": "Posts mention a Huntsville location as well as this Conroe address. This page is only the Conroe shop."
+    }
+  ],
+  "about": [
+    "Cocktails Express sits on North Frazier Street in Conroe. Listings describe a drive-through for frozen adult drinks, with a small porch if you want to stay a minute.",
+    "Their posts also talk about dirty sodas and iced coffee drinks, so the window is not only alcohol."
+  ],
+  "atmosphere_title": "A drive-through, not a dining room.",
+  "gallery": [
+    {
+      "title": "To go",
+      "text": "Frozen drinks through the window on N Frazier."
+    },
+    {
+      "title": "A porch",
+      "text": "Listings mention a small porch with seating."
+    },
+    {
+      "title": "Conroe hours",
+      "text": "Afternoons and evenings. Sunday close time differs by listing."
+    }
+  ],
+  "why": [
+    {
+      "title": "Built for to-go cups",
+      "text": "Drive-through frozen daiquiris are the published description."
+    },
+    {
+      "title": "More than one family of drinks",
+      "text": "Daiquiris, margaritas, mudslides, dirty sodas and iced lattes are all named."
+    },
+    {
+      "title": "Call the Conroe window",
+      "text": "(936) 499-6534."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details that showed up in a public listing or the business's own posts."
+    },
+    {
+      "title": "Call",
+      "text": "Call (936) 499-6534 and ask for the flavor."
+    },
+    {
+      "title": "Come by",
+      "text": "4206 N Frazier St, Conroe. Drive-through."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "1 PM – 9 PM"
+    ],
+    [
+      "Tuesday",
+      "1 PM – 9 PM"
+    ],
+    [
+      "Wednesday",
+      "1 PM – 9 PM"
+    ],
+    [
+      "Thursday",
+      "1 PM – 9 PM"
+    ],
+    [
+      "Friday",
+      "12 PM – 10 PM"
+    ],
+    [
+      "Saturday",
+      "12 PM – 10 PM"
+    ],
+    [
+      "Sunday",
+      "12 PM – 7 PM"
+    ]
+  ],
+  "hours_note": "Monday–Saturday hours agree across Restaurantji and Yelp. Sunday is 7 p.m. on Restaurantji and 8 p.m. on Yelp. Call if you are coming late on Sunday.",
+  "contact_text": "Order by phone. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address, phone, hours, drive-thru, flavors named in the business description: https://www.yelp.com/biz/cocktail-express-conroe",
+    "Hours cross-check and pudding shots, porch: https://www.restaurantji.com/tx/conroe/cocktails-express-/",
+    "Dirty sodas, iced lattes, Huntsville location, drink-of-the-week post: https://www.bars10.com/US/Conroe/834802756533784/Cocktails-Express",
+    "Facebook: https://www.facebook.com/cocktailsexpress1"
+  ],
+  "conflicts": [
+    "Sunday close is 7 p.m. on Restaurantji and 8 p.m. on Yelp. The table shows 7 p.m. with a note.",
+    "bars10 lists Tuesday opening at 1 a.m., which conflicts with every other source and was not used.",
+    "A wheree.com menu page reads like generated copy and was not used for dish claims."
+  ]
+}

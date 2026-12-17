@@ -1,0 +1,15 @@
+Padre's Cocina — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address, phone, hours: https://www.zmenu.com/padres-cocina-restaurant-dallas-75237-online-menu/
+- Menu sections and plate notes: https://www.doordash.com/store/padres-cocina-restaurant-dallas-51814737/
+- Aguas frescas and beverages sections, address: https://www.ubereats.com/store/padres-cocina-restaurant/MZqT0ZpQRAiCaXu3NGyyZQ
+- Tex-Mex category and address: https://maps.apple.com/place?place-id=ICF4E3EA96ED0974A
+
+Conflicts / left off the page:
+- Apple Maps does not show the later Friday and Saturday close. Noted under the table.
+- Delivery prices (including a seafood combo and a sirloin) were not printed.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

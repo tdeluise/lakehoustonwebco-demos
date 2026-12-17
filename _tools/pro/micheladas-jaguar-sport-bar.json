@@ -1,0 +1,152 @@
+{
+  "slug": "micheladas-jaguar-sport-bar",
+  "layout": "restaurant",
+  "name": "Micheladas Jaguar Sport Bar",
+  "logo": "Jaguar",
+  "city": "Houston",
+  "st": "TX",
+  "phone": "(281) 507-0818",
+  "address": "111 Memory Ln, Houston, TX 77037",
+  "lat": 29.9044326,
+  "lon": -95.4015865,
+  "font": "archivo",
+  "visual": "spots",
+  "brand": {
+    "mode": "dark",
+    "bg": "#10110c",
+    "a1": "#e6b325",
+    "a2": "#3d8c40"
+  },
+  "cuisine": "Michelada sports bar",
+  "eyebrow": "Sports bar · Airline · Houston",
+  "h1": "Micheladas and the *game.*",
+  "lead": "Micheladas Jaguar Sport Bar is a sports bar at 111 Memory Ln in Houston. The phone on the listings is (281) 507-0818. A plate-by-plate menu was not published on the pages we checked.",
+  "badges": [
+    "111 Memory Ln",
+    "Sports bar",
+    "(281) 507-0818"
+  ],
+  "menu_title": "Ask the bar.",
+  "menu_intro": "No food menu was found. The name says micheladas, and the category is a sports bar.",
+  "menu": [
+    {
+      "title": "Ask about today's specials",
+      "text": "No food list was public."
+    },
+    {
+      "title": "Sports bar",
+      "text": "That is the published category, with a bar category on the same listings."
+    },
+    {
+      "title": "Late hours",
+      "text": "Listings that agree run past midnight. See the hours table."
+    }
+  ],
+  "drinks_title": "Micheladas, by the name.",
+  "drinks_intro": "Flavors and garnishes were not itemized. Ask at the bar.",
+  "drinks": [
+    {
+      "title": "Micheladas",
+      "text": "In the business name. A flavor list was not posted."
+    },
+    {
+      "title": "The bar",
+      "text": "Listed as a bar and a sports bar."
+    },
+    {
+      "title": "Call",
+      "text": "(281) 507-0818."
+    }
+  ],
+  "about": [
+    "The public name on the phone number we were given is Micheladas Jaguar Sport Bar, at 111 Memory Lane in the Airline area of Houston.",
+    "The spots on this page are a graphic, not a team logo and not a photo of the room."
+  ],
+  "atmosphere_title": "A sports bar on Memory Lane.",
+  "gallery": [
+    {
+      "title": "111 Memory Ln",
+      "text": "Houston, TX 77037."
+    },
+    {
+      "title": "Open late",
+      "text": "Listings run to 2 a.m."
+    },
+    {
+      "title": "Sunday starts at noon",
+      "text": "Monday through Saturday open at 11 a.m. on the listings that agree."
+    }
+  ],
+  "why": [
+    {
+      "title": "Micheladas in the name",
+      "text": "A sports bar built around that drink, as far as the public name goes."
+    },
+    {
+      "title": "Hours that match",
+      "text": "Waze and Restaurantji print the same weekly grid."
+    },
+    {
+      "title": "One phone",
+      "text": "(281) 507-0818."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (281) 507-0818 to ask what's pouring."
+    },
+    {
+      "title": "Come by",
+      "text": "111 Memory Ln, Houston."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours": [
+    [
+      "Monday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Tuesday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Wednesday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Thursday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Friday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Saturday",
+      "11 AM – 2 AM"
+    ],
+    [
+      "Sunday",
+      "12 PM – 2 AM"
+    ]
+  ],
+  "hours_note": "Hours match Waze and Restaurantji, updated on Restaurantji October 20, 2026.",
+  "contact_text": "Reserve or order by phone. This form does not send a request.",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Name, address, phone, hours: https://www.restaurantji.com/tx/houston/micheladas-jaguar-sport-bar-/ and https://www.waze.com/live-map/directions/us/tx/houston/micheladas-jaguar-sport-bar?to=place.ChIJU_ErHXnJQIYRPDxxR_xLiEQ"
+  ],
+  "conflicts": [
+    "The outreach name Michelada Sport Bar El Jaguar 2 was not the name on these listings. The page uses Micheladas Jaguar Sport Bar, which is the name attached to this phone and address.",
+    "No menu, prices or reviews are shown."
+  ]
+}

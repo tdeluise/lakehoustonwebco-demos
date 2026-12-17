@@ -1,0 +1,12 @@
+Micheladas Jaguar Sport Bar — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Name, address, phone, hours: https://www.restaurantji.com/tx/houston/micheladas-jaguar-sport-bar-/ and https://www.waze.com/live-map/directions/us/tx/houston/micheladas-jaguar-sport-bar?to=place.ChIJU_ErHXnJQIYRPDxxR_xLiEQ
+
+Conflicts / left off the page:
+- The outreach name Michelada Sport Bar El Jaguar 2 was not the name on these listings. The page uses Micheladas Jaguar Sport Bar, which is the name attached to this phone and address.
+- No menu, prices or reviews are shown.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

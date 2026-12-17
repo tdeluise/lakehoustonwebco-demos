@@ -1,0 +1,15 @@
+Mariscos La Perla — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Address 2817 W Davis, phone, hours, seafood restaurant: https://texas.twupro.com/dallas/mariscos-la-perla/ and https://restaurantjump.com/mariscos-la-perla-75211/
+- Menu item names and descriptions: https://www.zingmyorder.com/restaurants/mariscos-la-perla-2817-w-davis-st-dallas-tx-75211-usa
+- Family owned since 2006, and the 2821 address: https://maps.apple.com/place?place-id=ID3A2B785612D8730
+- Facebook https://www.facebook.com/laperla.restaurants.5 and Instagram https://www.instagram.com/mariscoslaperla2817/
+
+Conflicts / left off the page:
+- Street number 2817 vs 2821. Page uses 2817 and says so.
+- Menu prices on the Zing page were attached to a repeated 'Macaroni and Cheese' label and were not used.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

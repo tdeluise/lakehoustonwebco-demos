@@ -1,0 +1,14 @@
+Legends Bar & Patio — demo prepared by Lake Houston Web Co, Nov 29, 2026.
+
+Facts used on this page and where they came from:
+- Legends Social Club name, address, phone, hours: https://www.restaurantji.com/tx/marshall/legends-social-club-/
+- Hours cross-check: https://www.zmenu.com/legends-social-club-marshall-online-menu/
+- Legends Bar & Patio name, double-decker, music downstairs, outdoor patio: https://www.restaurants10.com/US/Marshall/271496306766970/Legends-Bar-%26-Patio
+
+Conflicts / left off the page:
+- Thursday lunch and a 'open weekdays for lunch' line conflict with the 4 p.m. open. Lunch is not shown as a fact.
+- No drink prices or a band calendar.
+
+Hero, atmosphere panels and icons are CSS/SVG illustrations, not photos of this business.
+No reviews, ratings, prices, hours or owner names were invented.
+The reserve form does not submit anywhere.

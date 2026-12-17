@@ -1,0 +1,129 @@
+{
+  "slug": "fibonacci-room",
+  "layout": "restaurant",
+  "name": "Fibonacci Room",
+  "logo": "Fibonacci",
+  "city": "Houston",
+  "st": "TX",
+  "phone": "",
+  "address": "1417 Westheimer Rd, Suite A, Houston, TX 77006",
+  "lat": 29.7427425,
+  "lon": -95.3967786,
+  "ig": "https://www.instagram.com/fibonacci.room/",
+  "font": "cinzel",
+  "visual": "spiral",
+  "brand": {
+    "mode": "dark",
+    "bg": "#100e0c",
+    "a1": "#d4b483",
+    "a2": "#f4e4c4"
+  },
+  "cuisine": "Bar & lounge",
+  "eyebrow": "Montrose · Bar & lounge",
+  "h1": "A new room on *Westheimer.*",
+  "lead": "Fibonacci Room is on file as a bar at 1417 Westheimer Rd, Suite A, in Montrose. A public menu, hours and phone number were not posted on the pages checked for this preview.",
+  "badges": [
+    "1417 Westheimer Rd, Suite A",
+    "Montrose",
+    "Mixed-beverage permit on file"
+  ],
+  "menu_title": "Nothing posted yet.",
+  "menu_intro": "No menu was published on the Instagram profile or the permit records we checked. These cards do not invent drinks.",
+  "menu": [
+    {
+      "title": "The list",
+      "text": "Ask about today's specials once the room is pouring. Nothing was posted publicly."
+    },
+    {
+      "title": "Permit on file",
+      "text": "Texas issued a mixed-beverage permit to Fibonacci Room LLC on October 5, 2026."
+    },
+    {
+      "title": "Follow along",
+      "text": "The public Instagram is @fibonacci.room. The bio and posts did not list a menu when this page was built."
+    }
+  ],
+  "menu_note": "An unverified listing puts the pin at 1425 Westheimer. The permit address used here is 1417 Westheimer Rd, Suite A.",
+  "drinks_title": "The bar, on paper.",
+  "drinks_intro": "A mixed-beverage permit covers on-premises alcohol sales. It is not a drink list.",
+  "drinks": [
+    {
+      "title": "Ask what's poured",
+      "text": "No cocktail list was public."
+    },
+    {
+      "title": "No phone listed",
+      "text": "We did not find a public phone number. Instagram is the contact we found."
+    },
+    {
+      "title": "Suite A",
+      "text": "The permit and a sales-tax note both name Suite A at 1417 Westheimer."
+    }
+  ],
+  "about": [
+    "Public records place Fibonacci Room at the Montrose address most recently home to Roswell's Saloon, which has closed. This preview does not describe a finished dining room, because photos of the new space were not posted.",
+    "The spiral on this page is a graphic for the name. It is not a logo from the business."
+  ],
+  "atmosphere_title": "Montrose, on the permit.",
+  "gallery": [
+    {
+      "title": "Westheimer",
+      "text": "Suite A at 1417 Westheimer Rd, Houston 77006."
+    },
+    {
+      "title": "A bar permit",
+      "text": "Mixed-beverage permit, issued October 5, 2026, active through October 4, 2028."
+    },
+    {
+      "title": "Instagram",
+      "text": "@fibonacci.room is the public profile. No hours were in the posts we could see."
+    }
+  ],
+  "why_title": "Only what is on the record.",
+  "why": [
+    {
+      "title": "Named on the permit",
+      "text": "Fibonacci Room LLC holds the mixed-beverage permit at this address."
+    },
+    {
+      "title": "Montrose",
+      "text": "1417 Westheimer Rd is in Montrose, Houston."
+    },
+    {
+      "title": "Call it a preview",
+      "text": "Hours, a phone and a menu were not public, so this page does not guess them."
+    }
+  ],
+  "steps_title": "Until a phone is posted.",
+  "steps": [
+    {
+      "title": "Check the profile",
+      "text": "instagram.com/fibonacci.room is the public page we found."
+    },
+    {
+      "title": "Don't trust a guessed menu",
+      "text": "If it is not posted, it is not on this preview."
+    },
+    {
+      "title": "Use the permit address",
+      "text": "1417 Westheimer Rd, Suite A, Houston, TX 77006."
+    },
+    {
+      "title": "Ask in person",
+      "text": "Hours were not published. Confirm the room is open before you make a trip."
+    }
+  ],
+  "contact_title": "No public phone yet.",
+  "contact_text": "This preview cannot dial a number that was not published. The note form does not send anything.",
+  "submit_label": "Leave a note on this page",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "Address Suite A, bar classification, Instagram: Houston Architecture forum post citing a sales-tax permit and https://www.instagram.com/fibonacci.room/ (forum thread https://houstonarchitecture.com/topic/15809-westheimer-montrose-center-at-1417-westheimer-rd/page/2/)",
+    "Mixed-beverage permit MB, holder Fibonacci Room LLC, 1417 Westheimer Rd, Houston 77006, issued Oct 5, 2026, expires Oct 4, 2028: https://licensecheck.best/license/tx/200209450 (TABC open data)",
+    "Same address and permit story: https://newzino.com/story/houston-fibonacci-room-1417-westheimer-rd-opening"
+  ],
+  "conflicts": [
+    "Untappd lists an unverified pin at 1425 Westheimer Rd and categories Cocktail Bar, Coffee Shop, Lounge, with no menu: https://untappd.com/v/fibonacci-room/14372274 — this page uses the TABC address, 1417 Suite A, and does not claim a coffee shop.",
+    "No hours, phone, prices, reviews or owner names are shown."
+  ]
+}

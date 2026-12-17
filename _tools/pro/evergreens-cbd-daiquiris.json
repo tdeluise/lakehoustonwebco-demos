@@ -1,0 +1,126 @@
+{
+  "slug": "evergreens-cbd-daiquiris",
+  "layout": "restaurant",
+  "name": "Evergreens CBD Daiquiris To Go",
+  "logo": "Evergreens",
+  "city": "Baytown",
+  "st": "TX",
+  "phone": "(936) 681-4252",
+  "address": "3911 Massey Tompkins Rd, Suite 170, Baytown, TX 77521",
+  "lat": 29.7680045,
+  "lon": -94.9210352,
+  "font": "outfit",
+  "visual": "frond",
+  "brand": {
+    "mode": "dark",
+    "bg": "#07140f",
+    "a1": "#34d399",
+    "a2": "#d9f99d"
+  },
+  "cuisine": "Daiquiris to go",
+  "eyebrow": "Daiquiris to go · Baytown",
+  "h1": "Daiquiris to go on *Massey Tompkins.*",
+  "lead": "A public notice gives the doing-business-as name Evergreen CBD/Daiquiri to Go at 3911 Massey Tompkins Rd, Suite 170, in Baytown. The phone we were given is (936) 681-4252. A flavor menu and confirmed open hours were not found.",
+  "badges": [
+    "Suite 170",
+    "Baytown",
+    "(936) 681-4252"
+  ],
+  "menu_title": "No flavor list posted.",
+  "menu_intro": "The name says daiquiris to go. Flavors, sizes and CBD products were not copied from a menu, because we did not find one.",
+  "menu": [
+    {
+      "title": "Daiquiris to go",
+      "text": "That is the published trade name. Ask what is blended."
+    },
+    {
+      "title": "Ask about today's specials",
+      "text": "No specials were posted on the pages we checked."
+    },
+    {
+      "title": "Call before you go",
+      "text": "A permit application is not the same thing as an open window."
+    }
+  ],
+  "drinks_title": "Beer and wine, only if the permit is approved.",
+  "drinks_intro": "The notice is an application for a wine-and-malt retailer's permit. This page does not say the permit was granted.",
+  "drinks": [
+    {
+      "title": "Application, not a menu",
+      "text": "October 2026 notice: a wine-and-malt retailer's permit application for this suite."
+    },
+    {
+      "title": "Ask what's legal to sell",
+      "text": "One tracker still listed the application as pending. Do not assume alcohol is for sale."
+    },
+    {
+      "title": "Call",
+      "text": "(936) 681-4252."
+    }
+  ],
+  "about": [
+    "The notice names Strategize Pro LLC doing business as Evergreen CBD/Daiquiri to Go at Suite 170. Personal names on that notice are not repeated on this page.",
+    "A place listing with this phone shows a smoke shop / daiquiris-to-go at 3911 Massey Tompkins Rd and a 10 a.m.–10 p.m. day. Because the permit status is unclear, those hours are not printed as the schedule."
+  ],
+  "atmosphere_title": "A to-go window, if it is open.",
+  "gallery": [
+    {
+      "title": "Suite 170",
+      "text": "3911 Massey Tompkins Rd, Baytown, TX 77521."
+    },
+    {
+      "title": "To go",
+      "text": "The trade name is daiquiris to go, not a dining room."
+    },
+    {
+      "title": "Call first",
+      "text": "We could not confirm the shop is open."
+    }
+  ],
+  "why": [
+    {
+      "title": "The notice is public",
+      "text": "Suite, city and the daiquiri-to-go name are in an October 2026 notice."
+    },
+    {
+      "title": "The phone is published",
+      "text": "(936) 681-4252 is the number on a listing for this address."
+    },
+    {
+      "title": "No invented menu",
+      "text": "Flavors stay off the page until a menu is public."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look it over",
+      "text": "Highlights here are names and details from a public listing or the business's own page."
+    },
+    {
+      "title": "Call",
+      "text": "Call (936) 681-4252 and ask if the window is open."
+    },
+    {
+      "title": "Come by",
+      "text": "3911 Massey Tompkins Rd, Suite 170, Baytown."
+    },
+    {
+      "title": "Ask what's on",
+      "text": "Ask about today's specials. Menus move."
+    }
+  ],
+  "hours_note": "Hours are not printed. A listing shows 10 a.m.–10 p.m. daily for a similarly named shop at this address, but the permit status was not confirmed.",
+  "contact_text": "Call to order. This form does not send a request.",
+  "submit_label": "Note an order",
+  "built": "Nov 29, 2026",
+  "sources": [
+    "DBA, suite address, wine-and-malt application: https://www.noticeregistry.com/texas/notice/business-formation-baytown-963498",
+    "Phone and street address on a listing named Evergreen Dispensary / Daquiris to go: https://texas.twupro.com/baytown/evergreen-dispensary-daquiris-to-go/",
+    "Application described as still pending: https://www.boozereports.com/pending/PEND-BG200205722"
+  ],
+  "conflicts": [
+    "A license-issued tracker used a different Baytown street and was not trusted.",
+    "Daily 10 a.m.–10 p.m. hours from a single listing were not printed as fact.",
+    "Owner names on the notice are intentionally left off this page."
+  ]
+}
