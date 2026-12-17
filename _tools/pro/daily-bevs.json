@@ -1,0 +1,243 @@
+{
+  "slug": "daily-bevs",
+  "name": "Daily Bevs",
+  "short": "Daily Bevs",
+  "ind": "coffee",
+  "city": "College Station",
+  "font": "syne",
+  "scene": "blush",
+  "gallery": "blush",
+  "module": "menu",
+  "logo": [
+    "DAILY",
+    "Bevs"
+  ],
+  "brand": {
+    "a1": "#6f4e37",
+    "a2": "#e3a6b5",
+    "mode": "light",
+    "bg": "#fbf6f1"
+  },
+  "phone": "",
+  "ig": "dailybevstx",
+  "ig_url": "https://www.instagram.com/dailybevstx/",
+  "primary_href": "https://www.instagram.com/dailybevstx/",
+  "primary_txt": "Instagram",
+  "callbar_href": "https://www.instagram.com/dailybevstx/",
+  "callbar_txt": "Instagram for today's stop",
+  "eyebrow": "College Station · Coffee truck",
+  "h1": "A coffee truck that *moves.*",
+  "lead": "Daily Bevs is a College Station coffee truck. Around BCS says it is never in the same place. Her Campus TAMU named a Brown Butter Cinnamon Bun Latte and described coffee, matcha, and dirty sodas. No reliable public hours, phone, or Google rating were found.",
+  "meta": "Mobile coffee, matcha, and dirty sodas in College Station. Follow Instagram for today's stop.",
+  "badges": [
+    "Moves daily",
+    "Matcha & coffee",
+    "Instagram"
+  ],
+  "where": "Today's stop is on Instagram",
+  "area": "College Station · no fixed address published",
+  "svc_eyebrow": "The menu they have described",
+  "svc_title": "Drinks named in public.",
+  "svc_text": "Her Campus TAMU and a Seen Markets vendor card. No prices, and no full seasonal board.",
+  "services": [
+    [
+      "Brown Butter Cinnamon Bun Latte",
+      "Named in a Her Campus TAMU article.",
+      "coffee"
+    ],
+    [
+      "Coffee, hot and cold",
+      "Her Campus. Seen Markets also lists coffee.",
+      "coffee"
+    ],
+    [
+      "Matcha",
+      "Her Campus and Seen Markets.",
+      "drop"
+    ],
+    [
+      "Dirty sodas",
+      "Her Campus and Seen Markets.",
+      "drop"
+    ],
+    [
+      "Hot chocolate and cake pops",
+      "Seen Markets vendor listing.",
+      "cake"
+    ],
+    [
+      "Seasonal drops",
+      "Her Campus described seasonal launches. Other flavor names from those drops are not listed here.",
+      "star"
+    ]
+  ],
+  "menu_title": "Named, not guessed",
+  "menu_text": "If it is not on this list, it was not on the pages checked. Follow Instagram for what is pouring today.",
+  "menu": [
+    [
+      "Brown Butter Cinnamon Bun Latte",
+      "The drink the Her Campus writer ordered."
+    ],
+    [
+      "Matcha",
+      "Listed by Her Campus and Seen Markets."
+    ],
+    [
+      "Dirty sodas",
+      "Listed by both."
+    ],
+    [
+      "Hot chocolate",
+      "Seen Markets."
+    ],
+    [
+      "Cake pops",
+      "Seen Markets."
+    ],
+    [
+      "Seasonal lattes",
+      "Her Campus said they release new ones. Names beyond the cinnamon bun latte are not copied here."
+    ]
+  ],
+  "about_title": "Never the same curb",
+  "about": [
+    "Around BCS, April 30, 2026: a coffee truck that is never in the same place, serving coffee, dirty sodas, and matcha.",
+    "Her Campus TAMU described a line, a curated Instagram, hot and cold coffee, and a stop off Wellborn near the Lark and Aroma Cuisine. That Wellborn note is where the truck was parking when the article was written, not a permanent address.",
+    "No phone, hours, or Google rating is printed here. An unclaimed directory had contact details and was left unused because the listing itself said it might be incomplete."
+  ],
+  "facts": [
+    [
+      "pin",
+      "Location changes",
+      "See Instagram"
+    ],
+    [
+      "star",
+      "No Google rating used",
+      "None reliable enough to print"
+    ]
+  ],
+  "why_title": "Why followers chase it",
+  "why": [
+    [
+      "It moves",
+      "Around BCS: never in the same place."
+    ],
+    [
+      "A named latte",
+      "Brown Butter Cinnamon Bun Latte, from Her Campus TAMU."
+    ],
+    [
+      "More than coffee",
+      "Matcha, dirty sodas, hot chocolate, and cake pops are all on a public listing or in that article."
+    ],
+    [
+      "Instagram is the board",
+      "Her Campus pointed readers there. No owned website was found."
+    ]
+  ],
+  "gallery_title": "Cups, in blush and espresso.",
+  "gallery_text": "Illustrations. Not the truck's photos.",
+  "gallery_caps": [
+    "Three drinks, drawn|Not today's menu photo.",
+    "A pink cup|Illustration.",
+    "Coffee|They serve hot and cold coffee."
+  ],
+  "place": {
+    "heading": "Location",
+    "follow": "Follow us on Instagram for today's location.",
+    "intro": "No fixed address or hours were published on the pages checked. Her Campus described a Wellborn stop near the Lark and Aroma Cuisine as where the truck was parking then. Around BCS says that changes.",
+    "hours_note": "No hours are shown, because none were verified."
+  },
+  "chips_title": "What to follow",
+  "chips_h2": "College Station, wherever they posted.",
+  "chips": [
+    "Coffee",
+    "Matcha",
+    "Dirty sodas",
+    "Cake pops",
+    "Instagram @dailybevstx"
+  ],
+  "steps_eyebrow": "Find the truck",
+  "steps_nav": "Find them",
+  "steps_title": "Social first. Then the window.",
+  "steps": [
+    [
+      "Open Instagram",
+      "Follow us on Instagram for today's location. @dailybevstx."
+    ],
+    [
+      "Go to that stop",
+      "Do not use an old Wellborn note as the address."
+    ],
+    [
+      "Order what they posted",
+      "The named drinks above are the ones public pages have described."
+    ],
+    [
+      "No phone on this page",
+      "A reliable public number was not found."
+    ]
+  ],
+  "cta": "Find the truck",
+  "cta2": "See the drinks",
+  "contact_title": "Message them on Instagram.",
+  "contact_text": "There is no verified public phone or email on this page. The form stays on this demo and is not sent.",
+  "form_hint": "This note is not delivered. Use Instagram.",
+  "today_title": "Instagram",
+  "today_items": [
+    [
+      true,
+      "Instagram",
+      "@dailybevstx is the page Her Campus and Around BCS point to."
+    ],
+    [
+      false,
+      "No website of its own",
+      "No owned domain turned up."
+    ],
+    [
+      false,
+      "No fixed stop on a map",
+      "The truck moves. This page does not drop a pin."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Today's stop, stated honestly",
+      "Instagram, not a fake address."
+    ],
+    [
+      true,
+      "The drinks that were named",
+      "Including the cinnamon bun latte."
+    ],
+    [
+      true,
+      "No invented hours",
+      "The heading says Location, not Hours."
+    ],
+    [
+      true,
+      "A page that is not only a feed",
+      "The story and the list sit together."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. Around BCS and Her Campus point at Instagram.",
+  "domain_example": "dailybevs.com",
+  "src_short": "Around BCS, Her Campus TAMU, Seen Markets, and Instagram",
+  "sources": [
+    "Never in the same place; coffee, dirty sodas, matcha: https://around-bcs.com/bryan-college-station-coffee-shops-guide/ (April 30, 2026).",
+    "Also in the food-truck roundup as Daily Bev's: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).",
+    "Brown Butter Cinnamon Bun Latte, hot and cold coffee, matcha, dirty sodas, seasonal drops, a described Wellborn stop near the Lark and Aroma Cuisine: https://www.hercampus.com/school/tamu/daily-bevs-cstats-latest-obsession/",
+    "Coffee, dirty soda, matcha, hot chocolate, cake pops: https://seenmarkets.com/vendor/b8b724cc-0f34-4e97-a5cb-a3f2fd9cf010",
+    "Instagram: https://www.instagram.com/dailybevstx/",
+    "No phone, hours, or rating printed: the verified fact sheet rejected an unclaimed directory's contact details because that listing said it might be incomplete."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

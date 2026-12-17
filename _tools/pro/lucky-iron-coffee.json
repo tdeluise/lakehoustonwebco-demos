@@ -1,0 +1,228 @@
+{
+  "slug": "lucky-iron-coffee",
+  "name": "Lucky Iron Coffee Co.",
+  "short": "Lucky Iron",
+  "ind": "coffee",
+  "city": "College Station",
+  "font": "rye",
+  "scene": "iron",
+  "gallery": "iron",
+  "module": "menu",
+  "logo": [
+    "IRON",
+    "Coffee Co."
+  ],
+  "brand": {
+    "a1": "#c6a15a",
+    "a2": "#c4622d",
+    "mode": "dark",
+    "bg": "#161311"
+  },
+  "phone": "",
+  "fb": "https://www.facebook.com/p/Lucky-Iron-Coffee-Co-61579866913330/",
+  "order_url": "https://cash.app/$luckyironcoffeeco",
+  "order_label": "Cash App $luckyironcoffeeco",
+  "order_note": "The cashtag that matches the name",
+  "order_icon": "star",
+  "primary_href": "https://www.facebook.com/p/Lucky-Iron-Coffee-Co-61579866913330/",
+  "primary_txt": "Facebook",
+  "callbar_href": "https://www.facebook.com/p/Lucky-Iron-Coffee-Co-61579866913330/",
+  "callbar_txt": "Facebook for today's stop",
+  "eyebrow": "College Station · Mobile coffee bar",
+  "h1": "A vintage coffee bar *on wheels.*",
+  "lead": "Lucky Iron Coffee Co. is a mobile coffee bar around College Station and Bryan. Around BCS calls it vintage-inspired, with creative drink menus and high-quality espresso. No fixed address, hours, phone, or Google rating was published on the pages checked. Facebook is the confirmed social page.",
+  "meta": "Vintage-inspired mobile coffee bar in College Station and Bryan. Follow Facebook for today's stop.",
+  "badges": [
+    "Vintage style",
+    "Espresso",
+    "Cash App"
+  ],
+  "where": "Today's stop is on Facebook",
+  "area": "College Station / Bryan · no fixed storefront published",
+  "svc_eyebrow": "What they have said",
+  "svc_title": "Espresso, and a way to pay.",
+  "svc_text": "Drink names were not published on the pages checked. They are not invented here.",
+  "services": [
+    [
+      "High-quality espresso",
+      "Around BCS coffee guide, April 30, 2026.",
+      "coffee"
+    ],
+    [
+      "Creative drink menus",
+      "The same guide. Individual names were not listed.",
+      "star"
+    ],
+    [
+      "Vintage-inspired trailer",
+      "Around BCS's description of the mobile bar.",
+      "truck"
+    ],
+    [
+      "Cash App",
+      "Payments at cash.app/$luckyironcoffeeco.",
+      "star"
+    ]
+  ],
+  "menu_title": "Published, and only that",
+  "menu_text": "A drink-by-drink board was not on the Facebook page or the coffee guide when this demo was written.",
+  "menu": [
+    [
+      "Espresso",
+      "Around BCS: high-quality espresso."
+    ],
+    [
+      "Creative drinks",
+      "The guide says the menus are creative. It does not name the drinks."
+    ],
+    [
+      "Clean ingredients",
+      "The March 2026 Around BCS food-truck guide uses that phrase."
+    ],
+    [
+      "Cash App",
+      "The cashtag $luckyironcoffeeco matches the business name."
+    ]
+  ],
+  "about_title": "Iron, cream, and a moving bar",
+  "about": [
+    "Around BCS's coffee guide describes Lucky Iron as a vintage-inspired mobile coffee bar known for creative drink menus and high-quality espresso, and links the Facebook page rather than a domain.",
+    "The March 11, 2026 food-truck guide calls it a local favorite known for clean ingredients and creative drinks, and the food-truck feature list includes the truck.",
+    "No public Google rating and no Instagram profile URL were confirmed. The Cash App cashtag is the other first-party link that was found."
+  ],
+  "facts": [
+    [
+      "pin",
+      "No fixed stop published",
+      "Check Facebook"
+    ],
+    [
+      "star",
+      "Cash App",
+      "$luckyironcoffeeco"
+    ]
+  ],
+  "why_title": "What the guides say",
+  "why": [
+    [
+      "Vintage-inspired",
+      "Around BCS's words for the bar."
+    ],
+    [
+      "Espresso first",
+      "High-quality espresso, same guide."
+    ],
+    [
+      "Clean ingredients",
+      "The food-truck guide's phrase. Not a nutrition claim beyond that."
+    ],
+    [
+      "Facebook is the site",
+      "No owned domain was found."
+    ]
+  ],
+  "gallery_title": "A dark trailer, drawn.",
+  "gallery_text": "Iron, cream, and rust-gold illustrations. Not photos of the truck.",
+  "gallery_caps": [
+    "A cup|Illustration.",
+    "Steam|Drawn, not a photo.",
+    "The word Iron|On an illustrated truck."
+  ],
+  "place": {
+    "heading": "Location",
+    "follow": "Follow us on Facebook for today's location.",
+    "intro": "No fixed storefront address was published on the pages checked. The truck works the College Station / Bryan area.",
+    "hours_note": "No hours are shown, because none were verified."
+  },
+  "chips_title": "How to find them",
+  "chips_h2": "College Station and Bryan, wherever they posted.",
+  "chips": [
+    "Espresso",
+    "Creative menus",
+    "Vintage-inspired",
+    "Cash App",
+    "Facebook"
+  ],
+  "steps_eyebrow": "Find the truck",
+  "steps_nav": "Find them",
+  "steps_title": "Facebook has the stop. Cash App is for pay.",
+  "steps": [
+    [
+      "Open Facebook",
+      "Follow us on Facebook for today's location."
+    ],
+    [
+      "Go there",
+      "Do not look for a storefront. None was published."
+    ],
+    [
+      "Order at the window",
+      "Espresso and whatever the creative menu is that day."
+    ],
+    [
+      "Cash App if they ask",
+      "cash.app/$luckyironcoffeeco."
+    ]
+  ],
+  "cta": "Find the truck",
+  "cta2": "See what's listed",
+  "contact_title": "Find them on Facebook.",
+  "contact_text": "No verified public phone or email is on this page. The form on this demo is not sent.",
+  "form_hint": "This note is not delivered. Use Facebook.",
+  "today_title": "Facebook and Cash App",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Around BCS links the Facebook page, not a domain."
+    ],
+    [
+      false,
+      "No website of its own",
+      "No owned domain turned up."
+    ],
+    [
+      true,
+      "Cash App",
+      "A cashtag, not a website."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Today's stop, stated honestly",
+      "Facebook, because there is no fixed address."
+    ],
+    [
+      true,
+      "No invented drink list",
+      "Espresso and creative menus, as described."
+    ],
+    [
+      true,
+      "No invented hours",
+      "The heading says Location."
+    ],
+    [
+      true,
+      "The cashtag, labeled",
+      "So it is not mistaken for a web address."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. The coffee guide links Facebook. Cash App is the other first-party link.",
+  "domain_example": "luckyironcoffee.com",
+  "src_short": "Around BCS, Facebook, and Cash App",
+  "sources": [
+    "Vintage-inspired mobile coffee bar, creative drink menus, high-quality espresso, Facebook link: https://around-bcs.com/bryan-college-station-coffee-shops-guide/ (April 30, 2026).",
+    "Clean ingredients and creative drinks: https://around-bcs.com/best-food-trucks-bryan-college-station/ (March 11, 2026).",
+    "Featured on the food-truck list: https://around-bcs.com/whats-happening/foodtrucks-weve-featured-around-bryan-college-station/",
+    "Facebook: https://www.facebook.com/p/Lucky-Iron-Coffee-Co-61579866913330/",
+    "Cash App: https://cash.app/$luckyironcoffeeco",
+    "No fixed address, phone, hours, rating, or confirmed Instagram URL: verified fact sheet."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

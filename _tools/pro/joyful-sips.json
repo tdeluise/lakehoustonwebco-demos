@@ -1,0 +1,256 @@
+{
+  "slug": "joyful-sips",
+  "name": "Joyful Sips",
+  "short": "Joyful Sips",
+  "ind": "soda",
+  "city": "Bryan",
+  "font": "fredoka",
+  "scene": "sips",
+  "gallery": "sips",
+  "module": "menu",
+  "logo": [
+    "Joyful",
+    "Sips"
+  ],
+  "brand": {
+    "a1": "#ff6b57",
+    "a2": "#9bc53d",
+    "mode": "light",
+    "bg": "#fff8ef"
+  },
+  "phone": "(979) 399-3118",
+  "email": "joyfulsips24@gmail.com",
+  "fb": "https://www.facebook.com/profile.php?id=61566361235295",
+  "ig": "joyful__sips",
+  "ig_url": "https://www.instagram.com/joyful__sips/",
+  "eyebrow": "Bryan, TX · Aggie-owned trailer",
+  "h1": "Coffee and dirty sodas, *Aggie-owned.*",
+  "lead": "Joyful Sips is a mobile trailer in the parking lot of Texas Truck Riggins, 2723 Boonville Rd, Bryan. Destination Bryan calls it Aggie-owned, with fresh coffee from locally sourced beans and dirty sodas. Google shows 4.9 stars from 33 reviews.",
+  "meta": "Aggie-owned coffee and dirty-soda trailer at 2723 Boonville Rd in Bryan.",
+  "badges": [
+    "Aggie-owned",
+    "4.9★ · 33 reviews",
+    "Boonville Rd"
+  ],
+  "where": "2723 Boonville Rd",
+  "area": "Parking lot of Texas Truck Riggins",
+  "hours": "Mon–Fri 7:30–4 · Sat 8–12",
+  "svc_eyebrow": "The trailer",
+  "svc_title": "What they pour.",
+  "svc_text": "Named drinks are from a Her Campus TAMU article. The rest is from Destination Bryan and Around BCS. No prices are listed here.",
+  "services": [
+    [
+      "Fresh coffee",
+      "Destination Bryan: locally sourced beans.",
+      "coffee"
+    ],
+    [
+      "Dirty sodas",
+      "Her Campus names Taste of Maui and The Good Ag.",
+      "drop"
+    ],
+    [
+      "Specialty lattes",
+      "Her Campus names Honey Bee and Gran's Apple Pie.",
+      "coffee"
+    ],
+    [
+      "Chai, cocoa, cider",
+      "Her Campus also lists chai, hot cocoa, and apple cider. Drinks are customizable.",
+      "drop"
+    ],
+    [
+      "Summer snow cones",
+      "Her Campus and Around BCS both mention snow cones in the summertime.",
+      "food"
+    ],
+    [
+      "Shirts, beans, catering",
+      "Her Campus: t-shirts and whole-bean coffee. The trailer caters events.",
+      "cal"
+    ]
+  ],
+  "menu_title": "Names they have published",
+  "menu_text": "These names appear in a Her Campus TAMU story. It is not a full board, and it has no prices.",
+  "menu": [
+    [
+      "Taste of Maui",
+      "A dirty soda named in the Her Campus story."
+    ],
+    [
+      "The Good Ag",
+      "A dirty soda named in the same story."
+    ],
+    [
+      "Honey Bee",
+      "A specialty latte named in that story."
+    ],
+    [
+      "Gran's Apple Pie",
+      "A specialty latte named in that story."
+    ],
+    [
+      "Chai, hot cocoa, apple cider",
+      "Listed alongside the coffee, and described as customizable."
+    ],
+    [
+      "Snow cones",
+      "In the summertime, per Her Campus and the April 2026 Around BCS coffee guide."
+    ]
+  ],
+  "about_title": "A trailer that stays put",
+  "about": [
+    "Destination Bryan describes an Aggie-owned trailer serving coffee and dirty sodas, and lists the email joyfulsips24@gmail.com. Her Campus placed it in the parking lot of Texas Truck Riggins on Boonville Road, with a table for hanging out.",
+    "Around BCS, April 30, 2026, says Joyful Sips is always in the same place, with flavors you will not find at the other shops, plus snow cones in the summer.",
+    "A brand.page link-in-bio is not a website. Google's website field points at Instagram and Facebook."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.9 on Google",
+      "33 reviews"
+    ],
+    [
+      "pin",
+      "Texas Truck Riggins lot",
+      "Her Campus"
+    ]
+  ],
+  "why_title": "Why the trailer stands out",
+  "why": [
+    [
+      "Aggie-owned",
+      "Destination Bryan and Her Campus both say so. The Good Ag is one of the named dirty sodas."
+    ],
+    [
+      "One regular spot",
+      "Around BCS says this truck is always in the same place, unlike Daily Bevs."
+    ],
+    [
+      "Named drinks",
+      "Taste of Maui, The Good Ag, Honey Bee, and Gran's Apple Pie are published names, not guesses."
+    ],
+    [
+      "4.9 from 33 reviews",
+      "Google. This page does not invent review quotes."
+    ]
+  ],
+  "gallery_title": "Cups, illustrated.",
+  "gallery_text": "Drawn drinks in the coral, lime, and yellow family. Not photos from the trailer.",
+  "gallery_caps": [
+    "Dirty sodas, drawn|Not a photo.",
+    "A coffee|Illustration only.",
+    "Summer ice|They have mentioned snow cones in season."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "2723 Boonville Rd, Bryan, TX 77808",
+    "intro": "Parking lot of Texas Truck Riggins. Around BCS says the trailer stays in one place.",
+    "hours": {
+      "Monday": "7:30 AM – 4:00 PM",
+      "Tuesday": "7:30 AM – 4:00 PM",
+      "Wednesday": "7:30 AM – 4:00 PM",
+      "Thursday": "7:30 AM – 4:00 PM",
+      "Friday": "7:30 AM – 4:00 PM",
+      "Saturday": "8:00 AM – 12:00 PM",
+      "Sunday": "Closed"
+    },
+    "hours_note": "This schedule matches Destination Bryan and the Google hours in our source file. Her Campus, and the owner's link-in-bio page, have listed weekdays 7:00 AM–2:00 PM instead. Call before you count on a late afternoon.",
+    "lat": 30.6709869,
+    "lon": -96.3223063,
+    "map_title": "Map of Joyful Sips at 2723 Boonville Rd, Bryan",
+    "map_note": "Pin for 2723 Boonville Rd. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "On the trailer",
+  "chips_h2": "Boonville Road, most of the week.",
+  "chips": [
+    "Aggie-owned",
+    "Locally sourced beans",
+    "Customizable drinks",
+    "Event catering",
+    "Summer snow cones"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Walk up to the window.",
+  "steps": [
+    [
+      "Go to Boonville",
+      "2723 Boonville Rd, in the Texas Truck Riggins lot."
+    ],
+    [
+      "Check the clock",
+      "Destination Bryan: weekdays 7:30–4, Saturday 8–12, Sunday closed."
+    ],
+    [
+      "Name a drink",
+      "Dirty soda, latte, chai, cocoa, or cider. Ask them to change it."
+    ],
+    [
+      "Follow for seasonal cups",
+      "Instagram @joyful__sips. Summer brings snow cones."
+    ]
+  ],
+  "cta": "Call the trailer",
+  "cta2": "See the drinks",
+  "contact_title": "Say hello.",
+  "contact_text": "Call (979) 399-3118 or email joyfulsips24@gmail.com. The form on this demo is not sent anywhere.",
+  "form_hint": "A catering date, or a drink question",
+  "today_title": "Instagram, Facebook, and a link-in-bio",
+  "today_items": [
+    [
+      true,
+      "Instagram and Facebook",
+      "@joyful__sips, plus a Facebook profile."
+    ],
+    [
+      false,
+      "No website of its own",
+      "brand.page/joyfulsips is a link-in-bio page, the same kind of thing as Linktree."
+    ],
+    [
+      true,
+      "Hours, with a conflict",
+      "Destination Bryan says 7:30–4 on weekdays. Another listing says 7–2."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "The named drinks on one page",
+      "Taste of Maui, The Good Ag, Honey Bee, Gran's Apple Pie."
+    ],
+    [
+      true,
+      "The lot, with a map",
+      "2723 Boonville Rd."
+    ],
+    [
+      true,
+      "Tap to call and email",
+      "The phone and joyfulsips24@gmail.com."
+    ],
+    [
+      true,
+      "A page that is not a link list",
+      "Hours and the story sit together."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. Directory and press links go to Instagram, Facebook, and a link-in-bio page.",
+  "domain_example": "joyfulsips.com",
+  "src_short": "Destination Bryan, Her Campus TAMU, and Around BCS",
+  "sources": [
+    "Address, hours (7:30–4 weekdays, Saturday 8–12, Sunday closed), email, Aggie-owned, locally sourced beans, dirty sodas, mobile trailer, event catering: https://www.destinationbryan.com/directory/joyful-sips/",
+    "Texas Truck Riggins lot, Taste of Maui, The Good Ag, Honey Bee, Gran's Apple Pie, chai, hot cocoa, apple cider, customizable drinks, summer snow cones, t-shirts, whole-bean coffee, weekday hours 7–2 in that article: https://www.hercampus.com/school/tamu/joyful-sips-brings-flavor-fun-to-bryan-college-station/",
+    "Always in the same place; coffee, sodas, and summer snow cones: https://around-bcs.com/bryan-college-station-coffee-shops-guide/ (April 30, 2026).",
+    "Instagram: https://www.instagram.com/joyful__sips/",
+    "Facebook: https://www.facebook.com/profile.php?id=61566361235295",
+    "4.9 from 33 reviews, and the link-in-bio hours conflict: verified fact sheet for this demo. brand.page/joyfulsips is a link-in-bio page, not counted as a website.",
+    "Map pin: Nominatim for 2723 Boonville Rd, Bryan, TX 77808 (30.6709869, -96.3223063)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "taqueria-san-francisco",
+  "name": "Taqueria San Francisco",
+  "short": "San Francisco",
+  "ind": "taco",
+  "city": "Bryan",
+  "font": "anton",
+  "scene": "taco",
+  "gallery": "taco",
+  "module": "menu",
+  "logo": [
+    "TACOS",
+    "San Francisco"
+  ],
+  "brand": {
+    "a1": "#e10600",
+    "a2": "#e6b325",
+    "mode": "dark",
+    "bg": "#14090b"
+  },
+  "phone": "(979) 571-8580",
+  "fb": "https://facebook.com/100894695814130",
+  "eyebrow": "Historic Downtown Bryan · Late night",
+  "h1": "Late-night tacos in *downtown Bryan.*",
+  "lead": "Taqueria San Francisco is a late-night food truck at 600 N Bryan Ave, on the north end of Historic Downtown Bryan. Destination Bryan calls it a local hot spot and says they only take cash. Google shows 4.8 stars from 50 reviews.",
+  "meta": "Cash-only late-night taco truck at 600 N Bryan Ave in downtown Bryan.",
+  "badges": [
+    "Cash only",
+    "4.8★ · 50 reviews",
+    "Taco Trail"
+  ],
+  "where": "600 N Bryan Ave",
+  "area": "North end of Historic Downtown Bryan",
+  "hours": "Wed–Thu & Sun 7–midnight · Fri–Sat until 3 AM",
+  "svc_eyebrow": "The truck",
+  "svc_title": "What is published.",
+  "svc_text": "Destination Bryan does not list fillings or prices. This page does not invent them.",
+  "services": [
+    [
+      "Street tacos",
+      "A late-night taqueria. Fillings are not published on the directory page.",
+      "food"
+    ],
+    [
+      "Cash only",
+      "Destination Bryan: they only take cash.",
+      "star"
+    ],
+    [
+      "Bryan Taco Trail",
+      "An official stop on the Bryan Taco Trail.",
+      "pin"
+    ],
+    [
+      "Downtown Bryan",
+      "600 North Bryan Avenue, north end of Historic Downtown.",
+      "pin"
+    ]
+  ],
+  "menu_title": "Before you order",
+  "menu_text": "No filling list was on the public pages checked. Ask at the window.",
+  "menu": [
+    [
+      "Street tacos",
+      "That is the category Destination Bryan uses. No prices here."
+    ],
+    [
+      "Cash only",
+      "Bring cash. A card reader is not mentioned."
+    ],
+    [
+      "Late window",
+      "Opens at 7:00 PM. Friday and Saturday run to 3:00 AM on the Google listing."
+    ],
+    [
+      "Taco Trail stop",
+      "Destination Bryan includes it on the Bryan Taco Trail."
+    ]
+  ],
+  "about_title": "North end of downtown",
+  "about": [
+    "Destination Bryan: a late-night food truck on the northern end of Historic Downtown Bryan, a local hot spot for those in the know, cash only, and a stop on the Bryan Taco Trail.",
+    "The hours below follow the Google listing: closed Monday and Tuesday, Wednesday and Thursday 7:00 PM–midnight, Friday and Saturday 7:00 PM–3:00 AM, Sunday 7:00 PM–midnight. Destination Bryan also lists Tuesday 7:00 PM–midnight.",
+    "Google lists Facebook only. There is no Instagram in the source file."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.8 on Google",
+      "50 reviews"
+    ],
+    [
+      "star",
+      "Cash only",
+      "Destination Bryan"
+    ]
+  ],
+  "why_title": "Why people look for it",
+  "why": [
+    [
+      "Those in the know",
+      "Destination Bryan's phrase for the truck, not a claim we added."
+    ],
+    [
+      "On the Taco Trail",
+      "Listed on the city's taco trail page and the directory."
+    ],
+    [
+      "Cash, late",
+      "Cash only, and open past midnight several nights."
+    ],
+    [
+      "50 Google reviews",
+      "4.8 stars. No quotes are made up here."
+    ]
+  ],
+  "gallery_title": "A night truck, drawn.",
+  "gallery_text": "Red and gold illustrations. Not photos of the truck, and not a menu board.",
+  "gallery_caps": [
+    "Tacos, the word|Illustration. Fillings are not listed.",
+    "Cash|They take cash only.",
+    "Bryan|Downtown, at 600 N Bryan Ave."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "600 N Bryan Ave, Bryan, TX 77803",
+    "intro": "A listed downtown stop. Bring cash.",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "Closed",
+      "Wednesday": "7:00 PM – 12:00 AM",
+      "Thursday": "7:00 PM – 12:00 AM",
+      "Friday": "7:00 PM – 3:00 AM",
+      "Saturday": "7:00 PM – 3:00 AM",
+      "Sunday": "7:00 PM – 12:00 AM"
+    },
+    "hours_note": "Google hours. Destination Bryan also lists Tuesday 7:00 PM–12:00 AM. If you are going on a Tuesday, call (979) 571-8580 or check Facebook first.",
+    "lat": 30.678496,
+    "lon": -96.373498,
+    "map_title": "Map of Taqueria San Francisco at 600 N Bryan Ave, Bryan",
+    "map_note": "Pin for 600 North Bryan Avenue. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "Downtown",
+  "chips_h2": "North Bryan Avenue, after 7.",
+  "chips": [
+    "Cash only",
+    "Bryan Taco Trail",
+    "Historic Downtown",
+    "Opens 7:00 PM",
+    "Friday & Saturday until 3:00 AM"
+  ],
+  "steps_eyebrow": "How to order",
+  "steps_nav": "Order",
+  "steps_title": "Bring cash. Show up after 7.",
+  "steps": [
+    [
+      "Check the night",
+      "Closed Monday. Tuesday is closed on Google and open on Destination Bryan."
+    ],
+    [
+      "Go to 600 N Bryan",
+      "North end of Historic Downtown Bryan."
+    ],
+    [
+      "Order at the window",
+      "Street tacos. The directory does not publish the fillings."
+    ],
+    [
+      "Pay cash",
+      "Destination Bryan says they only take cash."
+    ]
+  ],
+  "cta": "Call the truck",
+  "cta2": "Read the hours",
+  "contact_title": "Call before a Tuesday trip.",
+  "contact_text": "Call (979) 571-8580. No public email was in the source file. The form on this demo is not delivered.",
+  "form_hint": "The night you want to come, and how many people",
+  "today_title": "Facebook and the city directory",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists Facebook only."
+    ],
+    [
+      false,
+      "No website of its own",
+      "Destination Bryan's listing has no domain."
+    ],
+    [
+      true,
+      "On the Taco Trail",
+      "The city's taco page and the directory both include the truck."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Cash-only, in writing",
+      "Before someone shows up with a card."
+    ],
+    [
+      true,
+      "Hours, including the Tuesday conflict",
+      "Google versus Destination Bryan."
+    ],
+    [
+      true,
+      "A downtown map pin",
+      "600 N Bryan Ave."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 571-8580."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. No owned domain turned up; Facebook is the listed website.",
+  "domain_example": "taqueriasf.com",
+  "src_short": "Destination Bryan and the Google listing",
+  "sources": [
+    "Address, phone, cash only, late-night hot spot, north end of Historic Downtown Bryan, Bryan Taco Trail, and a Tuesday 7:00 PM–midnight line that conflicts with Google: https://www.destinationbryan.com/directory/taqueria-san-francisco/",
+    "Taco Trail context: https://www.destinationbryan.com/eat-drink/tacos/",
+    "Google hours (Tuesday closed; Friday–Saturday until 3:00 AM), 4.8 from 50 reviews, Facebook only: verified fact sheet.",
+    "Facebook: https://facebook.com/100894695814130",
+    "Map pin: Nominatim for 600 N Bryan Ave, Bryan, TX 77803 (30.6784960, -96.3734980)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

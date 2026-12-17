@@ -1,0 +1,220 @@
+{
+  "slug": "the-vintage-circle",
+  "name": "The Vintage Circle",
+  "short": "Vintage Circle",
+  "ind": "vintage",
+  "city": "Bryan",
+  "font": "libre",
+  "scene": "vintage",
+  "gallery": "vintage",
+  "module": "builder",
+  "logo": [
+    "VINTAGE",
+    "Circle"
+  ],
+  "brand": {
+    "a1": "#8d4b32",
+    "a2": "#b0893e",
+    "mode": "light",
+    "bg": "#f7f1e6"
+  },
+  "phone": "(979) 450-7782",
+  "email": "thevintagecirclebcs@gmail.com",
+  "fb": "https://www.facebook.com/profile.php?id=100063778311653",
+  "ig": "the_vintage_circle",
+  "ig_url": "https://www.instagram.com/the_vintage_circle/",
+  "eyebrow": "Bryan, TX · Vintage shop",
+  "h1": "A packed shop on *Texas Avenue.*",
+  "lead": "The Vintage Circle is a vintage and antique shop at 3828 S Texas Ave in Bryan. Destination Bryan calls it a packed shop with a little bit of everything. Google shows 4.6 stars from 57 reviews.",
+  "meta": "Vintage furniture, clothing, and antiques at 3828 S Texas Ave in Bryan.",
+  "badges": [
+    "Texas Ave",
+    "4.6★ · 57 reviews",
+    "Multi-vendor"
+  ],
+  "where": "3828 S Texas Ave",
+  "area": "Bryan, TX 77802",
+  "hours": "Wed–Sat 10–6 · Sun 11–3 · Mon–Tue closed",
+  "svc_eyebrow": "On the floor",
+  "svc_title": "What the shop carries.",
+  "svc_text": "Categories from Destination Bryan and the shop's public listing. This is not a live inventory.",
+  "services": [
+    [
+      "Furniture and home decor",
+      "Destination Bryan: rows of used furniture and home decor.",
+      "house"
+    ],
+    [
+      "Clothing and jewelry",
+      "Vintage clothing, jewelry, and accessories.",
+      "star"
+    ],
+    [
+      "Antiques and collectibles",
+      "The same listing says hundreds of antiques, in a packed shop.",
+      "star"
+    ],
+    [
+      "Vendor booths",
+      "More than one seller. The shop's Instagram has featured Cook's Vintage Hodgepodge.",
+      "building"
+    ]
+  ],
+  "builder_title": "What are you hunting?",
+  "builder_text": "Tap a category. It is copied into the note below. The shop still has to confirm it is on the floor. This form is not sent.",
+  "about_title": "A little bit of everything",
+  "about": [
+    "Destination Bryan's line for the shop: carrying a little bit of everything, with used furniture, home decor, vintage clothing, jewelry, accessories, and antiques at 3828 South Texas Avenue.",
+    "Google lists a Facebook profile as the website. Instagram is @the_vintage_circle.",
+    "Hours on this page are the Google listing. Destination Bryan instead prints 9:00 AM–6:00 PM every day, which does not match and looks like a placeholder."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.6 on Google",
+      "57 reviews"
+    ],
+    [
+      "clock",
+      "Closed Mon & Tue",
+      "Google hours"
+    ]
+  ],
+  "why_title": "Why walk the aisles",
+  "why": [
+    [
+      "Packed on purpose",
+      "Destination Bryan's own description: a little bit of everything."
+    ],
+    [
+      "More than one booth",
+      "Multi-vendor, including vendors the shop has posted, such as Cook's Vintage Hodgepodge."
+    ],
+    [
+      "Closed early in the week",
+      "Google: Monday and Tuesday closed. Worth knowing before you drive."
+    ],
+    [
+      "57 Google reviews",
+      "4.6 stars. No review text is invented here."
+    ]
+  ],
+  "gallery_title": "Frames, not a catalog.",
+  "gallery_text": "Illustrated shelves. Not photos of the shop's inventory, and not their logo.",
+  "gallery_caps": [
+    "A wall of frames|Illustration.",
+    "One piece|Not an item for sale.",
+    "Two frames|Drawn for this demo."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "3828 S Texas Ave, Bryan, TX 77802",
+    "intro": "A storefront. Call if you are hunting one kind of piece.",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "Closed",
+      "Wednesday": "10:00 AM – 6:00 PM",
+      "Thursday": "10:00 AM – 6:00 PM",
+      "Friday": "10:00 AM – 6:00 PM",
+      "Saturday": "10:00 AM – 6:00 PM",
+      "Sunday": "11:00 AM – 3:00 PM"
+    },
+    "hours_note": "Google hours, used because Destination Bryan lists 9:00 AM–6:00 PM seven days a week and that schedule looks like a placeholder. Call (979) 450-7782 to confirm.",
+    "lat": 30.6364884,
+    "lon": -96.3452768,
+    "map_title": "Map of The Vintage Circle at 3828 S Texas Ave, Bryan",
+    "map_note": "Pin for 3828 South Texas Avenue. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "In the building",
+  "chips_h2": "South Texas Avenue in Bryan.",
+  "chips": [
+    "Used furniture",
+    "Home decor",
+    "Vintage clothing",
+    "Jewelry",
+    "Antiques",
+    "Vendor booths"
+  ],
+  "steps_eyebrow": "How to shop",
+  "steps_nav": "Visit",
+  "steps_title": "Come while the door is open.",
+  "steps": [
+    [
+      "Skip Monday and Tuesday",
+      "Those days are closed on the Google listing."
+    ],
+    [
+      "Come Wednesday–Saturday",
+      "10:00 AM–6:00 PM, or Sunday 11:00 AM–3:00 PM."
+    ],
+    [
+      "Ask about a piece",
+      "Call or send a note with the category. Staff still have to check the floor."
+    ],
+    [
+      "Follow the restocks",
+      "Instagram @the_vintage_circle and the Facebook profile."
+    ]
+  ],
+  "cta": "Call the shop",
+  "cta2": "Pick a category",
+  "contact_title": "Ask before you drive.",
+  "contact_text": "Call (979) 450-7782 or email thevintagecirclebcs@gmail.com. The form on this demo is not delivered.",
+  "form_hint": "The kind of piece you want, and the day you might come",
+  "today_title": "Facebook and Instagram",
+  "today_items": [
+    [
+      true,
+      "Facebook profile",
+      "Google lists the Facebook profile as the website."
+    ],
+    [
+      false,
+      "No website of its own",
+      "Destination Bryan's listing has no domain."
+    ],
+    [
+      true,
+      "Instagram",
+      "@the_vintage_circle, including vendor posts."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Categories in one place",
+      "Furniture, clothing, jewelry, antiques."
+    ],
+    [
+      true,
+      "Hours that match Google",
+      "With the directory conflict noted."
+    ],
+    [
+      true,
+      "A map of Texas Avenue",
+      "3828 S Texas Ave."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 450-7782."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. The public website field is a Facebook profile.",
+  "domain_example": "vintagecircle.com",
+  "src_short": "Destination Bryan, the Google listing, and the shop's Instagram",
+  "sources": [
+    "Address, phone, furniture, home decor, vintage clothing, jewelry, accessories, antiques, packed shop: https://www.destinationbryan.com/directory/the-vintage-circle/ — that page lists 9:00 AM–6:00 PM daily, treated here as a placeholder.",
+    "Google hours (closed Monday–Tuesday, Wednesday–Saturday 10–6, Sunday 11–3), 4.6 from 57 reviews, email, Facebook as the website: verified fact sheet.",
+    "Instagram, including Cook's Vintage Hodgepodge as a booth the shop has posted: https://www.instagram.com/the_vintage_circle/",
+    "Facebook: https://www.facebook.com/profile.php?id=100063778311653",
+    "Also noted in https://around-bcs.com/new-businesses-bryan-college-station/",
+    "Map pin: Nominatim for 3828 S Texas Ave, Bryan, TX 77802 (30.6364884, -96.3452768)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

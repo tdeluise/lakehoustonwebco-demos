@@ -1,0 +1,224 @@
+{
+  "slug": "top-paw-pet-spa",
+  "name": "Top Paw Pet Spa",
+  "short": "Top Paw",
+  "ind": "pet",
+  "city": "College Station",
+  "font": "fraunces",
+  "scene": "paws",
+  "gallery": "paws",
+  "module": "book",
+  "logo": [
+    "TOP PAW",
+    "Pet Spa"
+  ],
+  "brand": {
+    "a1": "#c4a15a",
+    "a2": "#5c5348",
+    "mode": "light",
+    "bg": "#fbf7f0"
+  },
+  "phone": "(281) 682-4596",
+  "email": "toppawpetspa@gmail.com",
+  "fb": "https://facebook.com/301557573265002",
+  "eyebrow": "College Station · Pet grooming",
+  "h1": "Grooming on *Park Place.*",
+  "lead": "Top Paw Pet Spa is a pet grooming shop Google lists at 1713 Park Pl in College Station. Hours are weekdays, with Tuesday ending at 2:00 PM. 4.6 stars from 7 Google reviews. Some directories also list 700 University Dr E, Suite 202B.",
+  "meta": "Pet grooming at 1713 Park Pl, College Station. Weekdays. Call (281) 682-4596.",
+  "badges": [
+    "Park Place",
+    "4.6★ · 7 reviews",
+    "Tue until 2"
+  ],
+  "where": "1713 Park Pl",
+  "area": "Confirm before you drive — a second address is in some directories",
+  "hours": "Mon & Wed–Fri 9–5 · Tue 9–2",
+  "svc_eyebrow": "Grooming",
+  "svc_title": "The published service is grooming.",
+  "svc_text": "Breed menus, nail add-ons, and prices were not on the pages checked. They are not added here.",
+  "services": [
+    [
+      "Pet grooming",
+      "The service named on the public listing.",
+      "dog"
+    ],
+    [
+      "Weekday hours",
+      "Monday, Wednesday, Thursday, and Friday 9–5. Tuesday 9–2. Closed Saturday and Sunday.",
+      "clock"
+    ],
+    [
+      "Park Place",
+      "Google: 1713 Park Pl. Another directory address exists. Confirm it.",
+      "pin"
+    ]
+  ],
+  "book": [
+    "Pet grooming"
+  ],
+  "book_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "book_times": [
+    "Morning",
+    "Midday"
+  ],
+  "book_title": "Request a groom.",
+  "book_note": "Tuesday hours end at 2:00 PM. Top Paw confirms the time. This form does not book anything.",
+  "about_title": "A small review count, and two addresses",
+  "about": [
+    "Google lists Top Paw Pet Spa at 1713 Park Pl, College Station, TX 77840, phone (281) 682-4596, email toppawpetspa@gmail.com, and Facebook with no website.",
+    "Hours on Google: Monday 9:00 AM–5:00 PM, Tuesday 9:00 AM–2:00 PM, Wednesday–Friday 9:00 AM–5:00 PM, Saturday and Sunday closed.",
+    "Yelp and some other directories have also shown 700 University Dr E, Suite 202B. This page maps Park Place, the Google address, and asks you to confirm which door is current. 4.6 from 7 reviews is a small count."
+  ],
+  "facts": [
+    [
+      "star",
+      "4.6 on Google",
+      "7 reviews"
+    ],
+    [
+      "pin",
+      "Two addresses in directories",
+      "Park Place is the one mapped"
+    ]
+  ],
+  "why_title": "Before you load the dog",
+  "why": [
+    [
+      "Grooming, full stop",
+      "That is the published service. No package ladder was added."
+    ],
+    [
+      "Tuesday is short",
+      "Open until 2:00 PM that day."
+    ],
+    [
+      "Confirm the door",
+      "1713 Park Pl on Google. 700 University Dr E, Suite 202B shows up elsewhere."
+    ],
+    [
+      "Seven reviews",
+      "4.6 stars. Not a large sample."
+    ]
+  ],
+  "gallery_title": "A dog, illustrated.",
+  "gallery_text": "Drawn gold and cream. Not a photo of a client pet, and not a breed list.",
+  "gallery_caps": [
+    "A face, drawn|Not a client.",
+    "The same illustration|No breed menu was published.",
+    "Soft gold|Palette only."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "1713 Park Pl, College Station, TX 77840",
+    "intro": "Google's address. Some directories list 700 University Dr E, Suite 202B instead. Call before you drive.",
+    "hours": {
+      "Monday": "9:00 AM – 5:00 PM",
+      "Tuesday": "9:00 AM – 2:00 PM",
+      "Wednesday": "9:00 AM – 5:00 PM",
+      "Thursday": "9:00 AM – 5:00 PM",
+      "Friday": "9:00 AM – 5:00 PM",
+      "Saturday": "Closed",
+      "Sunday": "Closed"
+    },
+    "hours_note": "Google hours. The second address is not pinned, because it was not the Google listing.",
+    "lat": 30.6132352,
+    "lon": -96.319594,
+    "map_title": "Map of Top Paw Pet Spa at 1713 Park Pl, College Station",
+    "map_note": "Pin for 1713 Park Place, the Google address. Confirm it is still the shop. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "The week",
+  "chips_h2": "Weekdays on Park Place.",
+  "chips": [
+    "Pet grooming",
+    "Tuesday until 2",
+    "Closed weekends",
+    "Call to confirm the door",
+    "Facebook"
+  ],
+  "steps_eyebrow": "How to book",
+  "steps_nav": "Book",
+  "steps_title": "Call. The picker below is only a request.",
+  "steps": [
+    [
+      "Call Top Paw",
+      "(281) 682-4596. Email toppawpetspa@gmail.com."
+    ],
+    [
+      "Say the pet",
+      "Breed and size help them. This page does not price by breed."
+    ],
+    [
+      "Pick a weekday",
+      "Not Saturday or Sunday. Tuesday ends at 2."
+    ],
+    [
+      "Confirm the address",
+      "Park Place versus University Drive, if you have seen both."
+    ]
+  ],
+  "cta": "Call the spa",
+  "cta2": "Request a time",
+  "contact_title": "Book a groom.",
+  "contact_text": "Call (281) 682-4596. The form on this demo is not delivered and does not hold a time.",
+  "form_hint": "Pet, roughly the size, and a day that works",
+  "today_title": "Facebook only",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists Facebook and no website."
+    ],
+    [
+      false,
+      "No website of its own",
+      "Directories and Facebook are what a search returns."
+    ],
+    [
+      true,
+      "Two addresses in the wild",
+      "Park Place on Google. University Drive on some directories."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Hours, including short Tuesday",
+      "On one page."
+    ],
+    [
+      true,
+      "The address conflict, in writing",
+      "So nobody drives to the wrong door blindly."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(281) 682-4596."
+    ],
+    [
+      true,
+      "A request, not a live book",
+      "They still confirm."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. Facebook is the listed website. The address disagrees across directories.",
+  "domain_example": "toppawpetspa.com",
+  "src_short": "the Google listing, Facebook, and Yelp's second address",
+  "sources": [
+    "Address 1713 Park Pl, phone (281) 682-4596, email toppawpetspa@gmail.com, hours, 4.6 from 7 reviews, Facebook only: verified fact sheet (Google / Exa place szdtybwx58z).",
+    "A second address, 700 University Dr E, Suite 202B, appears on some directories including Yelp: https://www.yelp.com/biz/top-paw-pet-spa-college-station-2",
+    "Facebook: https://facebook.com/301557573265002",
+    "Map pin: Nominatim for 1713 Park Pl, College Station, TX 77840 (30.6132352, -96.3195940). The University Drive address is not pinned."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}

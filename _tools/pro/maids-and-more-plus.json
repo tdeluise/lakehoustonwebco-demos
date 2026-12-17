@@ -1,0 +1,208 @@
+{
+  "slug": "maids-and-more-plus",
+  "name": "Maids and More Plus",
+  "short": "Maids and More",
+  "ind": "clean",
+  "city": "College Station",
+  "font": "outfit",
+  "scene": "fresh",
+  "gallery": "fresh",
+  "module": "rooms",
+  "logo": [
+    "MAIDS",
+    "And More"
+  ],
+  "brand": {
+    "a1": "#1d3e66",
+    "a2": "#8eae9b",
+    "mode": "light",
+    "bg": "#f7f8f6"
+  },
+  "phone": "(979) 393-3142",
+  "fb": "https://www.facebook.com/MaidsandMorePlus/",
+  "eyebrow": "College Station · House cleaning",
+  "h1": "House cleaning, *weekdays.*",
+  "lead": "Maids and More Plus is a professional cleaning service at 420 Tarrow St in College Station. Google hours are Monday–Friday 8:00 AM–5:00 PM. The listing shows 5.0 from 9 reviews. A maidsandmoreplus.com address returned HTTP 404 when it was checked.",
+  "meta": "House cleaning in College Station. Weekdays 8 to 5. Call (979) 393-3142.",
+  "badges": [
+    "Weekdays",
+    "5.0★ · 9 reviews",
+    "Tarrow St"
+  ],
+  "where": "420 Tarrow St",
+  "area": "College Station, TX 77840",
+  "hours": "Mon–Fri 8–5 · Weekends closed",
+  "svc_eyebrow": "The service",
+  "svc_title": "What the listing says.",
+  "svc_text": "The Google category is Professional Cleaning Service. Room-by-room packages and prices were not published, so they are not invented below. The checklist further down is a typical house-clean outline, and it says so.",
+  "services": [
+    [
+      "House cleaning",
+      "Professional Cleaning Service, the Google category.",
+      "spark"
+    ],
+    [
+      "Weekdays",
+      "Monday–Friday, 8:00 AM–5:00 PM. Saturday and Sunday closed.",
+      "clock"
+    ],
+    [
+      "College Station",
+      "Listed at 420 Tarrow St.",
+      "house"
+    ]
+  ],
+  "about_title": "A cleaning service with a Facebook page",
+  "about": [
+    "Google lists Maids and More Plus at 420 Tarrow St, College Station, TX 77840, phone (979) 393-3142, weekdays 8:00 AM to 5:00 PM, and the Facebook page as the website.",
+    "A domain, maidsandmoreplus.com, shows up in some directories and returned HTTP 404 when it was checked, so it is not treated as a working website.",
+    "5.0 from 9 Google reviews is a small set. This page does not quote the reviews."
+  ],
+  "facts": [
+    [
+      "star",
+      "5.0 on Google",
+      "9 reviews"
+    ],
+    [
+      "clock",
+      "Weekdays 8–5",
+      "Weekends closed"
+    ]
+  ],
+  "why_title": "Plain facts",
+  "why": [
+    [
+      "A real category",
+      "Professional cleaning, not a guessed menu of add-ons."
+    ],
+    [
+      "Weekday hours",
+      "8:00 AM–5:00 PM, Monday through Friday."
+    ],
+    [
+      "The old domain 404'd",
+      "maidsandmoreplus.com was not a working site when it was checked."
+    ],
+    [
+      "Nine reviews",
+      "5.0 stars. Read the count with the rating."
+    ]
+  ],
+  "gallery_title": "A clean window, drawn.",
+  "gallery_text": "Sage and navy illustrations. Not photos of a client's home.",
+  "gallery_caps": [
+    "A window|Illustration.",
+    "The same room, drawn|Not a before-and-after photo.",
+    "No price list|None was published."
+  ],
+  "place": {
+    "heading": "Hours",
+    "address": "420 Tarrow St, College Station, TX 77840",
+    "intro": "The address on the Google listing.",
+    "hours": {
+      "Monday": "8:00 AM – 5:00 PM",
+      "Tuesday": "8:00 AM – 5:00 PM",
+      "Wednesday": "8:00 AM – 5:00 PM",
+      "Thursday": "8:00 AM – 5:00 PM",
+      "Friday": "8:00 AM – 5:00 PM",
+      "Saturday": "Closed",
+      "Sunday": "Closed"
+    },
+    "hours_note": "Hours from the Google listing.",
+    "lat": 30.6360778,
+    "lon": -96.3283188,
+    "map_title": "Map of Maids and More Plus at 420 Tarrow St, College Station",
+    "map_note": "Pin for 420 Tarrow St. Map data © OpenStreetMap contributors."
+  },
+  "chips_title": "The week",
+  "chips_h2": "College Station, Monday through Friday.",
+  "chips": [
+    "House cleaning",
+    "8:00 AM – 5:00 PM",
+    "Closed weekends",
+    "420 Tarrow St",
+    "Call to ask"
+  ],
+  "steps_eyebrow": "How to book",
+  "steps_nav": "Book",
+  "steps_title": "Tell them the home. They price it.",
+  "steps": [
+    [
+      "Call",
+      "(979) 393-3142, on a weekday if you can."
+    ],
+    [
+      "Describe the place",
+      "Beds, baths, and how often. No package menu was published."
+    ],
+    [
+      "Get their price",
+      "This page does not guess one."
+    ],
+    [
+      "They clean",
+      "The checklist below is a typical outline, not their printed list."
+    ]
+  ],
+  "cta": "Call to book",
+  "cta2": "See a typical clean",
+  "contact_title": "Request a clean.",
+  "contact_text": "Call (979) 393-3142. No public email was in the source file. The form on this demo is not delivered.",
+  "form_hint": "Beds and baths, how often, and the neighborhood",
+  "today_title": "Facebook, and a dead domain",
+  "today_items": [
+    [
+      true,
+      "Facebook page",
+      "Google lists the Facebook page as the website."
+    ],
+    [
+      false,
+      "maidsandmoreplus.com",
+      "That URL returned HTTP 404 when it was checked."
+    ],
+    [
+      true,
+      "A street address and hours",
+      "420 Tarrow St, weekdays 8 to 5."
+    ]
+  ],
+  "site_items": [
+    [
+      true,
+      "Hours and a map",
+      "On one page."
+    ],
+    [
+      true,
+      "Tap to call",
+      "(979) 393-3142."
+    ],
+    [
+      true,
+      "No invented price list",
+      "They quote the home."
+    ],
+    [
+      true,
+      "A checklist labeled as typical",
+      "Not presented as their secret menu."
+    ]
+  ],
+  "presence_sub": "Checked November 29, 2026. Facebook is the listed website. The .com address 404'd.",
+  "domain_example": "maidsplus.com",
+  "src_short": "the Google listing, Facebook, and a failed check of maidsandmoreplus.com",
+  "sources": [
+    "Address, phone, weekday hours, 5.0 from 9 reviews, category Professional Cleaning Service, Facebook as the website: verified fact sheet.",
+    "Facebook: https://www.facebook.com/MaidsandMorePlus/",
+    "maidsandmoreplus.com returned HTTP 404 at the time of the fact-sheet check.",
+    "Directory mention: https://bcs411.com/business/maids-and-more-plus",
+    "Map pin: Nominatim for 420 Tarrow St, College Station, TX 77840 (30.6360778, -96.3283188)."
+  ],
+  "st": "TX",
+  "viewed": "Nov 29, 2026",
+  "vs_rows": [],
+  "submit": "Send a note",
+  "phone_placeholder": "Your number"
+}
